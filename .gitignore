@@ -1,0 +1,5 @@
+/bazel-*
+/out/
+/yocto-work/
+*.pyc
+__pycache__/

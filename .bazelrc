@@ -1,0 +1,7 @@
+build --cxxopt=-std=c++17
+build --copt=-Wall --copt=-Wextra --copt=-Werror
+build --jobs=2
+build:debug --compilation_mode=dbg
+build:release --compilation_mode=opt
+build --workspace_status_command=tools/workspace-status.sh
+test --test_output=errors

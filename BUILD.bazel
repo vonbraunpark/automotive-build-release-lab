@@ -1,0 +1,11 @@
+exports_files(["VERSION", "LICENSE"])
+genrule(
+    name = "build_info",
+    srcs = ["VERSION"],
+    outs = ["build_info.h"],
+    stamp = 1,
+    cmd = """SHA=$$(sed -n 's/^STABLE_GIT_COMMIT //p' bazel-out/stable-status.txt); \
+      printf '#pragma once\n#define LAB_VERSION \"%s\"\n#define LAB_COMMIT \"%s\"\n' \
+      "$$(cat $(location VERSION))" "$$SHA" > $@""",
+    visibility = ["//visibility:public"],
+)

@@ -1,0 +1,6 @@
+cc_library(
+    name = "vehicle_status",
+    srcs = ["vehicle_status.cpp"],
+    hdrs = ["vehicle_status.h"],
+    visibility = ["//visibility:public"],
+)

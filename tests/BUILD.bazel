@@ -1,0 +1,10 @@
+cc_test(
+    name = "vehicle_status_test",
+    srcs = ["vehicle_status_test.cpp"],
+    deps = ["//lib:vehicle_status", "@googletest//:gtest_main"],
+)
+cc_test(
+    name = "vehicle_status_mock_test",
+    srcs = ["vehicle_status_mock_test.cpp"],
+    deps = ["//lib:vehicle_status", "@googletest//:gtest_main", "@googletest//:gmock"],
+)
