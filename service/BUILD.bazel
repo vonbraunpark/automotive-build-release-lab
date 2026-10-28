@@ -2,5 +2,4 @@ cc_binary(
     name = "vehicle_status_service",
     srcs = ["main.cpp", "//:build_info"],
     deps = ["//lib:vehicle_status"],
-    includes = [".."],
 )
