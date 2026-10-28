@@ -1,0 +1,28 @@
+name: yocto-arm64
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 17 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: yocto-dedicated-runner
+  cancel-in-progress: false
+jobs:
+  image:
+    # Dedicated non-root runner; never trigger this job from untrusted fork PRs.
+    runs-on: [self-hosted, linux, x64, yocto]
+    timeout-minutes: 480
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          submodules: recursive
+          lfs: true
+          fetch-depth: 0
+      - run: bash tools/yocto-build.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: yocto-evidence-and-images
+          path: out/yocto/
+          if-no-files-found: error

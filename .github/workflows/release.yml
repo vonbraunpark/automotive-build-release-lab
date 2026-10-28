@@ -1,0 +1,45 @@
+name: release-candidate
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: yocto-dedicated-runner
+  cancel-in-progress: false
+jobs:
+  candidate:
+    runs-on: [self-hosted, linux, x64, yocto]
+    timeout-minutes: 480
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          submodules: recursive
+          lfs: true
+          fetch-depth: 0
+      - name: Version and tag agreement
+        env:
+          REF_TYPE: ${{ github.ref_type }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          if [ "$REF_TYPE" = tag ]; then test "$REF_NAME" = "v$(cat VERSION)"; fi
+      - name: Host gates and ARM64 boot test
+        run: |
+          bash tools/ci.sh
+          python3 tools/smoke-host.py
+          python3 tools/negative-controls.py
+          bash tools/yocto-build.sh
+          test "$(cat out/yocto/validated-commit)" = "$(git rev-parse HEAD)"
+      - name: Package host artifact and whole candidate checksums
+        run: |
+          bazel build --config=release //service:vehicle_status_service
+          python3 tools/package-host.py
+          python3 tools/checksum-candidate.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: release-candidate
+          path: out/
+          if-no-files-found: error
+# Publication is deliberately not configured until the repository, runner and
+# immutable release policy have been provisioned. An Actions artifact is not a Release.

@@ -8,7 +8,6 @@ for config in debug release; do
   bazel build --config="$config" //...
   bazel test --config="$config" //... --test_output=all
   mkdir -p "out/evidence/$config"
-  cp -L bazel-testlogs/tests/*/test.xml "out/evidence/$config/" 2>/dev/null && :
   for test in vehicle_status_test vehicle_status_mock_test; do
     cp "bazel-testlogs/tests/$test/test.xml" "out/evidence/$config/$test.xml"
   done
