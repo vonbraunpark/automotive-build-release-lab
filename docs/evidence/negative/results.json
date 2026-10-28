@@ -1,0 +1,38 @@
+[
+  {
+    "name": "gtest-boundary-regression",
+    "exit_code": 3,
+    "expected": 3,
+    "detected": true
+  },
+  {
+    "name": "format",
+    "exit_code": 123,
+    "expected": 123,
+    "detected": true
+  },
+  {
+    "name": "static-null-dereference",
+    "exit_code": 1,
+    "expected": 1,
+    "detected": true
+  },
+  {
+    "name": "valgrind-leak",
+    "exit_code": 99,
+    "expected": 99,
+    "detected": true
+  },
+  {
+    "name": "unhydrated-lfs",
+    "exit_code": 1,
+    "expected": 1,
+    "detected": true
+  },
+  {
+    "name": "missing-submodule",
+    "exit_code": 1,
+    "expected": 1,
+    "detected": true
+  }
+]

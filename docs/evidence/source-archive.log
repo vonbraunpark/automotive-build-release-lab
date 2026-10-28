@@ -1,0 +1,5 @@
+Staged source 1b6ed3167af6fcf7fd103dd8eb1b4e3e634a99bf sha256=d13684764f91f9d87e25728ccc395781f3f1fa18e9a3bdf8f119283d63e23554
+Staged source 1b6ed3167af6fcf7fd103dd8eb1b4e3e634a99bf sha256=d13684764f91f9d87e25728ccc395781f3f1fa18e9a3bdf8f119283d63e23554
+Source archive byte equality: PASS
+Archive source vs pinned Git revision: PASS
+Recipe license MD5: PASS

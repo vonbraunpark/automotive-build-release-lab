@@ -1,0 +1,11 @@
+1 warning generated.
+/workspace/scratch/05af819c2b08/automotive-build-release-lab/out/evidence/negative/fault.cpp:1:39: error: Dereference of null pointer (loaded from variable 'p') [clang-analyzer-core.NullDereference,-warnings-as-errors]
+    1 | int main() { int *p = nullptr; return *p; }
+      |                                       ^~
+/workspace/scratch/05af819c2b08/automotive-build-release-lab/out/evidence/negative/fault.cpp:1:14: note: 'p' initialized to a null pointer value
+    1 | int main() { int *p = nullptr; return *p; }
+      |              ^~~~~~
+/workspace/scratch/05af819c2b08/automotive-build-release-lab/out/evidence/negative/fault.cpp:1:39: note: Dereference of null pointer (loaded from variable 'p')
+    1 | int main() { int *p = nullptr; return *p; }
+      |                                       ^~
+1 warning treated as error

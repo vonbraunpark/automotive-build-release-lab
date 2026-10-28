@@ -1,0 +1,5 @@
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+/workspace/scratch/05af819c2b08/automotive-build-release-lab/out/release
+manifest.json: OK
+sbom.spdx.json: OK
+vehicle-status-0.1.0-linux-x86_64.tar.gz: OK

@@ -1,0 +1,57 @@
+Cloning into '/tmp/tmp.SZ9rOcLUq0/checkout'...
+Updated Git hooks.
+Git LFS initialized.
+Checking out LFS objects: 100% (1/1), 7 B | 0 B/s, done.
+Submodule 'third_party/googletest' (https://github.com/google/googletest.git) registered for path 'third_party/googletest'
+Cloning into '/tmp/tmp.SZ9rOcLUq0/checkout/third_party/googletest'...
+Submodule path 'third_party/googletest': checked out 'b514bdc898e2951020cbdca1304b75f5950d1f59'
+Inputs: submodule revision and hydrated LFS telemetry fixture PASS
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+
+Analyzing: 5 targets (90 packages loaded, 460 targets configured)
+[2 / 2] no actions running
+INFO: Analyzed 5 targets (96 packages loaded, 577 targets configured).
+[24 / 50] Creating runfiles tree bazel-out/k8-opt/bin/tests/vehicle_status_test.runfiles; 0s local ... (3 actions, 1 running)
+[27 / 50] Compiling googletest/src/gtest-death-test.cc; 1s processwrapper-sandbox ... (2 actions, 1 running)
+[30 / 50] Compiling googlemock/src/gmock_main.cc; 0s processwrapper-sandbox ... (2 actions, 1 running)
+[31 / 50] Compiling tests/vehicle_status_mock_test.cpp; 1s processwrapper-sandbox ... (2 actions running)
+[33 / 50] Compiling tests/vehicle_status_mock_test.cpp; 2s processwrapper-sandbox ... (2 actions running)
+[35 / 50] Compiling googlemock/src/gmock-spec-builders.cc; 1s processwrapper-sandbox ... (3 actions, 2 running)
+[38 / 50] Compiling googletest/src/gtest.cc; 1s processwrapper-sandbox ... (2 actions, 1 running)
+[39 / 50] Compiling googletest/src/gtest.cc; 2s processwrapper-sandbox ... (2 actions, 1 running)
+[39 / 50] Compiling googletest/src/gtest.cc; 3s processwrapper-sandbox ... (3 actions, 2 running)
+[42 / 50] Compiling googletest/src/gtest.cc; 5s processwrapper-sandbox ... (2 actions, 1 running)
+[44 / 50] Compiling googletest/src/gtest-port.cc; 0s processwrapper-sandbox ... (2 actions, 1 running)
+[46 / 50] [Prepa] Linking external/googletest~/libgtest.so
+INFO: Found 5 targets...
+INFO: Elapsed time: 17.334s, Critical Path: 7.71s
+INFO: 50 processes: 21 internal, 29 processwrapper-sandbox.
+INFO: Build completed successfully, 50 total actions
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+
+INFO: Analyzed 5 targets (96 packages loaded, 577 targets configured).
+INFO: Found 3 targets and 2 test targets...
+INFO: Elapsed time: 2.384s, Critical Path: 0.07s
+INFO: 3 processes: 1 internal, 2 processwrapper-sandbox.
+INFO: Build completed successfully, 3 total actions
+//tests:vehicle_status_mock_test                                         PASSED in 0.0s
+//tests:vehicle_status_test                                              PASSED in 0.0s
+
+Executed 2 out of 2 tests: 2 tests pass.
+There were tests whose specified size is too big. Use the --test_verbose_timeout_warnings command line option to see which ones these are.
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+CLI fixture and input rejection: 7 PASS
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+Application version: 0.1.0
+Commit: 1b6ed3167af6fcf7fd103dd8eb1b4e3e634a99bf
+Fresh local Git clone + submodule + LFS hydration: PASS

@@ -1,0 +1,12 @@
+lib/vehicle_status.cpp:29:21: error: code should be clang-formatted [-Wclang-format-violations]
+int badly_formatted( ){return 1;}
+                    ^
+lib/vehicle_status.cpp:29:23: error: code should be clang-formatted [-Wclang-format-violations]
+int badly_formatted( ){return 1;}
+                      ^
+lib/vehicle_status.cpp:29:24: error: code should be clang-formatted [-Wclang-format-violations]
+int badly_formatted( ){return 1;}
+                       ^
+lib/vehicle_status.cpp:29:33: error: code should be clang-formatted [-Wclang-format-violations]
+int badly_formatted( ){return 1;}
+                                ^

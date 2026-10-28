@@ -1,0 +1,37 @@
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //service:vehicle_status_service (1 packages loaded, 0 targets configured)
+Analyzing: target //service:vehicle_status_service (1 packages loaded, 0 targets configured)
+
+Analyzing: target //service:vehicle_status_service (88 packages loaded, 458 targets configured)
+
+INFO: Analyzed target //service:vehicle_status_service (93 packages loaded, 485 targets configured).
+INFO: Found 1 target...
+Target //service:vehicle_status_service up-to-date:
+  bazel-bin/service/vehicle_status_service
+INFO: Elapsed time: 3.447s, Critical Path: 0.47s
+INFO: 9 processes: 5 internal, 4 processwrapper-sandbox.
+INFO: Build completed successfully, 9 total actions
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //service:vehicle_status_service (1 packages loaded, 0 targets configured)
+Analyzing: target //service:vehicle_status_service (1 packages loaded, 0 targets configured)
+
+Analyzing: target //service:vehicle_status_service (88 packages loaded, 458 targets configured)
+
+INFO: Analyzed target //service:vehicle_status_service (93 packages loaded, 485 targets configured).
+INFO: Found 1 target...
+Target //service:vehicle_status_service up-to-date:
+  bazel-bin/service/vehicle_status_service
+INFO: Elapsed time: 3.620s, Critical Path: 0.47s
+INFO: 9 processes: 5 internal, 4 processwrapper-sandbox.
+INFO: Build completed successfully, 9 total actions
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+8087cf8a67342f199bcbf7ba63ee4812b87ca4569c4e82045ad439ad394ac6b3  /tmp/tmp.BP07sNkRZa/a.elf
+8087cf8a67342f199bcbf7ba63ee4812b87ca4569c4e82045ad439ad394ac6b3  /tmp/tmp.BP07sNkRZa/b.elf
+Independent Bazel output bases: byte-identical host ELF PASS

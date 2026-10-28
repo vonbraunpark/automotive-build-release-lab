@@ -1,0 +1,4 @@
+Python AST: PASS
+Shell syntax: PASS
+3 workflow YAML parses: PASS (remote runs not executed)
+SPDX 2.3 official JSON schema: PASS

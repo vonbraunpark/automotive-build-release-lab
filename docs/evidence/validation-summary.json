@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-28",
+  "validated_code_commit": "1b6ed3167af6fcf7fd103dd8eb1b4e3e634a99bf",
+  "host_architecture": "x86_64",
+  "gtest_cases_per_mode": 13,
+  "modes": [
+    "debug",
+    "release"
+  ],
+  "negative_controls_passed": 6,
+  "cli_checks_passed": 7,
+  "fresh_local_checkout": "PASS",
+  "independent_host_elf_comparison": "PASS",
+  "host_binary_sha256": "8087cf8a67342f199bcbf7ba63ee4812b87ca4569c4e82045ad439ad394ac6b3",
+  "package_install": "PASS",
+  "spdx_schema": "PASS",
+  "yocto_build": "NOT_RUN",
+  "qemu_arm64_boot": "NOT_RUN",
+  "github_actions": "NOT_RUN",
+  "github_release": "NOT_CREATED"
+}
