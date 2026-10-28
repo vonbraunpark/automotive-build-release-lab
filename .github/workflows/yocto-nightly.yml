@@ -2,7 +2,10 @@ name: yocto-arm64
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 17 * * 1'
+    - cron: '0 17 * * *'
+defaults:
+  run:
+    shell: bash
 permissions:
   contents: read
 concurrency:

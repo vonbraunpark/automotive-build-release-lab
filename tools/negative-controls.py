@@ -31,7 +31,7 @@ probe.write_text("int main() { int *p = nullptr; return *p; }\n")
 run("static-null-dereference", ["clang-tidy", str(probe), "--warnings-as-errors=*", "--", "-std=c++17"], 1, "Dereference of null pointer")
 probe.write_text("#include <cstdlib>\nint main() { void * volatile p = std::malloc(64); (void)p; return 0; }\n")
 subprocess.run(["g++", "-g", "-O0", str(probe), "-o", str(out / "leak")], check=True)
-run("valgrind-leak", ["valgrind", "--leak-check=full", "--show-leak-kinds=all", "--errors-for-leak-kinds=all", "--error-exitcode=99", str(out / "leak")], 99, "definitely lost")
+run("valgrind-leak", ["valgrind", "--leak-check=full", "--show-leak-kinds=all", "--errors-for-leak-kinds=definite,indirect,possible", "--error-exitcode=99", str(out / "leak")], 99, "definitely lost")
 fixture = root / "tests/fixtures/telemetry.bin"
 data = fixture.read_bytes()
 try:

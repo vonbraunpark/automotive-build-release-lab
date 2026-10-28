@@ -32,7 +32,7 @@ sbom = {
  "downloadLocation":"NOASSERTION", "filesAnalyzed":True, "licenseConcluded":"MIT", "licenseDeclared":"MIT",
  "copyrightText":"NOASSERTION", "packageVerificationCode":{"packageVerificationCodeValue":hashlib.sha1(hashlib.sha1(binary.read_bytes()).hexdigest().encode()).hexdigest()},
  "comment":"Application binary inventory only. Dynamic runtime/OS dependencies are not enumerated; use Yocto create-spdx for image scope."}],
- "files":[{"SPDXID":"SPDXRef-Binary", "fileName":"./bin/vehicle-status-service", "checksums":[{"algorithm":"SHA256", "checksumValue":binary_sha},{"algorithm":"SHA1", "checksumValue":hashlib.sha1(binary.read_bytes()).hexdigest()}], "licenseConcluded":"MIT", "copyrightText":"NOASSERTION"}],
+ "files":[{"SPDXID":"SPDXRef-Binary", "fileName":"./bin/vehicle-status-service", "checksums":[{"algorithm":"SHA256", "checksumValue":binary_sha},{"algorithm":"SHA1", "checksumValue":hashlib.sha1(binary.read_bytes()).hexdigest()}], "fileTypes":["BINARY"], "licenseConcluded":"MIT", "licenseInfoInFiles":["NOASSERTION"], "copyrightText":"NOASSERTION"}],
  "relationships":[{"spdxElementId":"SPDXRef-App", "relationshipType":"CONTAINS", "relatedSpdxElement":"SPDXRef-Binary"}]
 }
 (out / "sbom.spdx.json").write_text(json.dumps(sbom, indent=2)+"\n")
