@@ -50,5 +50,5 @@ finally:
     submodule.rmdir()
     hidden.rename(submodule)
 (out / "results.json").write_text(json.dumps(results, indent=2) + "\n")
-subprocess.run(["bazel", "test", "--config=release", "//..."], cwd=root, check=True)
+subprocess.run(["bazel", "test", "--config=release", "--nocache_test_results", "//..."], cwd=root, check=True)
 print(f"Negative controls detected and original tests restored: {len(results)} PASS")

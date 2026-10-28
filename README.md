@@ -50,6 +50,7 @@ bash tools/ci.sh
 python3 tools/smoke-host.py
 python3 tools/negative-controls.py
 bash tools/reproducibility.sh
+bash tools/clean-checkout.sh  # 로컬 Git/LFS object로 새 checkout 검증
 ```
 
 13개 GTest/GMock case가 2개 Bazel test target에 속합니다. Debug/Release에서 각각 실행합니다.

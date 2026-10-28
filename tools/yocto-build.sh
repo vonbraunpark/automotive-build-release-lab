@@ -32,6 +32,8 @@ CONF
 # pipefail preserves a failed build even when log collection succeeds.
 mkdir -p "$root/out/yocto"
 bitbake vehicle-status 2>&1 | tee "$root/out/yocto/package-build.log"
+find tmp/work -type f -path '*/vehicle-status/*/temp/log.do_*' \
+  -exec cp --parents '{}' "$root/out/yocto/" \;
 bitbake automotive-lab-image 2>&1 | tee "$root/out/yocto/image-build.log"
 bitbake -c testimage automotive-lab-image 2>&1 | tee "$root/out/yocto/testimage.log"
 # Only successful QEMU tests produce this marker; release checks require it.
