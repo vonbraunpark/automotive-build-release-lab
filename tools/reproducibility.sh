@@ -6,7 +6,8 @@ work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 for attempt in a b; do
   bazel --output_base="$work/$attempt" build --config=release //service:vehicle_status_service
-  cp bazel-bin/service/vehicle_status_service "$work/$attempt.elf"
+  bin=$(bazel --output_base="$work/$attempt" info --config=release bazel-bin)
+  cp "$bin/service/vehicle_status_service" "$work/$attempt.elf"
 done
 cmp "$work/a.elf" "$work/b.elf"
 sha256sum "$work/a.elf" "$work/b.elf"

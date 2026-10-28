@@ -12,8 +12,10 @@ root = pathlib.Path(__file__).resolve().parents[1]
 out = root / "out/release"
 out.mkdir(parents=True, exist_ok=True)
 rev = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+subprocess.run(["git", "diff", "--exit-code", "HEAD", "--", "lib", "service", "VERSION", "LICENSE"], cwd=root, check=True)
 version = (root / "VERSION").read_text().strip()
-binary = root / "bazel-bin/service/vehicle_status_service"
+bin_dir = pathlib.Path(subprocess.check_output(["bazel", "info", "--config=release", "bazel-bin"], cwd=root, text=True).strip())
+binary = bin_dir / "service/vehicle_status_service"
 text = subprocess.check_output([str(binary), "--version"], text=True)
 if f"Commit: {rev}" not in text or f"Application version: {version}" not in text:
     raise SystemExit("binary version/revision mismatch")

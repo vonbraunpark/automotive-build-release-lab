@@ -21,5 +21,6 @@ test -z "$(git status --porcelain)"
 bazel build --config=release //...
 bazel test --config=release --nocache_test_results //...
 python3 tools/smoke-host.py
-bazel-bin/service/vehicle_status_service --version
+bin=$(bazel info --config=release bazel-bin)
+"$bin/service/vehicle_status_service" --version
 printf '%s\n' 'Fresh local Git clone + submodule + LFS hydration: PASS'

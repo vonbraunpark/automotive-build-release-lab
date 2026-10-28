@@ -3,7 +3,8 @@ import pathlib
 import struct
 import subprocess
 root = pathlib.Path(__file__).resolve().parents[1]
-binary = root / "bazel-bin/service/vehicle_status_service"
+bin_dir = pathlib.Path(subprocess.check_output(["bazel", "info", "--config=release", "bazel-bin"], cwd=root, text=True).strip())
+binary = bin_dir / "service/vehicle_status_service"
 _, speed, battery = struct.unpack("<4sHB", (root / "tests/fixtures/telemetry.bin").read_bytes())
 for args, code, contains in [(["--self-test"], 0, "Smoke test: PASS"),
                            ([str(speed / 10), str(battery)], 0, "MOVING"),
