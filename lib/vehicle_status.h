@@ -20,7 +20,8 @@ class TimeoutError : public ProviderError {
 class DataProvider {
  public:
   virtual ~DataProvider() = default;
-  // Implementations must enforce this deadline; the library does not preempt blocking I/O.
+  // Implementations must enforce this deadline; the library does not preempt blocking
+  // I/O.
   virtual Status Read(std::chrono::milliseconds timeout) = 0;
 };
 void Validate(const Status& status);

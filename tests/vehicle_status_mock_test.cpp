@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
-#include "lib/vehicle_status.h"
 #include <gmock/gmock.h>
 #include <gtest/gtest.h>
+
+#include "lib/vehicle_status.h"
 
 class MockProvider : public vehicle::DataProvider {
  public:
@@ -11,11 +12,13 @@ TEST(Provider, ReturnsValidatedData) {
   testing::StrictMock<MockProvider> provider;
   EXPECT_CALL(provider, Read(std::chrono::milliseconds(50)))
       .WillOnce(testing::Return(vehicle::Status{42, 75}));
-  EXPECT_EQ(vehicle::ReadValidated(provider, std::chrono::milliseconds(50)).speed_kph, 42);
+  EXPECT_EQ(vehicle::ReadValidated(provider, std::chrono::milliseconds(50)).speed_kph,
+            42);
 }
 TEST(Provider, RejectsInvalidData) {
   testing::StrictMock<MockProvider> provider;
-  EXPECT_CALL(provider, Read(testing::_)).WillOnce(testing::Return(vehicle::Status{-1, 75}));
+  EXPECT_CALL(provider, Read(testing::_))
+      .WillOnce(testing::Return(vehicle::Status{-1, 75}));
   EXPECT_THROW(vehicle::ReadValidated(provider, std::chrono::milliseconds(50)),
                std::invalid_argument);
 }
