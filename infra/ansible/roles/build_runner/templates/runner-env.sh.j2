@@ -1,0 +1,5 @@
+# Managed by Ansible. Source explicitly in the build shell.
+export PATH="{{ runner_root }}/bin:/usr/lib/ccache:$PATH"
+export CCACHE_CONFIGPATH="{{ runner_root }}/ccache.conf"
+export CCACHE_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/automotive-build-runner/ccache"
+

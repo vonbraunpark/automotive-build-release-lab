@@ -1,0 +1,23 @@
+name: native-host-release-rehearsal
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          submodules: recursive
+          lfs: true
+          fetch-depth: 0
+      - name: Host release rehearsal (does not publish)
+        run: python3 tools/release-rehearsal.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: native-host-release-rehearsal
+          path: out/rehearsal/
+          if-no-files-found: error

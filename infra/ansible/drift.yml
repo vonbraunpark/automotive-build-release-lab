@@ -1,0 +1,18 @@
+---
+- name: Inject ccache configuration drift on disposable lab runner
+  hosts: build_runners
+  gather_facts: false
+  become: true
+  vars:
+    runner_root: /opt/automotive-build-runner
+    runner_validate_drift: false
+  tasks:
+    - name: Require explicit drift-test opt in
+      ansible.builtin.assert:
+        that: runner_validate_drift | bool
+    - name: Alter only the lab managed ccache policy
+      ansible.builtin.copy:
+        dest: '{{ runner_root }}/ccache.conf'
+        content: "max_size = 9G\ncompression = false\n"
+        mode: '0644'
+

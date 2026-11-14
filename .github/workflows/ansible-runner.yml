@@ -1,0 +1,31 @@
+name: ansible-ubuntu-build-runner
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          submodules: recursive
+          lfs: true
+          fetch-depth: 0
+      - name: Install pinned Ansible controller
+        run: |
+          python3 -m venv /tmp/lab-ansible
+          /tmp/lab-ansible/bin/pip install -r infra/ansible/requirements.txt
+      - name: Configure, rerun, repair drift and execute C++ build
+        run: |
+          export PATH="/tmp/lab-ansible/bin:$PATH"
+          python3 infra/ansible/validate.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: ansible-runner-evidence
+          path: |
+            out/ansible/
+            out/rehearsal/
+          if-no-files-found: error

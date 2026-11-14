@@ -1,0 +1,28 @@
+---
+- name: Execute C++ release rehearsal on configured runner
+  hosts: build_runners
+  gather_facts: false
+  become: false
+  vars:
+    runner_root: /opt/automotive-build-runner
+    runner_project_dir: '{{ playbook_dir }}/../..'
+  tasks:
+    - name: Build and verify real C++ candidate
+      ansible.builtin.shell: |
+        set -euo pipefail
+        source "$RUNNER_ENV"
+        python3 tools/release-rehearsal.py
+        python3 tools/verify-ccache.py
+        ccache --show-stats
+      args:
+        executable: /bin/bash
+        chdir: '{{ runner_project_dir }}'
+      environment:
+        RUNNER_ENV: '{{ runner_root }}/runner-env.sh'
+      register: runner_build
+      changed_when: true
+
+    - name: Display build result
+      ansible.builtin.debug:
+        var: runner_build.stdout_lines
+
