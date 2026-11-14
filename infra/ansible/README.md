@@ -1,6 +1,8 @@
 # Ubuntu Build Runner
 
-대상: Ubuntu 24.04 amd64, Python 3.12. 구성 관리에는 Ansible core 2.19.3을 사용한다.
+대상: Ubuntu 22.04/24.04 amd64. 20.04는 `runner_allow_legacy_ubuntu=true`를 지정한 호환성 시험만 허용한다.
+제어 노드는 Python 3.12 + Ansible core 2.19.3으로 구성하고, 대상은 배포판 기본 Python을 사용한다.
+특히 Ubuntu 22.04 기본 Python 3.10에는 이 Ansible 버전의 제어 노드를 그대로 설치할 수 없다.
 기존 C++ 차량 상태 CLI의 호스트 릴리스 리허설을 실제 실행하는 독립형 빌드 실행 환경이다.
 GitHub/GitLab에 등록한 상주 Runner agent는 설치하지 않으며 등록 토큰도 요구하지 않는다.
 
@@ -10,7 +12,7 @@ GitHub/GitLab에 등록한 상주 Runner agent는 설치하지 않으며 등록 
 - Bazel 7.4.1: 다운로드 SHA256 검증, 전용 경로 설치 및 버전 확인.
 - ccache: 1G 제한과 압축 정책을 template으로 관리.
 - 빌드 셸이 명시적으로 읽는 환경 파일. 사용자 전체 shell 설정은 변경하지 않는다.
-- 선택 품질 도구: `runner_install_quality_tools=true`일 때 LLVM 18 도구와 Valgrind 설치.
+- 선택 품질 도구: Ubuntu 24.04에서 `runner_install_quality_tools=true`일 때 LLVM 18 도구와 Valgrind 설치. 다른 버전에서는 명시적으로 거부한다.
 
 APT 패키지는 Ubuntu 저장소의 `state: present`이며 버전을 고정하지 않는다.
 Ansible core와 Bazel만 버전을 고정했다. 전체 도구 체인의 재현 가능한 공급망 lock이라고 표현하지 않는다.
@@ -18,7 +20,7 @@ Ansible core와 Bazel만 버전을 고정했다. 전체 도구 체인의 재현 
 
 ## Ubuntu VM 또는 WSL2에서 실행
 
-Ubuntu 24.04 amd64와 sudo 권한이 있는 전용 실습 환경을 사용한다.
+아래 로컬 제어 노드 bootstrap 명령은 Ubuntu 24.04 amd64와 sudo 권한이 있는 전용 실습 환경 기준이다.
 bootstrap 단계는 Ansible 실행에 필요한 Python·패키지 모듈만 준비한다.
 
 ```bash
@@ -67,6 +69,35 @@ ansible-playbook build.yml
 이 마일스톤의 실제 빌드는 g++ 기반이다. Bazel은 고정 바이너리 설치와 `--version` 확인 대상이다.
 기존 Bazel 품질 workflow, Yocto/BitBake ARM64 이미지, QEMU, 서비스형 Runner, Terraform, ArgoCD는 별도 완료 증거가 필요하다.
 호스트 리허설이 성공해도 `final_release: BLOCKED`가 유지되는 것이 정상이다.
+
+## 여러 Ubuntu 버전 검증
+
+동일한 role을 20.04/22.04/24.04 rootfs에 실행하는 `validate-rootfs.py`를 추가했다.
+대상별 Python, 컴파일러와 ccache는 해당 Ubuntu 저장소 패키지를 그대로 사용한다.
+제어 노드는 별도로 Python 3.12를 사용하고, `community.general.chroot` 연결 플러그인으로 대상 Python에 모듈을 실행한다.
+이 연결 플러그인은 Ansible core 기본 포함이 아니므로 먼저 고정한 collection을 설치한다.
+
+```bash
+ansible-galaxy collection install -r infra/ansible/collections.yml
+# 공식 rootfs, Python/python3-apt/CA, /dev/shm, 프로젝트 /lab을 준비한 후:
+unshare -Urmpf --mount-proc="$ROOTFS/proc" \
+  python3 infra/ansible/validate-rootfs.py --rootfs "$ROOTFS" --version 22.04
+```
+
+`python3`와 `ansible-playbook`은 제어 노드의 Python 3.12 환경을 가리켜야 한다.
+20.04 검증에는 `--version 20.04 --allow-legacy`를 사용한다.
+20.04에서는 기본 거부 검사를 먼저 실행하여 changed=0/failed=1을 확인한 다음 명시적으로 허용하고 실제 빌드를 진행한다.
+
+대상마다 구성 → 재실행 변경 0 → drift 삽입 → 변경 1로 복구 → 재실행 변경 0 → 실제 빌드·ccache 검증을 수행한다.
+증거는 `out/ubuntu-matrix/<version>/`에 각각 보존한다.
+새 matrix의 결과 보고서는 `docs/ubuntu-matrix-validation-20261115.md`를 확인한다.
+
+SSH로 실제 VM을 관리할 때도 Ubuntu 24.04 등 별도 제어 노드에서 대상의 `/usr/bin/python3`을 사용하면 된다.
+해당 VM에 소스를 배치하고 `build.yml`의 `runner_project_dir`을 실제 소스 경로로 지정한다.
+이 프로젝트의 matrix 결과는 rootfs 사용자 공간 검증이며 VM/SSH 실행 성공 기록은 아니다.
+
+GitHub Actions 구성은 Ubuntu 22.04/24.04 matrix와 Python 3.12 setup을 사용한다.
+20.04 hosted runner 및 원격 실행 성공은 이 설정만으로 주장하지 않는다.
 
 공식 문서:
 - https://docs.ansible.com/ansible/latest/collections/ansible/builtin/apt_module.html

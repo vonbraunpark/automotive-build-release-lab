@@ -2,6 +2,8 @@
 
 Ansible 확장: [Ubuntu Runner 실행 방법](infra/ansible/README.md) · [2026-11-15 실제 검증 결과](docs/ansible-runner-validation-20261115.md).
 
+최신 다중 버전 결과: [Ubuntu 20.04·22.04·24.04 검증](docs/ubuntu-matrix-validation-20261115.md).
+
 자동차 임베디드 Linux용 C++ 라이브러리와 CLI의 빌드·검증·이미지 패키징 파이프라인.
 기존 `furiosa-build-release-lab`과 분리한 개인 학습/포트폴리오 프로젝트입니다.
 현재 구현은 차량 상태 분류 **CLI**이며 상주 daemon, CAN 연결 또는 실차 제어 서비스가 아닙니다.
