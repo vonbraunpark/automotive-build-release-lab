@@ -1,11 +1,16 @@
 ---
-- name: Require Ubuntu 24.04 amd64
+- name: Require a supported Ubuntu amd64 target
   ansible.builtin.assert:
     that:
       - ansible_facts['distribution'] == 'Ubuntu'
-      - ansible_facts['distribution_version'] == '24.04'
+      - ansible_facts['distribution_version'] in ['22.04', '24.04'] or (ansible_facts['distribution_version'] == '20.04' and runner_allow_legacy_ubuntu | bool)
       - ansible_facts['architecture'] == 'x86_64'
-    fail_msg: This role targets Ubuntu 24.04 amd64 only.
+    fail_msg: Ubuntu 22.04/24.04 amd64 required; 20.04 compatibility testing requires explicit legacy opt-in.
+
+- name: Limit optional LLVM 18 package installation to Ubuntu 24.04
+  ansible.builtin.assert:
+    that: not (runner_install_quality_tools | bool) or ansible_facts['distribution_version'] == '24.04'
+    fail_msg: Optional LLVM 18 quality package installation is currently supported on Ubuntu 24.04 only.
 
 - name: Install build dependencies
   ansible.builtin.apt:
