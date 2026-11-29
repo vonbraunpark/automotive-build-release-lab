@@ -2,7 +2,7 @@ from oeqa.runtime.case import OERuntimeTestCase
 from oeqa.core.decorator.depends import OETestDepends
 
 class AutomotiveVehicleStatus(OERuntimeTestCase):
-    @OETestDepends("ssh.SSHTest.test_ssh")
+    @OETestDepends(["ssh.SSHTest.test_ssh"])
     def test_vehicle_status(self):
         code, arch = self.target.run("uname -m")
         self.assertEqual(code, 0)
