@@ -1,0 +1,43 @@
+
+PLAY [Execute C++ release rehearsal on configured runner] **********************
+
+TASK [Build and verify real C++ candidate] *************************************
+changed: [ubuntu2204]
+
+TASK [Display build result] ****************************************************
+ok: [ubuntu2204] => {
+    "runner_build.stdout_lines": [
+        "PASS candidate inventory and SHA256",
+        "PASS fresh-directory installed CLI: 8 scenarios",
+        "PASS same-toolchain two-path binary and package reproducibility",
+        "PASS tag mismatch -> BLOCKED: tag/version mismatch",
+        "PASS malformed tag -> BLOCKED: invalid stable SemVer tag",
+        "PASS tamper -> BLOCKED: checksum mismatch: vehicle-status-0.1.0-linux-x86_64.tar.gz",
+        "PASS missing -> BLOCKED: missing or extra candidate asset",
+        "PASS extra -> BLOCKED: missing or extra candidate asset",
+        "PASS traversal -> BLOCKED: invalid checksum inventory",
+        "PASS duplicate -> BLOCKED: invalid checksum inventory",
+        "PASS binary-manifest -> BLOCKED: binary/manifest mismatch",
+        "PASS ARM64 final-release gate -> BLOCKED: ARM64 evidence missing: validated-commit, package-build.log, image-build.log, testimage.log, deploy, spdx",
+        "HOST REHEARSAL PASS; FINAL ARM64 RELEASE BLOCKED",
+        "{\"status\": \"PASS\", \"cache_hits_delta\": 1, \"object_sha256\": \"1e0d81e2e103ca8bcc9bf70693bb06770a2483169b2cd09943c2c3c6be702274\"}",
+        "Summary:",
+        "  Hits:               1 /    2 (50.00 %)",
+        "    Direct:           1 /    2 (50.00 %)",
+        "    Preprocessed:     0 /    1 (0.00 %)",
+        "  Misses:             1",
+        "    Direct:           1",
+        "    Preprocessed:     1",
+        "  Uncacheable:        6",
+        "Primary storage:",
+        "  Hits:               2 /    4 (50.00 %)",
+        "  Misses:             2",
+        "  Cache size (GB): 0.00 / 1.00 (0.00 %)",
+        "",
+        "Use the -v/--verbose option for more details."
+    ]
+}
+
+PLAY RECAP *********************************************************************
+ubuntu2204                 : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

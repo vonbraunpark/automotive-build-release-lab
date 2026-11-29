@@ -1,0 +1,17 @@
+
+PLAY [Execute C++ release rehearsal on configured runner] **********************
+
+TASK [Build and verify real C++ candidate] *************************************
+[ERROR]: Task failed: Module failed: Unable to change directory before execution: [Errno 2] No such file or directory: b'/home/user/build-release-infra-restore/work/project/automotive-build-release-lab/infra/ansible/../..'
+Origin: /home/user/build-release-infra-restore/work/project/automotive-build-release-lab/infra/ansible/build.yml:10:7
+
+ 8     runner_project_dir: '{{ playbook_dir }}/../..'
+ 9   tasks:
+10     - name: Build and verify real C++ candidate
+         ^ column 7
+
+fatal: [ubuntu2204]: FAILED! => {"changed": true, "cmd": "set -euo pipefail\nsource \"$RUNNER_ENV\"\npython3 tools/release-rehearsal.py\npython3 tools/verify-ccache.py\nccache --show-stats\n", "delta": null, "end": null, "msg": "Unable to change directory before execution.", "rc": null, "start": null, "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+
+PLAY RECAP *********************************************************************
+ubuntu2204                 : ok=0    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+
