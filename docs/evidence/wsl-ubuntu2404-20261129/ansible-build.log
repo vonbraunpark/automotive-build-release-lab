@@ -1,0 +1,39 @@
+
+PLAY [Execute C++ release rehearsal on configured runner] **********************
+
+TASK [Build and verify real C++ candidate] *************************************
+changed: [localhost]
+
+TASK [Display build result] ****************************************************
+ok: [localhost] => {
+    "runner_build.stdout_lines": [
+        "PASS candidate inventory and SHA256",
+        "PASS fresh-directory installed CLI: 8 scenarios",
+        "PASS same-toolchain two-path binary and package reproducibility",
+        "PASS tag mismatch -> BLOCKED: tag/version mismatch",
+        "PASS malformed tag -> BLOCKED: invalid stable SemVer tag",
+        "PASS tamper -> BLOCKED: checksum mismatch: vehicle-status-0.1.0-linux-x86_64.tar.gz",
+        "PASS missing -> BLOCKED: missing or extra candidate asset",
+        "PASS extra -> BLOCKED: missing or extra candidate asset",
+        "PASS traversal -> BLOCKED: invalid checksum inventory",
+        "PASS duplicate -> BLOCKED: invalid checksum inventory",
+        "PASS binary-manifest -> BLOCKED: binary/manifest mismatch",
+        "PASS ARM64 final-release gate -> BLOCKED: ARM64 evidence missing: validated-commit, package-build.log, image-build.log, testimage.log, deploy, spdx",
+        "HOST REHEARSAL PASS; FINAL ARM64 RELEASE BLOCKED",
+        "{\"status\": \"PASS\", \"cache_hits_delta\": 1, \"object_sha256\": \"bd94417ebe4a828e34df091801814a0667624357d39af09b87f8e2a1a3863740\"}",
+        "Cacheable calls:     2 /   8 (25.00%)",
+        "  Hits:              1 /   2 (50.00%)",
+        "    Direct:          1 /   1 (100.0%)",
+        "    Preprocessed:    0 /   1 ( 0.00%)",
+        "  Misses:            1 /   2 (50.00%)",
+        "Uncacheable calls:   6 /   8 (75.00%)",
+        "Local storage:",
+        "  Cache size (GB): 0.0 / 1.0 ( 0.00%)",
+        "  Hits:              1 /   2 (50.00%)",
+        "  Misses:            1 /   2 (50.00%)"
+    ]
+}
+
+PLAY RECAP *********************************************************************
+localhost                  : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
