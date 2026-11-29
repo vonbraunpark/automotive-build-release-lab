@@ -1,0 +1,4 @@
+ubuntu2204 | SUCCESS => {
+    "changed": false,
+    "ping": "pong"
+}
