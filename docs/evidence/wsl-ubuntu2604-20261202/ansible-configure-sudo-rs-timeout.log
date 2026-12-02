@@ -1,0 +1,10 @@
+
+PLAY [Configure Ubuntu build runner] *******************************************
+
+TASK [Gathering Facts] *********************************************************
+[ERROR]: Task failed: Timeout (12s) waiting for privilege escalation prompt:
+fatal: [ubuntu2604]: UNREACHABLE! => {"changed": false, "msg": "Task failed: Timeout (12s) waiting for privilege escalation prompt:", "unreachable": true}
+
+PLAY RECAP *********************************************************************
+ubuntu2604                 : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+

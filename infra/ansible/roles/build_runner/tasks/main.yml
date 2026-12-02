@@ -3,9 +3,9 @@
   ansible.builtin.assert:
     that:
       - ansible_facts['distribution'] == 'Ubuntu'
-      - ansible_facts['distribution_version'] in ['22.04', '24.04'] or (ansible_facts['distribution_version'] == '20.04' and runner_allow_legacy_ubuntu | bool)
+      - ansible_facts['distribution_version'] in ['22.04', '24.04'] or (ansible_facts['distribution_version'] == '20.04' and runner_allow_legacy_ubuntu | bool) or (ansible_facts['distribution_version'] == '26.04' and runner_allow_experimental_ubuntu | bool)
       - ansible_facts['architecture'] == 'x86_64'
-    fail_msg: Ubuntu 22.04/24.04 amd64 required; 20.04 compatibility testing requires explicit legacy opt-in.
+    fail_msg: Ubuntu 22.04/24.04 amd64 required; 20.04 requires legacy opt-in; 26.04 requires experimental opt-in.
 
 - name: Limit optional LLVM 18 package installation to Ubuntu 24.04
   ansible.builtin.assert:

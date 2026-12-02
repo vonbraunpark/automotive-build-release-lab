@@ -1,0 +1,43 @@
+
+PLAY [Configure Ubuntu build runner] *******************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [ubuntu2604]
+
+TASK [build_runner : Require a supported Ubuntu amd64 target] ******************
+ok: [ubuntu2604] => {
+    "changed": false,
+    "msg": "All assertions passed"
+}
+
+TASK [build_runner : Limit optional LLVM 18 package installation to Ubuntu 24.04] ***
+ok: [ubuntu2604] => {
+    "changed": false,
+    "msg": "All assertions passed"
+}
+
+TASK [build_runner : Install build dependencies] *******************************
+changed: [ubuntu2604]
+
+TASK [build_runner : Install optional quality dependencies] ********************
+skipping: [ubuntu2604]
+
+TASK [build_runner : Create managed directories] *******************************
+changed: [ubuntu2604] => (item=/opt/automotive-build-runner)
+changed: [ubuntu2604] => (item=/opt/automotive-build-runner/bin)
+
+TASK [build_runner : Install checksum-pinned Bazel binary] *********************
+changed: [ubuntu2604]
+
+TASK [build_runner : Manage ccache policy] *************************************
+changed: [ubuntu2604]
+
+TASK [build_runner : Manage explicit runner environment] ***********************
+changed: [ubuntu2604]
+
+TASK [build_runner : Verify pinned Bazel version] ******************************
+ok: [ubuntu2604]
+
+PLAY RECAP *********************************************************************
+ubuntu2604                 : ok=9    changed=5    unreachable=0    failed=0    skipped=1    rescued=0    ignored=0   
+
