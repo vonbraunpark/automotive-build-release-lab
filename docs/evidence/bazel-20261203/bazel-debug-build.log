@@ -1,0 +1,23 @@
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+
+Analyzing: 5 targets (76 packages loaded, 14 targets configured)
+[2 / 2] no actions running
+Analyzing: 5 targets (91 packages loaded, 573 targets configured)
+[2 / 2] no actions running
+INFO: Analyzed 5 targets (91 packages loaded, 577 targets configured).
+[25 / 47] [Prepa] Compiling googletest/src/gtest.cc ... (2 actions, 1 running)
+[29 / 47] Compiling googletest/src/gtest.cc; 1s linux-sandbox ... (3 actions, 2 running)
+[33 / 47] Compiling googlemock/src/gmock-internal-utils.cc; 0s linux-sandbox ... (3 actions, 2 running)
+[34 / 47] Compiling tests/vehicle_status_mock_test.cpp; 1s linux-sandbox ... (3 actions, 2 running)
+[38 / 47] Compiling googletest/src/gtest-filepath.cc; 0s linux-sandbox ... (3 actions, 2 running)
+[43 / 47] [Prepa] Linking external/googletest~/libgtest.so
+INFO: Found 5 targets...
+INFO: Elapsed time: 10.953s, Critical Path: 3.26s
+INFO: 47 processes: 20 internal, 27 linux-sandbox.
+INFO: Build completed successfully, 47 total actions
