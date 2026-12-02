@@ -1,0 +1,8 @@
+89220e71210fe3907e11b2ea6cc98af1a7ff502022e79f3b9717245f71f17f31  ./ansible/ccache.json
+4d3c106b205ccabea8c6c6524b0f18f210d3c9951e944369efd17a205ac1c420  ./rehearsal/candidate/SHA256SUMS
+c545fdc5fd6ea6f51dac587df08912dcd6ecb7f2728cbb95ccd8133565869399  ./rehearsal/candidate/manifest.json
+92468128b0a337dd6dc24ffb4d731d6171c51bce18ff3a367a6414dc8b48f065  ./rehearsal/candidate/vehicle-status-0.1.0-linux-x86_64.tar.gz
+026526fdb04464df38c546e37469f48b4c936be3eed8bc9de32fcb94ef438247  ./rehearsal/debug.xml
+75cda56bea55db9db7331706884d0fbb31dd42582c23f3a49cf781e3bc2bdaef  ./rehearsal/execution.log
+e36ff3af895784ad04f187a73d06859279332afd94fff230bda536d8104272ad  ./rehearsal/release.xml
+9e61a533125f5139335de9149b181b4de037828f399391ecf4c72e1b6849c2bc  ./rehearsal/summary.json

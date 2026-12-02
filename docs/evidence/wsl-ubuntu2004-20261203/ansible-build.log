@@ -1,0 +1,43 @@
+
+PLAY [Execute C++ release rehearsal on configured runner] **********************
+
+TASK [Build and verify real C++ candidate] *************************************
+changed: [ubuntu2004]
+
+TASK [Display build result] ****************************************************
+ok: [ubuntu2004] => {
+    "runner_build.stdout_lines": [
+        "PASS candidate inventory and SHA256",
+        "PASS fresh-directory installed CLI: 8 scenarios",
+        "PASS same-toolchain two-path binary and package reproducibility",
+        "PASS tag mismatch -> BLOCKED: tag/version mismatch",
+        "PASS malformed tag -> BLOCKED: invalid stable SemVer tag",
+        "PASS tamper -> BLOCKED: checksum mismatch: vehicle-status-0.1.0-linux-x86_64.tar.gz",
+        "PASS missing -> BLOCKED: missing or extra candidate asset",
+        "PASS extra -> BLOCKED: missing or extra candidate asset",
+        "PASS traversal -> BLOCKED: invalid checksum inventory",
+        "PASS duplicate -> BLOCKED: invalid checksum inventory",
+        "PASS binary-manifest -> BLOCKED: binary/manifest mismatch",
+        "PASS ARM64 final-release gate -> BLOCKED: ARM64 evidence missing: validated-commit, package-build.log, image-build.log, testimage.log, deploy, spdx",
+        "HOST REHEARSAL PASS; FINAL ARM64 RELEASE BLOCKED",
+        "{\"status\": \"PASS\", \"cache_hits_delta\": 1, \"object_sha256\": \"2f173a79d7349b7c04452aa8382a905ab97afcab4b4b9734d37a5e06fdecdba2\"}",
+        "cache directory                     /home/user/.cache/automotive-build-runner/ccache",
+        "primary config                      /opt/automotive-build-runner/ccache.conf",
+        "secondary config      (readonly)    ",
+        "stats updated                       Thu Dec  3 00:06:33 2026",
+        "cache hit (direct)                     1",
+        "cache hit (preprocessed)               0",
+        "cache miss                             1",
+        "cache hit rate                     50.00 %",
+        "multiple source files                  4",
+        "no input file                          2",
+        "cleanups performed                     0",
+        "files in cache                         2",
+        "cache size                          12.3 kB",
+        "max cache size                       1.0 GB"
+    ]
+}
+
+PLAY RECAP *********************************************************************
+ubuntu2004                 : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
