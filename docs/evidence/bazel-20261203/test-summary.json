@@ -1,0 +1,41 @@
+{
+  "debug": {
+    "tests": 13,
+    "targets": [
+      {
+        "target": "vehicle_status_test",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "target": "vehicle_status_mock_test",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ]
+  },
+  "release": {
+    "tests": 13,
+    "targets": [
+      {
+        "target": "vehicle_status_test",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "target": "vehicle_status_mock_test",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ]
+  },
+  "total_tests": 26
+}

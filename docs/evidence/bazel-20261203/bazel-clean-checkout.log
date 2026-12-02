@@ -1,0 +1,51 @@
+Cloning into '/tmp/tmp.hAmZiQPriR/checkout'...
+Updated Git hooks.
+Git LFS initialized.
+Checking out LFS objects: 100% (1/1), 7 B | 0 B/s, done.
+Submodule 'third_party/googletest' (https://github.com/google/googletest.git) registered for path 'third_party/googletest'
+Cloning into '/tmp/tmp.hAmZiQPriR/checkout/third_party/googletest'...
+Submodule path 'third_party/googletest': checked out 'b514bdc898e2951020cbdca1304b75f5950d1f59'
+Inputs: submodule revision and hydrated LFS telemetry fixture PASS
+Starting local Bazel server and connecting to it...
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+
+Analyzing: 5 targets (91 packages loaded, 546 targets configured)
+[2 / 2] no actions running
+INFO: Analyzed 5 targets (96 packages loaded, 577 targets configured).
+[26 / 50] Compiling googlemock/src/gmock_main.cc; 0s linux-sandbox ... (2 actions running)
+[29 / 50] Compiling googletest/src/gtest.cc; 1s linux-sandbox ... (2 actions running)
+[30 / 50] Compiling googletest/src/gtest.cc; 2s linux-sandbox ... (2 actions, 1 running)
+[33 / 50] Compiling googletest/src/gtest.cc; 3s linux-sandbox ... (2 actions, 1 running)
+[35 / 50] Compiling googlemock/src/gmock-internal-utils.cc; 0s linux-sandbox ... (3 actions, 2 running)
+[37 / 50] Compiling googletest/src/gtest-printers.cc; 0s linux-sandbox ... (3 actions, 2 running)
+[39 / 50] Compiling googletest/src/gtest-port.cc; 0s linux-sandbox ... (3 actions, 2 running)
+[42 / 50] Compiling googlemock/src/gmock-spec-builders.cc; 0s linux-sandbox ... (3 actions, 2 running)
+[45 / 50] Compiling googlemock/src/gmock.cc; 0s linux-sandbox
+INFO: Found 5 targets...
+INFO: Elapsed time: 14.137s, Critical Path: 4.93s
+INFO: 50 processes: 21 internal, 29 linux-sandbox.
+INFO: Build completed successfully, 50 total actions
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed 5 targets (0 packages loaded, 6 targets configured).
+INFO: Found 3 targets and 2 test targets...
+INFO: Elapsed time: 0.272s, Critical Path: 0.06s
+INFO: 3 processes: 1 internal, 2 linux-sandbox.
+INFO: Build completed successfully, 3 total actions
+//tests:vehicle_status_mock_test                                         PASSED in 0.0s
+//tests:vehicle_status_test                                              PASSED in 0.0s
+
+Executed 2 out of 2 tests: 2 tests pass.
+There were tests whose specified size is too big. Use the --test_verbose_timeout_warnings command line option to see which ones these are.
+CLI fixture and input rejection: 7 PASS
+Application version: 0.1.0
+Commit: e8a41edd8e96af85cff7582cfad420ba89e75ff1
+Fresh local Git clone + submodule + LFS hydration: PASS

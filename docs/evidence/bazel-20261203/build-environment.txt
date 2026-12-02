@@ -1,0 +1,11 @@
+OS: Ubuntu 24.04.5 LTS
+x86_64
+bazel 7.4.1
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+e8a41edd8e96af85cff7582cfad420ba89e75ff1
+ b514bdc898e2951020cbdca1304b75f5950d1f59 third_party/googletest (v1.15.2)
+319bb796f8 * tests/fixtures/telemetry.bin

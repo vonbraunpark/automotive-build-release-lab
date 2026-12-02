@@ -1,0 +1,20 @@
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+WARNING: Build option --compilation_mode has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed 5 targets (0 packages loaded, 577 targets configured).
+[16 / 41] Compiling googletest/src/gtest.cc; 1s linux-sandbox ... (2 actions, 1 running)
+[25 / 50] Compiling googletest/src/gtest.cc; 2s linux-sandbox ... (2 actions running)
+[28 / 50] Compiling googletest/src/gtest.cc; 3s linux-sandbox ... (2 actions running)
+[34 / 50] Compiling googlemock/src/gmock-internal-utils.cc; 0s linux-sandbox ... (3 actions, 2 running)
+[37 / 50] [Prepa] Compiling googlemock/src/gmock.cc ... (2 actions, 1 running)
+[39 / 50] [Prepa] Compiling googletest/src/gtest-assertion-result.cc ... (3 actions, 1 running)
+[42 / 50] [Prepa] Compiling googletest/src/gtest-filepath.cc ... (3 actions, 1 running)
+[46 / 50] [Prepa] Linking external/googletest~/libgtest.so
+INFO: Found 5 targets...
+INFO: Elapsed time: 10.094s, Critical Path: 4.89s
+INFO: 50 processes: 21 internal, 29 linux-sandbox.
+INFO: Build completed successfully, 50 total actions
