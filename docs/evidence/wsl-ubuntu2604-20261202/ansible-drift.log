@@ -1,0 +1,15 @@
+
+PLAY [Inject ccache configuration drift on disposable lab runner] **************
+
+TASK [Require explicit drift-test opt in] **************************************
+ok: [ubuntu2604] => {
+    "changed": false,
+    "msg": "All assertions passed"
+}
+
+TASK [Alter only the lab managed ccache policy] ********************************
+changed: [ubuntu2604]
+
+PLAY RECAP *********************************************************************
+ubuntu2604                 : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
