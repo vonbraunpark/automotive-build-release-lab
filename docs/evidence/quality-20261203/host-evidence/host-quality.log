@@ -1,0 +1,399 @@
+Inputs: submodule revision and hydrated LFS telemetry fixture PASS
+Extracting Bazel installation...
+Starting local Bazel server and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+
+Analyzing: 5 targets (80 packages loaded, 14 targets configured)
+[2 / 2] no actions running
+Analyzing: 5 targets (80 packages loaded, 14 targets configured)
+[2 / 2] no actions running
+Analyzing: 5 targets (91 packages loaded, 550 targets configured)
+[2 / 2] no actions running
+Analyzing: 5 targets (96 packages loaded, 571 targets configured)
+[2 / 2] no actions running
+INFO: Analyzed 5 targets (96 packages loaded, 581 targets configured).
+[12 / 41] [Prepa] Writing repo mapping manifest for //tests:vehicle_status_mock_test ... (2 actions, 1 running)
+[16 / 42] Compiling googletest/src/gtest.cc; 2s processwrapper-sandbox ... (2 actions running)
+[19 / 42] Compiling googletest/src/gtest-typed-test.cc; 0s processwrapper-sandbox ... (3 actions, 2 running)
+[22 / 42] Compiling googletest/src/gtest-printers.cc; 0s processwrapper-sandbox ... (2 actions running)
+[26 / 42] Compiling googlemock/src/gmock_main.cc; 0s processwrapper-sandbox ... (3 actions, 2 running)
+[33 / 42] Compiling googlemock/src/gmock-spec-builders.cc; 0s processwrapper-sandbox ... (2 actions, 1 running)
+[36 / 42] Compiling googlemock/src/gmock-internal-utils.cc; 0s processwrapper-sandbox ... (2 actions, 1 running)
+[45 / 47] Compiling tests/vehicle_status_mock_test.cpp; 1s processwrapper-sandbox
+INFO: Found 5 targets...
+INFO: Elapsed time: 18.969s, Critical Path: 3.61s
+INFO: 47 processes: 20 internal, 27 processwrapper-sandbox.
+INFO: Build completed successfully, 47 total actions
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed 5 targets (0 packages loaded, 0 targets configured).
+INFO: From Testing //tests:vehicle_status_test:
+==================== Test output for //tests:vehicle_status_test:
+Running main() from gmock_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from Status
+[ RUN      ] Status.Parked
+[       OK ] Status.Parked (0 ms)
+[ RUN      ] Status.Moving
+[       OK ] Status.Moving (0 ms)
+[ RUN      ] Status.LowBatteryBoundary
+[       OK ] Status.LowBatteryBoundary (0 ms)
+[ RUN      ] Status.AboveLowBoundary
+[       OK ] Status.AboveLowBoundary (0 ms)
+[ RUN      ] Status.UpperBoundaries
+[       OK ] Status.UpperBoundaries (0 ms)
+[ RUN      ] Status.LowerBoundaries
+[       OK ] Status.LowerBoundaries (0 ms)
+[ RUN      ] Status.InvalidSpeed
+[       OK ] Status.InvalidSpeed (0 ms)
+[ RUN      ] Status.InvalidBattery
+[       OK ] Status.InvalidBattery (0 ms)
+[----------] 8 tests from Status (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 8 tests.
+================================================================================
+INFO: From Testing //tests:vehicle_status_mock_test:
+==================== Test output for //tests:vehicle_status_mock_test:
+Running main() from gmock_main.cc
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from Provider
+[ RUN      ] Provider.ReturnsValidatedData
+[       OK ] Provider.ReturnsValidatedData (0 ms)
+[ RUN      ] Provider.RejectsInvalidData
+[       OK ] Provider.RejectsInvalidData (0 ms)
+[ RUN      ] Provider.PropagatesTimeout
+[       OK ] Provider.PropagatesTimeout (0 ms)
+[ RUN      ] Provider.PropagatesIoError
+[       OK ] Provider.PropagatesIoError (0 ms)
+[ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+[       OK ] Provider.InvalidTimeoutDoesNotCallProvider (0 ms)
+[----------] 5 tests from Provider (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 5 tests.
+================================================================================
+INFO: Found 3 targets and 2 test targets...
+INFO: Elapsed time: 0.197s, Critical Path: 0.06s
+INFO: 3 processes: 1 internal, 2 processwrapper-sandbox.
+INFO: Build completed successfully, 3 total actions
+//tests:vehicle_status_mock_test                                         PASSED in 0.0s
+//tests:vehicle_status_test                                              PASSED in 0.0s
+
+Executed 2 out of 2 tests: 2 tests pass.
+There were tests whose specified size is too big. Use the --test_verbose_timeout_warnings command line option to see which ones these are.
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+WARNING: Build option --compilation_mode has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed 5 targets (0 packages loaded, 581 targets configured).
+[16 / 43] Compiling googletest/src/gtest.cc; 1s processwrapper-sandbox ... (2 actions running)
+[22 / 47] Compiling googletest/src/gtest.cc; 2s processwrapper-sandbox ... (2 actions running)
+[29 / 50] Compiling googletest/src/gtest.cc; 3s processwrapper-sandbox ... (3 actions, 2 running)
+[32 / 50] Compiling googletest/src/gtest.cc; 4s processwrapper-sandbox ... (2 actions running)
+[35 / 50] Compiling googlemock/src/gmock-matchers.cc; 0s processwrapper-sandbox ... (3 actions, 2 running)
+[38 / 50] [Prepa] Compiling googlemock/src/gmock.cc ... (2 actions, 1 running)
+[41 / 50] Compiling googletest/src/gtest-printers.cc; 0s processwrapper-sandbox ... (2 actions, 1 running)
+[44 / 50] [Prepa] Compiling googletest/src/gtest-matchers.cc ... (2 actions, 1 running)
+INFO: Found 5 targets...
+INFO: Elapsed time: 10.411s, Critical Path: 4.77s
+INFO: 50 processes: 21 internal, 29 processwrapper-sandbox.
+INFO: Build completed successfully, 50 total actions
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed 5 targets (0 packages loaded, 0 targets configured).
+INFO: From Testing //tests:vehicle_status_test:
+==================== Test output for //tests:vehicle_status_test:
+Running main() from gmock_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from Status
+[ RUN      ] Status.Parked
+[       OK ] Status.Parked (0 ms)
+[ RUN      ] Status.Moving
+[       OK ] Status.Moving (0 ms)
+[ RUN      ] Status.LowBatteryBoundary
+[       OK ] Status.LowBatteryBoundary (0 ms)
+[ RUN      ] Status.AboveLowBoundary
+[       OK ] Status.AboveLowBoundary (0 ms)
+[ RUN      ] Status.UpperBoundaries
+[       OK ] Status.UpperBoundaries (0 ms)
+[ RUN      ] Status.LowerBoundaries
+[       OK ] Status.LowerBoundaries (0 ms)
+[ RUN      ] Status.InvalidSpeed
+[       OK ] Status.InvalidSpeed (0 ms)
+[ RUN      ] Status.InvalidBattery
+[       OK ] Status.InvalidBattery (0 ms)
+[----------] 8 tests from Status (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 8 tests.
+================================================================================
+INFO: From Testing //tests:vehicle_status_mock_test:
+==================== Test output for //tests:vehicle_status_mock_test:
+Running main() from gmock_main.cc
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from Provider
+[ RUN      ] Provider.ReturnsValidatedData
+[       OK ] Provider.ReturnsValidatedData (0 ms)
+[ RUN      ] Provider.RejectsInvalidData
+[       OK ] Provider.RejectsInvalidData (0 ms)
+[ RUN      ] Provider.PropagatesTimeout
+[       OK ] Provider.PropagatesTimeout (0 ms)
+[ RUN      ] Provider.PropagatesIoError
+[       OK ] Provider.PropagatesIoError (0 ms)
+[ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+[       OK ] Provider.InvalidTimeoutDoesNotCallProvider (0 ms)
+[----------] 5 tests from Provider (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 5 tests.
+================================================================================
+INFO: Found 3 targets and 2 test targets...
+INFO: Elapsed time: 0.133s, Critical Path: 0.03s
+INFO: 3 processes: 1 internal, 2 processwrapper-sandbox.
+INFO: Build completed successfully, 3 total actions
+//tests:vehicle_status_mock_test                                         PASSED in 0.0s
+//tests:vehicle_status_test                                              PASSED in 0.0s
+
+Executed 2 out of 2 tests: 2 tests pass.
+There were tests whose specified size is too big. Use the --test_verbose_timeout_warnings command line option to see which ones these are.
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+WARNING: Build option --compilation_mode has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed target //service:vehicle_status_service (0 packages loaded, 489 targets configured).
+INFO: Found 1 target...
+Target //service:vehicle_status_service up-to-date:
+  bazel-bin/service/vehicle_status_service
+INFO: Elapsed time: 0.271s, Critical Path: 0.01s
+INFO: 1 process: 1 internal.
+INFO: Build completed successfully, 1 total action
+12611 warnings generated.
+Suppressed 12611 warnings (12611 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+13395 warnings generated.
+Suppressed 13395 warnings (13395 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 3 targets (0 packages loaded, 0 targets configured)
+Analyzing: 3 targets (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed 3 targets (0 packages loaded, 92 targets configured).
+INFO: Found 3 targets...
+INFO: Elapsed time: 0.130s, Critical Path: 0.01s
+INFO: 1 process: 1 internal.
+INFO: Build completed successfully, 1 total action
+==6023== Memcheck, a memory error detector
+==6023== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==6023== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==6023== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/tests/vehicle_status_test
+==6023== 
+Running main() from gmock_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from Status
+[ RUN      ] Status.Parked
+[       OK ] Status.Parked (9 ms)
+[ RUN      ] Status.Moving
+[       OK ] Status.Moving (0 ms)
+[ RUN      ] Status.LowBatteryBoundary
+[       OK ] Status.LowBatteryBoundary (1 ms)
+[ RUN      ] Status.AboveLowBoundary
+[       OK ] Status.AboveLowBoundary (0 ms)
+[ RUN      ] Status.UpperBoundaries
+[       OK ] Status.UpperBoundaries (0 ms)
+[ RUN      ] Status.LowerBoundaries
+[       OK ] Status.LowerBoundaries (0 ms)
+[ RUN      ] Status.InvalidSpeed
+[       OK ] Status.InvalidSpeed (22 ms)
+[ RUN      ] Status.InvalidBattery
+[       OK ] Status.InvalidBattery (1 ms)
+[----------] 8 tests from Status (43 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (77 ms total)
+[  PASSED  ] 8 tests.
+==6023== 
+==6023== HEAP SUMMARY:
+==6023==     in use at exit: 0 bytes in 0 blocks
+==6023==   total heap usage: 257 allocs, 257 frees, 126,450 bytes allocated
+==6023== 
+==6023== All heap blocks were freed -- no leaks are possible
+==6023== 
+==6023== For lists of detected and suppressed errors, rerun with: -s
+==6023== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==6024== Memcheck, a memory error detector
+==6024== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==6024== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==6024== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/tests/vehicle_status_mock_test
+==6024== 
+Running main() from gmock_main.cc
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from Provider
+[ RUN      ] Provider.ReturnsValidatedData
+[       OK ] Provider.ReturnsValidatedData (113 ms)
+[ RUN      ] Provider.RejectsInvalidData
+[       OK ] Provider.RejectsInvalidData (25 ms)
+[ RUN      ] Provider.PropagatesTimeout
+[       OK ] Provider.PropagatesTimeout (10 ms)
+[ RUN      ] Provider.PropagatesIoError
+[       OK ] Provider.PropagatesIoError (6 ms)
+[ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+[       OK ] Provider.InvalidTimeoutDoesNotCallProvider (1 ms)
+[----------] 5 tests from Provider (161 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (195 ms total)
+[  PASSED  ] 5 tests.
+==6024== 
+==6024== HEAP SUMMARY:
+==6024==     in use at exit: 160 bytes in 2 blocks
+==6024==   total heap usage: 375 allocs, 373 frees, 135,467 bytes allocated
+==6024== 
+==6024== 56 bytes in 1 blocks are still reachable in loss record 1 of 2
+==6024==    at 0x4846FA3: operator new(unsigned long) (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==6024==    by 0x4939F1D: testing::(anonymous namespace)::UninterestingCallReactionMap() (gmock-spec-builders.cc:553)
+==6024==    by 0x4939FA4: testing::(anonymous namespace)::SetReactionOnUninterestingCalls(unsigned long, testing::internal::CallReaction) (gmock-spec-builders.cc:563)
+==6024==    by 0x493A054: testing::Mock::FailUninterestingCalls(unsigned long) (gmock-spec-builders.cc:586)
+==6024==    by 0x11C95D: testing::internal::StrictMockImpl<MockProvider>::StrictMockImpl() (gmock-nice-strict.h:138)
+==6024==    by 0x11AC5E: testing::StrictMock<MockProvider>::StrictMock() (gmock-nice-strict.h:242)
+==6024==    by 0x115FD2: Provider_ReturnsValidatedData_Test::TestBody() (vehicle_status_mock_test.cpp:12)
+==6024==    by 0x498D288: void testing::internal::HandleSehExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2638)
+==6024==    by 0x4986E7C: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2674)
+==6024==    by 0x49657D1: testing::Test::Run() (gtest.cc:2713)
+==6024==    by 0x4966294: testing::TestInfo::Run() (gtest.cc:2859)
+==6024==    by 0x4966C0D: testing::TestSuite::Run() (gtest.cc:3037)
+==6024== 
+==6024== 104 bytes in 1 blocks are still reachable in loss record 2 of 2
+==6024==    at 0x4846FA3: operator new(unsigned long) (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==6024==    by 0x4944AE5: std::__new_allocator<std::__detail::_Hash_node_base*>::allocate(unsigned long, void const*) (new_allocator.h:151)
+==6024==    by 0x4944642: allocate (alloc_traits.h:482)
+==6024==    by 0x4944642: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<unsigned long const, testing::internal::CallReaction>, false> > >::_M_allocate_buckets(unsigned long) (hashtable_policy.h:2044)
+==6024==    by 0x49442AC: std::_Hashtable<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_allocate_buckets(unsigned long) (hashtable.h:442)
+==6024==    by 0x4943A74: std::_Hashtable<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash_aux(unsigned long, std::integral_constant<bool, true>) (hashtable.h:2586)
+==6024==    by 0x49426D9: std::_Hashtable<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+==6024==    by 0x4940ECA: std::_Hashtable<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<std::pair<unsigned long const, testing::internal::CallReaction>, false>*, unsigned long) (hashtable.h:2179)
+==6024==    by 0x493F873: std::__detail::_Map_base<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned long const&) (hashtable_policy.h:825)
+==6024==    by 0x493E1C6: std::unordered_map<unsigned long, testing::internal::CallReaction, std::hash<unsigned long>, std::equal_to<unsigned long>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> > >::operator[](unsigned long const&) (unordered_map.h:987)
+==6024==    by 0x4939FB6: testing::(anonymous namespace)::SetReactionOnUninterestingCalls(unsigned long, testing::internal::CallReaction) (gmock-spec-builders.cc:563)
+==6024==    by 0x493A054: testing::Mock::FailUninterestingCalls(unsigned long) (gmock-spec-builders.cc:586)
+==6024==    by 0x11C95D: testing::internal::StrictMockImpl<MockProvider>::StrictMockImpl() (gmock-nice-strict.h:138)
+==6024== 
+==6024== LEAK SUMMARY:
+==6024==    definitely lost: 0 bytes in 0 blocks
+==6024==    indirectly lost: 0 bytes in 0 blocks
+==6024==      possibly lost: 0 bytes in 0 blocks
+==6024==    still reachable: 160 bytes in 2 blocks
+==6024==         suppressed: 0 bytes in 0 blocks
+==6024== 
+==6024== For lists of detected and suppressed errors, rerun with: -s
+==6024== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==6029== Memcheck, a memory error detector
+==6029== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==6029== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==6029== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/service/vehicle_status_service --self-test
+==6029== 
+Smoke test: PASS
+==6029== 
+==6029== HEAP SUMMARY:
+==6029==     in use at exit: 0 bytes in 0 blocks
+==6029==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+==6029== 
+==6029== All heap blocks were freed -- no leaks are possible
+==6029== 
+==6029== For lists of detected and suppressed errors, rerun with: -s
+==6029== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==6030== Memcheck, a memory error detector
+==6030== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==6030== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==6030== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/service/vehicle_status_service 50 80
+==6030== 
+MOVING
+==6030== 
+==6030== HEAP SUMMARY:
+==6030==     in use at exit: 0 bytes in 0 blocks
+==6030==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+==6030== 
+==6030== All heap blocks were freed -- no leaks are possible
+==6030== 
+==6030== For lists of detected and suppressed errors, rerun with: -s
+==6030== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==6031== Memcheck, a memory error detector
+==6031== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==6031== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==6031== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/service/vehicle_status_service --version
+==6031== 
+Application version: 0.1.0
+Commit: dc9de09e2bbf7a695b78fb3c6b80a69493a2fba0
+==6031== 
+==6031== HEAP SUMMARY:
+==6031==     in use at exit: 0 bytes in 0 blocks
+==6031==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+==6031== 
+==6031== All heap blocks were freed -- no leaks are possible
+==6031== 
+==6031== For lists of detected and suppressed errors, rerun with: -s
+==6031== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+Loading: 0 packages loaded
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+WARNING: Build option --compilation_mode has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed target //service:vehicle_status_service (0 packages loaded, 489 targets configured).
+INFO: Found 1 target...
+Target //service:vehicle_status_service up-to-date:
+  bazel-bin/service/vehicle_status_service
+INFO: Elapsed time: 0.524s, Critical Path: 0.27s
+INFO: 9 processes: 5 internal, 4 processwrapper-sandbox.
+INFO: Build completed successfully, 9 total actions
+INFO: Running command line: bazel-bin/service/vehicle_status_service --version
+Application version: 0.1.0
+Commit: dc9de09e2bbf7a695b78fb3c6b80a69493a2fba0
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed target //service:vehicle_status_service (0 packages loaded, 0 targets configured).
+INFO: Found 1 target...
+Target //service:vehicle_status_service up-to-date:
+  bazel-bin/service/vehicle_status_service
+INFO: Elapsed time: 0.071s, Critical Path: 0.01s
+INFO: 1 process: 1 internal.
+INFO: Build completed successfully, 1 total action
+INFO: Running command line: bazel-bin/service/vehicle_status_service --self-test
+Smoke test: PASS
