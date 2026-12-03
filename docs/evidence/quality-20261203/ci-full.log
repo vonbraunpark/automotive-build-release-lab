@@ -1,0 +1,749 @@
+host	UNKNOWN STEP	﻿2026-12-02T16:43:45.0811439Z Current runner version: '2.338.2'
+host	UNKNOWN STEP	2026-12-02T16:43:45.0838478Z ##[group]Runner Image Provisioner
+host	UNKNOWN STEP	2026-12-02T16:43:45.0839367Z Hosted Compute Agent
+host	UNKNOWN STEP	2026-12-02T16:43:45.0839931Z Version: 20261111.635
+host	UNKNOWN STEP	2026-12-02T16:43:45.0840768Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+host	UNKNOWN STEP	2026-12-02T16:43:45.0841531Z Build Date: 2026-11-11T01:49:01Z
+host	UNKNOWN STEP	2026-12-02T16:43:45.0842174Z Worker ID: {b3bdceee-450d-471f-a27a-2d4f5bb82e8d}
+host	UNKNOWN STEP	2026-12-02T16:43:45.0842884Z Region: us-east-1
+host	UNKNOWN STEP	2026-12-02T16:43:45.0843395Z Cloud: AWS
+host	UNKNOWN STEP	2026-12-02T16:43:45.0843968Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:45.0845738Z ##[group]Operating System
+host	UNKNOWN STEP	2026-12-02T16:43:45.0846342Z Ubuntu
+host	UNKNOWN STEP	2026-12-02T16:43:45.0846847Z 24.04.5
+host	UNKNOWN STEP	2026-12-02T16:43:45.0847345Z LTS
+host	UNKNOWN STEP	2026-12-02T16:43:45.0847840Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:45.0848372Z ##[group]Runner Image
+host	UNKNOWN STEP	2026-12-02T16:43:45.0848913Z Image: ubuntu-24.04
+host	UNKNOWN STEP	2026-12-02T16:43:45.0849462Z Version: 20261129.29.1
+host	UNKNOWN STEP	2026-12-02T16:43:45.0850935Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+host	UNKNOWN STEP	2026-12-02T16:43:45.0852463Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+host	UNKNOWN STEP	2026-12-02T16:43:45.0853402Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:45.0854490Z ##[group]GITHUB_TOKEN Permissions
+host	UNKNOWN STEP	2026-12-02T16:43:45.0857156Z Contents: read
+host	UNKNOWN STEP	2026-12-02T16:43:45.0857811Z Metadata: read
+host	UNKNOWN STEP	2026-12-02T16:43:45.0858353Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:45.0861238Z Secret source: Actions
+host	UNKNOWN STEP	2026-12-02T16:43:45.0862123Z Cache mode: write
+host	UNKNOWN STEP	2026-12-02T16:43:45.0863066Z Prepare workflow directory
+host	UNKNOWN STEP	2026-12-02T16:43:45.1264644Z Prepare all required actions
+host	UNKNOWN STEP	2026-12-02T16:43:45.1341524Z Getting action download info
+host	UNKNOWN STEP	2026-12-02T16:43:45.4917616Z Download action repository 'actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683' (SHA:11bd71901bbe5b1630ceea73d27597364c9af683)
+host	UNKNOWN STEP	2026-12-02T16:43:46.3901485Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+host	UNKNOWN STEP	2026-12-02T16:43:46.7463916Z Complete job name: host
+host	UNKNOWN STEP	2026-12-02T16:43:46.8106193Z ##[group]Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+host	UNKNOWN STEP	2026-12-02T16:43:46.8106783Z with:
+host	UNKNOWN STEP	2026-12-02T16:43:46.8107143Z   submodules: recursive
+host	UNKNOWN STEP	2026-12-02T16:43:46.8107456Z   lfs: true
+host	UNKNOWN STEP	2026-12-02T16:43:46.8107726Z   fetch-depth: 0
+host	UNKNOWN STEP	2026-12-02T16:43:46.8108094Z   repository: vonbraunpark/automotive-build-release-lab
+host	UNKNOWN STEP	2026-12-02T16:43:46.8110177Z   token: ***
+host	UNKNOWN STEP	2026-12-02T16:43:46.8110722Z   ssh-strict: true
+host	UNKNOWN STEP	2026-12-02T16:43:46.8111035Z   ssh-user: git
+host	UNKNOWN STEP	2026-12-02T16:43:46.8111332Z   persist-credentials: true
+host	UNKNOWN STEP	2026-12-02T16:43:46.8111639Z   clean: true
+host	UNKNOWN STEP	2026-12-02T16:43:46.8111939Z   sparse-checkout-cone-mode: true
+host	UNKNOWN STEP	2026-12-02T16:43:46.8112282Z   fetch-tags: false
+host	UNKNOWN STEP	2026-12-02T16:43:46.8112579Z   show-progress: true
+host	UNKNOWN STEP	2026-12-02T16:43:46.8112862Z   set-safe-directory: true
+host	UNKNOWN STEP	2026-12-02T16:43:46.8113326Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:49.8962507Z Syncing repository: vonbraunpark/automotive-build-release-lab
+host	UNKNOWN STEP	2026-12-02T16:43:49.8963890Z ##[group]Getting Git version info
+host	UNKNOWN STEP	2026-12-02T16:43:49.8964636Z Working directory is '/home/runner/work/automotive-build-release-lab/automotive-build-release-lab'
+host	UNKNOWN STEP	2026-12-02T16:43:49.8965409Z [command]/usr/bin/git version
+host	UNKNOWN STEP	2026-12-02T16:43:50.2091810Z git version 2.56.1
+host	UNKNOWN STEP	2026-12-02T16:43:50.2125383Z [command]/usr/bin/git lfs version
+host	UNKNOWN STEP	2026-12-02T16:43:50.8410086Z git-lfs/3.8.1 (GitHub; linux amd64; go 1.27.3)
+host	UNKNOWN STEP	2026-12-02T16:43:50.8424527Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:50.8437193Z Temporarily overriding HOME='/home/runner/work/_temp/5fd8058c-1b0d-4495-8956-f26418bcabbd' before making global git config changes
+host	UNKNOWN STEP	2026-12-02T16:43:50.8438150Z Adding repository directory to the temporary git global config as a safe directory
+host	UNKNOWN STEP	2026-12-02T16:43:50.8441379Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/automotive-build-release-lab/automotive-build-release-lab
+host	UNKNOWN STEP	2026-12-02T16:43:50.8851634Z Deleting the contents of '/home/runner/work/automotive-build-release-lab/automotive-build-release-lab'
+host	UNKNOWN STEP	2026-12-02T16:43:50.8854520Z ##[group]Initializing the repository
+host	UNKNOWN STEP	2026-12-02T16:43:50.8858130Z [command]/usr/bin/git init /home/runner/work/automotive-build-release-lab/automotive-build-release-lab
+host	UNKNOWN STEP	2026-12-02T16:43:51.0082371Z hint: Using 'master' as the name for the initial branch. This default branch name
+host	UNKNOWN STEP	2026-12-02T16:43:51.0083312Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+host	UNKNOWN STEP	2026-12-02T16:43:51.0083820Z hint: to use in all of your new repositories, which will suppress this warning,
+host	UNKNOWN STEP	2026-12-02T16:43:51.0084222Z hint: call:
+host	UNKNOWN STEP	2026-12-02T16:43:51.0084426Z hint:
+host	UNKNOWN STEP	2026-12-02T16:43:51.0084732Z hint: 	git config --global init.defaultBranch <name>
+host	UNKNOWN STEP	2026-12-02T16:43:51.0085034Z hint:
+host	UNKNOWN STEP	2026-12-02T16:43:51.0085327Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+host	UNKNOWN STEP	2026-12-02T16:43:51.0085840Z hint: 'development'. The just-created branch can be renamed via this command:
+host	UNKNOWN STEP	2026-12-02T16:43:51.0086317Z hint:
+host	UNKNOWN STEP	2026-12-02T16:43:51.0086602Z hint: 	git branch -m <name>
+host	UNKNOWN STEP	2026-12-02T16:43:51.0086915Z hint:
+host	UNKNOWN STEP	2026-12-02T16:43:51.0087467Z hint: Disable this message with "git config set advice.defaultBranchName false"
+host	UNKNOWN STEP	2026-12-02T16:43:51.0088290Z Initialized empty Git repository in /home/runner/work/automotive-build-release-lab/automotive-build-release-lab/.git/
+host	UNKNOWN STEP	2026-12-02T16:43:51.0097502Z [command]/usr/bin/git remote add origin https://github.com/vonbraunpark/automotive-build-release-lab
+host	UNKNOWN STEP	2026-12-02T16:43:51.0165515Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:51.0166074Z ##[group]Disabling automatic garbage collection
+host	UNKNOWN STEP	2026-12-02T16:43:51.0168809Z [command]/usr/bin/git config --local gc.auto 0
+host	UNKNOWN STEP	2026-12-02T16:43:51.0191088Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:51.0191793Z ##[group]Setting up auth
+host	UNKNOWN STEP	2026-12-02T16:43:51.0196617Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+host	UNKNOWN STEP	2026-12-02T16:43:51.0223281Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+host	UNKNOWN STEP	2026-12-02T16:43:51.1239683Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+host	UNKNOWN STEP	2026-12-02T16:43:51.1266973Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+host	UNKNOWN STEP	2026-12-02T16:43:51.1421498Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+host	UNKNOWN STEP	2026-12-02T16:43:51.1452041Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:51.1453736Z [command]/usr/bin/git lfs install --local
+host	UNKNOWN STEP	2026-12-02T16:43:51.2069427Z Updated Git hooks.
+host	UNKNOWN STEP	2026-12-02T16:43:51.2070004Z Git LFS initialized.
+host	UNKNOWN STEP	2026-12-02T16:43:51.2087340Z ##[group]Fetching the repository
+host	UNKNOWN STEP	2026-12-02T16:43:51.2102571Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+host	UNKNOWN STEP	2026-12-02T16:43:51.4988615Z From https://github.com/vonbraunpark/automotive-build-release-lab
+host	UNKNOWN STEP	2026-12-02T16:43:51.4989211Z  * [new branch]      c1-yocto-validation  -> origin/c1-yocto-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.4989630Z  * [new branch]      c2-release-candidate -> origin/c2-release-candidate
+host	UNKNOWN STEP	2026-12-02T16:43:51.4990234Z  * [new branch]      docs/wsl-runner-verification-20261129 -> origin/docs/wsl-runner-verification-20261129
+host	UNKNOWN STEP	2026-12-02T16:43:51.4990990Z  * [new branch]      docs/wsl-ubuntu2004-verification-20261203 -> origin/docs/wsl-ubuntu2004-verification-20261203
+host	UNKNOWN STEP	2026-12-02T16:43:51.4991612Z  * [new branch]      docs/wsl-ubuntu2204-verification-20261129 -> origin/docs/wsl-ubuntu2204-verification-20261129
+host	UNKNOWN STEP	2026-12-02T16:43:51.4992244Z  * [new branch]      feat/bazel-build-validation -> origin/feat/bazel-build-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.4992723Z  * [new branch]      feat/ubuntu2604-runner-validation -> origin/feat/ubuntu2604-runner-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.4993193Z  * [new branch]      main                 -> origin/main
+host	UNKNOWN STEP	2026-12-02T16:43:51.4999570Z [command]/usr/bin/git branch --list --remote origin/feat/bazel-build-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.5035613Z   origin/feat/bazel-build-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.5047811Z [command]/usr/bin/git rev-parse refs/remotes/origin/feat/bazel-build-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.5063095Z dc9de09e2bbf7a695b78fb3c6b80a69493a2fba0
+host	UNKNOWN STEP	2026-12-02T16:43:51.5064856Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:51.5065495Z ##[group]Determining the checkout info
+host	UNKNOWN STEP	2026-12-02T16:43:51.5066463Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:51.5067002Z ##[group]Fetching LFS objects
+host	UNKNOWN STEP	2026-12-02T16:43:51.5078628Z [command]/usr/bin/git lfs fetch origin refs/remotes/origin/feat/bazel-build-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.5245816Z Fetching reference refs/remotes/origin/feat/bazel-build-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.8919394Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:51.8923112Z [command]/usr/bin/git sparse-checkout disable
+host	UNKNOWN STEP	2026-12-02T16:43:51.8983556Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+host	UNKNOWN STEP	2026-12-02T16:43:51.9006202Z ##[group]Checking out the ref
+host	UNKNOWN STEP	2026-12-02T16:43:51.9009920Z [command]/usr/bin/git checkout --progress --force -B feat/bazel-build-validation refs/remotes/origin/feat/bazel-build-validation
+host	UNKNOWN STEP	2026-12-02T16:43:51.9262541Z Switched to a new branch 'feat/bazel-build-validation'
+host	UNKNOWN STEP	2026-12-02T16:43:51.9269282Z branch 'feat/bazel-build-validation' set up to track 'origin/feat/bazel-build-validation'.
+host	UNKNOWN STEP	2026-12-02T16:43:51.9452986Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:51.9453691Z ##[group]Setting up auth for fetching submodules
+host	UNKNOWN STEP	2026-12-02T16:43:51.9458199Z [command]/usr/bin/git config --global http.https://github.com/.extraheader AUTHORIZATION: basic ***
+host	UNKNOWN STEP	2026-12-02T16:43:51.9485491Z [command]/usr/bin/git config --global --unset-all url.https://github.com/.insteadOf
+host	UNKNOWN STEP	2026-12-02T16:43:51.9508633Z [command]/usr/bin/git config --global --add url.https://github.com/.insteadOf git@github.com:
+host	UNKNOWN STEP	2026-12-02T16:43:51.9532362Z [command]/usr/bin/git config --global --add url.https://github.com/.insteadOf org-207948897@github.com:
+host	UNKNOWN STEP	2026-12-02T16:43:51.9553648Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:51.9554247Z ##[group]Fetching submodules
+host	UNKNOWN STEP	2026-12-02T16:43:51.9558089Z [command]/usr/bin/git submodule sync --recursive
+host	UNKNOWN STEP	2026-12-02T16:43:51.9716893Z [command]/usr/bin/git -c protocol.version=2 submodule update --init --force --recursive
+host	UNKNOWN STEP	2026-12-02T16:43:51.9878196Z Submodule 'third_party/googletest' (https://github.com/google/googletest.git) registered for path 'third_party/googletest'
+host	UNKNOWN STEP	2026-12-02T16:43:51.9901625Z Cloning into '/home/runner/work/automotive-build-release-lab/automotive-build-release-lab/third_party/googletest'...
+host	UNKNOWN STEP	2026-12-02T16:43:53.4324029Z Submodule path 'third_party/googletest': checked out 'b514bdc898e2951020cbdca1304b75f5950d1f59'
+host	UNKNOWN STEP	2026-12-02T16:43:53.4347666Z [command]/usr/bin/git submodule foreach --recursive git config --local gc.auto 0
+host	UNKNOWN STEP	2026-12-02T16:43:53.4500369Z Entering 'third_party/googletest'
+host	UNKNOWN STEP	2026-12-02T16:43:53.4534486Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:53.4534977Z ##[group]Persisting credentials for submodules
+host	UNKNOWN STEP	2026-12-02T16:43:53.4540629Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'url\.https\:\/\/github\.com\/\.insteadOf' && git config --local --unset-all 'url.https://github.com/.insteadOf' || :"
+host	UNKNOWN STEP	2026-12-02T16:43:53.4683428Z Entering 'third_party/googletest'
+host	UNKNOWN STEP	2026-12-02T16:43:53.4724411Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local 'http.https://github.com/.extraheader' 'AUTHORIZATION: basic ***' && git config --local --show-origin --name-only --get-regexp remote.origin.url"
+host	UNKNOWN STEP	2026-12-02T16:43:53.4869029Z Entering 'third_party/googletest'
+host	UNKNOWN STEP	2026-12-02T16:43:53.4896410Z file:/home/runner/work/automotive-build-release-lab/automotive-build-release-lab/.git/modules/third_party/googletest/config	remote.origin.url
+host	UNKNOWN STEP	2026-12-02T16:43:53.4922888Z [command]/usr/bin/git submodule foreach --recursive git config --local --add 'url.https://github.com/.insteadOf' 'git@github.com:'
+host	UNKNOWN STEP	2026-12-02T16:43:53.5064364Z Entering 'third_party/googletest'
+host	UNKNOWN STEP	2026-12-02T16:43:53.5101078Z [command]/usr/bin/git submodule foreach --recursive git config --local --add 'url.https://github.com/.insteadOf' 'org-207948897@github.com:'
+host	UNKNOWN STEP	2026-12-02T16:43:53.5244158Z Entering 'third_party/googletest'
+host	UNKNOWN STEP	2026-12-02T16:43:53.5277757Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:53.5314220Z [command]/usr/bin/git log -1 --format=%H
+host	UNKNOWN STEP	2026-12-02T16:43:53.5333510Z dc9de09e2bbf7a695b78fb3c6b80a69493a2fba0
+host	UNKNOWN STEP	2026-12-02T16:43:53.5492465Z ##[group]Run sudo apt-get update
+host	UNKNOWN STEP	2026-12-02T16:43:53.5492876Z ^[[36;1msudo apt-get update^[[0m
+host	UNKNOWN STEP	2026-12-02T16:43:53.5493231Z ^[[36;1msudo apt-get install -y clang-format-18 clang-tidy-18 valgrind^[[0m
+host	UNKNOWN STEP	2026-12-02T16:43:53.5493681Z ^[[36;1msudo ln -sf /usr/bin/clang-format-18 /usr/local/bin/clang-format^[[0m
+host	UNKNOWN STEP	2026-12-02T16:43:53.5494062Z ^[[36;1msudo ln -sf /usr/bin/clang-tidy-18 /usr/local/bin/clang-tidy^[[0m
+host	UNKNOWN STEP	2026-12-02T16:43:53.5494542Z ^[[36;1mcurl -fsSLo bazel.download https://releases.bazel.build/7.4.1/release/bazel-7.4.1-linux-x86_64^[[0m
+host	UNKNOWN STEP	2026-12-02T16:43:53.5495156Z ^[[36;1mecho "c97f02133adce63f0c28678ac1f21d65fa8255c80429b588aeeba8a1fac6202b  bazel.download" | sha256sum -c -^[[0m
+host	UNKNOWN STEP	2026-12-02T16:43:53.5495669Z ^[[36;1msudo install -m 0755 bazel.download /usr/local/bin/bazel^[[0m
+host	UNKNOWN STEP	2026-12-02T16:43:53.5496088Z ^[[36;1mrm bazel.download^[[0m
+host	UNKNOWN STEP	2026-12-02T16:43:54.0101794Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+host	UNKNOWN STEP	2026-12-02T16:43:54.0102181Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:43:54.1479241Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+host	UNKNOWN STEP	2026-12-02T16:43:54.1696682Z Hit:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble InRelease
+host	UNKNOWN STEP	2026-12-02T16:43:54.1715728Z Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.1759390Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+host	UNKNOWN STEP	2026-12-02T16:43:54.2391772Z Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.2684697Z Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.3566708Z Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1509 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.3814955Z Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [322 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.3862665Z Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1727 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.3926088Z Get:15 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [804 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4005556Z Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [347 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4063486Z Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2010 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4127142Z Get:16 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [882 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4191624Z Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [455 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4243450Z Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [59.6 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4279843Z Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4309682Z Get:17 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4704791Z Get:18 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1255 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4824236Z Get:19 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/main Translation-en [249 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4868683Z Get:20 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1255 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.4970388Z Get:21 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [256 kB]
+host	UNKNOWN STEP	2026-12-02T16:43:54.5017617Z Get:22 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1874 kB]
+host	UNKNOWN STEP	2026-12-02T16:44:10.8057873Z Fetched 13.4 MB in 1s (11.2 MB/s)
+host	UNKNOWN STEP	2026-12-02T16:44:11.9403411Z Reading package lists...
+host	UNKNOWN STEP	2026-12-02T16:44:11.9702314Z Reading package lists...
+host	UNKNOWN STEP	2026-12-02T16:44:12.2248507Z Building dependency tree...
+host	UNKNOWN STEP	2026-12-02T16:44:12.2252989Z Reading state information...
+host	UNKNOWN STEP	2026-12-02T16:44:12.3913144Z clang-format-18 is already the newest version (1:18.1.3-1ubuntu1).
+host	UNKNOWN STEP	2026-12-02T16:44:12.3914327Z clang-tidy-18 is already the newest version (1:18.1.3-1ubuntu1).
+host	UNKNOWN STEP	2026-12-02T16:44:12.3914912Z The following additional packages will be installed:
+host	UNKNOWN STEP	2026-12-02T16:44:12.3915594Z   gdb libbabeltrace1 libc6-dbg libipt2 libsource-highlight-common
+host	UNKNOWN STEP	2026-12-02T16:44:12.3919046Z   libsource-highlight4t64
+host	UNKNOWN STEP	2026-12-02T16:44:12.3926236Z Suggested packages:
+host	UNKNOWN STEP	2026-12-02T16:44:12.3926736Z   gdb-doc gdbserver valgrind-dbg valgrind-mpi kcachegrind alleyoop valkyrie
+host	UNKNOWN STEP	2026-12-02T16:44:12.4840141Z The following NEW packages will be installed:
+host	UNKNOWN STEP	2026-12-02T16:44:12.4847048Z   gdb libbabeltrace1 libc6-dbg libipt2 libsource-highlight-common
+host	UNKNOWN STEP	2026-12-02T16:44:12.4851940Z   libsource-highlight4t64 valgrind
+host	UNKNOWN STEP	2026-12-02T16:44:12.5023020Z 0 upgraded, 7 newly installed, 0 to remove and 32 not upgraded.
+host	UNKNOWN STEP	2026-12-02T16:44:12.5023482Z Need to get 27.0 MB of archives.
+host	UNKNOWN STEP	2026-12-02T16:44:12.5023897Z After this operation, 103 MB of additional disk space will be used.
+host	UNKNOWN STEP	2026-12-02T16:44:12.5024351Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+host	UNKNOWN STEP	2026-12-02T16:44:12.5295399Z Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libbabeltrace1 amd64 1.5.11-3build3 [164 kB]
+host	UNKNOWN STEP	2026-12-02T16:44:12.5475474Z Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libipt2 amd64 2.0.6-1build1 [45.7 kB]
+host	UNKNOWN STEP	2026-12-02T16:44:12.5667331Z Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libsource-highlight-common all 3.1.9-4.3build1 [64.2 kB]
+host	UNKNOWN STEP	2026-12-02T16:44:12.6082263Z Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libsource-highlight4t64 amd64 3.1.9-4.3build1 [258 kB]
+host	UNKNOWN STEP	2026-12-02T16:44:12.6656139Z Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 gdb amd64 15.1-1ubuntu1~24.04.1 [4083 kB]
+host	UNKNOWN STEP	2026-12-02T16:44:13.1607498Z Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6-dbg amd64 2.39-0ubuntu8.12 [7453 kB]
+host	UNKNOWN STEP	2026-12-02T16:44:14.3309265Z Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble/main amd64 valgrind amd64 1:3.22.0-0ubuntu3 [14.9 MB]
+host	UNKNOWN STEP	2026-12-02T16:44:16.6828414Z Fetched 27.0 MB in 3s (10.2 MB/s)
+host	UNKNOWN STEP	2026-12-02T16:44:16.7650264Z Selecting previously unselected package libbabeltrace1:amd64.
+host	UNKNOWN STEP	2026-12-02T16:44:17.2034413Z (Reading database ... 
+host	UNKNOWN STEP	2026-12-02T16:44:17.2035161Z (Reading database ... 5%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2035451Z (Reading database ... 10%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2035746Z (Reading database ... 15%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2036044Z (Reading database ... 20%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2036484Z (Reading database ... 25%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2036829Z (Reading database ... 30%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2037112Z (Reading database ... 35%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2037398Z (Reading database ... 40%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2037674Z (Reading database ... 45%
+host	UNKNOWN STEP	2026-12-02T16:44:17.2038017Z (Reading database ... 50%
+host	UNKNOWN STEP	2026-12-02T16:44:17.3147890Z (Reading database ... 55%
+host	UNKNOWN STEP	2026-12-02T16:44:17.9259742Z (Reading database ... 60%
+host	UNKNOWN STEP	2026-12-02T16:44:18.0774475Z (Reading database ... 65%
+host	UNKNOWN STEP	2026-12-02T16:44:18.2522476Z (Reading database ... 70%
+host	UNKNOWN STEP	2026-12-02T16:44:18.3167817Z (Reading database ... 75%
+host	UNKNOWN STEP	2026-12-02T16:44:19.1061959Z (Reading database ... 80%
+host	UNKNOWN STEP	2026-12-02T16:44:20.6726407Z (Reading database ... 85%
+host	UNKNOWN STEP	2026-12-02T16:44:22.1904658Z (Reading database ... 90%
+host	UNKNOWN STEP	2026-12-02T16:44:23.5466793Z (Reading database ... 95%
+host	UNKNOWN STEP	2026-12-02T16:44:23.5467271Z (Reading database ... 100%
+host	UNKNOWN STEP	2026-12-02T16:44:23.5467682Z (Reading database ... 216822 files and directories currently installed.)
+host	UNKNOWN STEP	2026-12-02T16:44:23.5509392Z Preparing to unpack .../0-libbabeltrace1_1.5.11-3build3_amd64.deb ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.5841720Z Unpacking libbabeltrace1:amd64 (1.5.11-3build3) ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.6432165Z Selecting previously unselected package libipt2.
+host	UNKNOWN STEP	2026-12-02T16:44:23.6536348Z Preparing to unpack .../1-libipt2_2.0.6-1build1_amd64.deb ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.6542271Z Unpacking libipt2 (2.0.6-1build1) ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.6713428Z Selecting previously unselected package libsource-highlight-common.
+host	UNKNOWN STEP	2026-12-02T16:44:23.6817880Z Preparing to unpack .../2-libsource-highlight-common_3.1.9-4.3build1_all.deb ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.6821893Z Unpacking libsource-highlight-common (3.1.9-4.3build1) ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.7078280Z Selecting previously unselected package libsource-highlight4t64:amd64.
+host	UNKNOWN STEP	2026-12-02T16:44:23.7182630Z Preparing to unpack .../3-libsource-highlight4t64_3.1.9-4.3build1_amd64.deb ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.7186580Z Unpacking libsource-highlight4t64:amd64 (3.1.9-4.3build1) ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.7365275Z Selecting previously unselected package gdb.
+host	UNKNOWN STEP	2026-12-02T16:44:23.7469812Z Preparing to unpack .../4-gdb_15.1-1ubuntu1~24.04.1_amd64.deb ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.7474049Z Unpacking gdb (15.1-1ubuntu1~24.04.1) ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.8737057Z Selecting previously unselected package libc6-dbg:amd64.
+host	UNKNOWN STEP	2026-12-02T16:44:23.8848534Z Preparing to unpack .../5-libc6-dbg_2.39-0ubuntu8.12_amd64.deb ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.8854601Z Unpacking libc6-dbg:amd64 (2.39-0ubuntu8.12) ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.9454529Z Selecting previously unselected package valgrind.
+host	UNKNOWN STEP	2026-12-02T16:44:23.9561353Z Preparing to unpack .../6-valgrind_1%3a3.22.0-0ubuntu3_amd64.deb ...
+host	UNKNOWN STEP	2026-12-02T16:44:23.9564799Z Unpacking valgrind (1:3.22.0-0ubuntu3) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2415472Z Setting up libsource-highlight-common (3.1.9-4.3build1) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2427092Z Setting up libc6-dbg:amd64 (2.39-0ubuntu8.12) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2437605Z Setting up libipt2 (2.0.6-1build1) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2449649Z Setting up libbabeltrace1:amd64 (1.5.11-3build3) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2459706Z Setting up valgrind (1:3.22.0-0ubuntu3) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2469210Z Setting up libsource-highlight4t64:amd64 (3.1.9-4.3build1) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2480825Z Setting up gdb (15.1-1ubuntu1~24.04.1) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2497082Z Processing triggers for man-db (2.12.0-4build2) ...
+host	UNKNOWN STEP	2026-12-02T16:44:24.2520082Z Not building database; man-db/auto-update is not 'true'.
+host	UNKNOWN STEP	2026-12-02T16:44:24.2526268Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+host	UNKNOWN STEP	2026-12-02T16:44:31.7439988Z 
+host	UNKNOWN STEP	2026-12-02T16:44:31.7441214Z Running kernel seems to be up-to-date.
+host	UNKNOWN STEP	2026-12-02T16:44:31.7441571Z 
+host	UNKNOWN STEP	2026-12-02T16:44:31.7441981Z No services need to be restarted.
+host	UNKNOWN STEP	2026-12-02T16:44:31.7442248Z 
+host	UNKNOWN STEP	2026-12-02T16:44:31.7442409Z No containers need to be restarted.
+host	UNKNOWN STEP	2026-12-02T16:44:31.7442668Z 
+host	UNKNOWN STEP	2026-12-02T16:44:31.7442822Z No user sessions are running outdated binaries.
+host	UNKNOWN STEP	2026-12-02T16:44:31.7443095Z 
+host	UNKNOWN STEP	2026-12-02T16:44:31.7443321Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+host	UNKNOWN STEP	2026-12-02T16:44:33.1523448Z bazel.download: OK
+host	UNKNOWN STEP	2026-12-02T16:44:33.1872417Z ##[group]Run bash tools/ci.sh 2>&1 | tee host-quality.log
+host	UNKNOWN STEP	2026-12-02T16:44:33.1872847Z ^[[36;1mbash tools/ci.sh 2>&1 | tee host-quality.log^[[0m
+host	UNKNOWN STEP	2026-12-02T16:44:33.1902432Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+host	UNKNOWN STEP	2026-12-02T16:44:33.1902828Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:44:33.2989671Z Inputs: submodule revision and hydrated LFS telemetry fixture PASS
+host	UNKNOWN STEP	2026-12-02T16:44:40.0244807Z Extracting Bazel installation...
+host	UNKNOWN STEP	2026-12-02T16:44:40.8189858Z Starting local Bazel server and connecting to it...
+host	UNKNOWN STEP	2026-12-02T16:44:41.9030212Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:44:42.9045209Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:44:43.1793509Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:44:43.1824054Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:44:43.3913458Z Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:43.4085271Z Analyzing: 5 targets (4 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:43.4131153Z 
+host	UNKNOWN STEP	2026-12-02T16:44:44.9078490Z Analyzing: 5 targets (80 packages loaded, 14 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:44.9078913Z [2 / 2] no actions running
+host	UNKNOWN STEP	2026-12-02T16:44:45.9547576Z Analyzing: 5 targets (80 packages loaded, 14 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:45.9567460Z [2 / 2] no actions running
+host	UNKNOWN STEP	2026-12-02T16:44:47.9090159Z Analyzing: 5 targets (91 packages loaded, 550 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:47.9091056Z [2 / 2] no actions running
+host	UNKNOWN STEP	2026-12-02T16:44:48.9178785Z Analyzing: 5 targets (96 packages loaded, 571 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:48.9211792Z [2 / 2] no actions running
+host	UNKNOWN STEP	2026-12-02T16:44:49.0752398Z INFO: Analyzed 5 targets (96 packages loaded, 581 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:44:50.1782972Z [12 / 41] [Prepa] Writing repo mapping manifest for //tests:vehicle_status_mock_test ... (2 actions, 1 running)
+host	UNKNOWN STEP	2026-12-02T16:44:51.9104160Z [16 / 42] Compiling googletest/src/gtest.cc; 2s processwrapper-sandbox ... (2 actions running)
+host	UNKNOWN STEP	2026-12-02T16:44:52.9111708Z [19 / 42] Compiling googletest/src/gtest-typed-test.cc; 0s processwrapper-sandbox ... (3 actions, 2 running)
+host	UNKNOWN STEP	2026-12-02T16:44:53.9118716Z [22 / 42] Compiling googletest/src/gtest-printers.cc; 0s processwrapper-sandbox ... (2 actions running)
+host	UNKNOWN STEP	2026-12-02T16:44:54.9126822Z [26 / 42] Compiling googlemock/src/gmock_main.cc; 0s processwrapper-sandbox ... (3 actions, 2 running)
+host	UNKNOWN STEP	2026-12-02T16:44:56.1534657Z [33 / 42] Compiling googlemock/src/gmock-spec-builders.cc; 0s processwrapper-sandbox ... (2 actions, 1 running)
+host	UNKNOWN STEP	2026-12-02T16:44:57.6679550Z [36 / 42] Compiling googlemock/src/gmock-internal-utils.cc; 0s processwrapper-sandbox ... (2 actions, 1 running)
+host	UNKNOWN STEP	2026-12-02T16:44:58.9135843Z [45 / 47] Compiling tests/vehicle_status_mock_test.cpp; 1s processwrapper-sandbox
+host	UNKNOWN STEP	2026-12-02T16:44:58.9932337Z INFO: Found 5 targets...
+host	UNKNOWN STEP	2026-12-02T16:44:59.0358200Z INFO: Elapsed time: 18.969s, Critical Path: 3.61s
+host	UNKNOWN STEP	2026-12-02T16:44:59.0360057Z INFO: 47 processes: 20 internal, 27 processwrapper-sandbox.
+host	UNKNOWN STEP	2026-12-02T16:44:59.0362059Z INFO: Build completed successfully, 47 total actions
+host	UNKNOWN STEP	2026-12-02T16:44:59.1241313Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:44:59.1361719Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:44:59.1362722Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:44:59.1645248Z Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:59.1703730Z Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:59.1726547Z 
+host	UNKNOWN STEP	2026-12-02T16:44:59.1778838Z INFO: Analyzed 5 targets (0 packages loaded, 0 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:44:59.2271299Z INFO: From Testing //tests:vehicle_status_test:
+host	UNKNOWN STEP	2026-12-02T16:44:59.2274093Z ==================== Test output for //tests:vehicle_status_test:
+host	UNKNOWN STEP	2026-12-02T16:44:59.2274798Z Running main() from gmock_main.cc
+host	UNKNOWN STEP	2026-12-02T16:44:59.2275407Z [==========] Running 8 tests from 1 test suite.
+host	UNKNOWN STEP	2026-12-02T16:44:59.2275926Z [----------] Global test environment set-up.
+host	UNKNOWN STEP	2026-12-02T16:44:59.2276426Z [----------] 8 tests from Status
+host	UNKNOWN STEP	2026-12-02T16:44:59.2276933Z [ RUN      ] Status.Parked
+host	UNKNOWN STEP	2026-12-02T16:44:59.2277354Z [       OK ] Status.Parked (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2278063Z [ RUN      ] Status.Moving
+host	UNKNOWN STEP	2026-12-02T16:44:59.2278490Z [       OK ] Status.Moving (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2278952Z [ RUN      ] Status.LowBatteryBoundary
+host	UNKNOWN STEP	2026-12-02T16:44:59.2279434Z [       OK ] Status.LowBatteryBoundary (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2279935Z [ RUN      ] Status.AboveLowBoundary
+host	UNKNOWN STEP	2026-12-02T16:44:59.2280433Z [       OK ] Status.AboveLowBoundary (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2281162Z [ RUN      ] Status.UpperBoundaries
+host	UNKNOWN STEP	2026-12-02T16:44:59.2281646Z [       OK ] Status.UpperBoundaries (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2282145Z [ RUN      ] Status.LowerBoundaries
+host	UNKNOWN STEP	2026-12-02T16:44:59.2282840Z [       OK ] Status.LowerBoundaries (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2290174Z [ RUN      ] Status.InvalidSpeed
+host	UNKNOWN STEP	2026-12-02T16:44:59.2290949Z [       OK ] Status.InvalidSpeed (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2291400Z [ RUN      ] Status.InvalidBattery
+host	UNKNOWN STEP	2026-12-02T16:44:59.2291714Z [       OK ] Status.InvalidBattery (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2292022Z [----------] 8 tests from Status (0 ms total)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2292198Z 
+host	UNKNOWN STEP	2026-12-02T16:44:59.2292378Z [----------] Global test environment tear-down
+host	UNKNOWN STEP	2026-12-02T16:44:59.2292679Z [==========] 8 tests from 1 test suite ran. (0 ms total)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2292950Z [  PASSED  ] 8 tests.
+host	UNKNOWN STEP	2026-12-02T16:44:59.2293443Z ================================================================================
+host	UNKNOWN STEP	2026-12-02T16:44:59.2293769Z INFO: From Testing //tests:vehicle_status_mock_test:
+host	UNKNOWN STEP	2026-12-02T16:44:59.2294141Z ==================== Test output for //tests:vehicle_status_mock_test:
+host	UNKNOWN STEP	2026-12-02T16:44:59.2294444Z Running main() from gmock_main.cc
+host	UNKNOWN STEP	2026-12-02T16:44:59.2294698Z [==========] Running 5 tests from 1 test suite.
+host	UNKNOWN STEP	2026-12-02T16:44:59.2295016Z [----------] Global test environment set-up.
+host	UNKNOWN STEP	2026-12-02T16:44:59.2295506Z [----------] 5 tests from Provider
+host	UNKNOWN STEP	2026-12-02T16:44:59.2295843Z [ RUN      ] Provider.ReturnsValidatedData
+host	UNKNOWN STEP	2026-12-02T16:44:59.2296157Z [       OK ] Provider.ReturnsValidatedData (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2296473Z [ RUN      ] Provider.RejectsInvalidData
+host	UNKNOWN STEP	2026-12-02T16:44:59.2296806Z [       OK ] Provider.RejectsInvalidData (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2297187Z [ RUN      ] Provider.PropagatesTimeout
+host	UNKNOWN STEP	2026-12-02T16:44:59.2297476Z [       OK ] Provider.PropagatesTimeout (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2297785Z [ RUN      ] Provider.PropagatesIoError
+host	UNKNOWN STEP	2026-12-02T16:44:59.2298063Z [       OK ] Provider.PropagatesIoError (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2298404Z [ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+host	UNKNOWN STEP	2026-12-02T16:44:59.2298760Z [       OK ] Provider.InvalidTimeoutDoesNotCallProvider (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2299122Z [----------] 5 tests from Provider (0 ms total)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2299295Z 
+host	UNKNOWN STEP	2026-12-02T16:44:59.2299428Z [----------] Global test environment tear-down
+host	UNKNOWN STEP	2026-12-02T16:44:59.2299725Z [==========] 5 tests from 1 test suite ran. (0 ms total)
+host	UNKNOWN STEP	2026-12-02T16:44:59.2300035Z [  PASSED  ] 5 tests.
+host	UNKNOWN STEP	2026-12-02T16:44:59.2300317Z ================================================================================
+host	UNKNOWN STEP	2026-12-02T16:44:59.2389937Z INFO: Found 3 targets and 2 test targets...
+host	UNKNOWN STEP	2026-12-02T16:44:59.2442449Z INFO: Elapsed time: 0.197s, Critical Path: 0.06s
+host	UNKNOWN STEP	2026-12-02T16:44:59.2471789Z INFO: 3 processes: 1 internal, 2 processwrapper-sandbox.
+host	UNKNOWN STEP	2026-12-02T16:44:59.2474894Z INFO: Build completed successfully, 3 total actions
+host	UNKNOWN STEP	2026-12-02T16:44:59.2487999Z //tests:vehicle_status_mock_test                                         PASSED in 0.0s
+host	UNKNOWN STEP	2026-12-02T16:44:59.2502406Z //tests:vehicle_status_test                                              PASSED in 0.0s
+host	UNKNOWN STEP	2026-12-02T16:44:59.2511315Z 
+host	UNKNOWN STEP	2026-12-02T16:44:59.2511786Z Executed 2 out of 2 tests: 2 tests pass.
+host	UNKNOWN STEP	2026-12-02T16:44:59.2512837Z There were tests whose specified size is too big. Use the --test_verbose_timeout_warnings command line option to see which ones these are.
+host	UNKNOWN STEP	2026-12-02T16:44:59.4013666Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:44:59.4101364Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:44:59.4102133Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:44:59.4212850Z WARNING: Build option --compilation_mode has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+host	UNKNOWN STEP	2026-12-02T16:44:59.4539223Z Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:59.4558692Z Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:44:59.4571104Z 
+host	UNKNOWN STEP	2026-12-02T16:44:59.7066404Z INFO: Analyzed 5 targets (0 packages loaded, 581 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:45:01.4031817Z [16 / 43] Compiling googletest/src/gtest.cc; 1s processwrapper-sandbox ... (2 actions running)
+host	UNKNOWN STEP	2026-12-02T16:45:02.4046321Z [22 / 47] Compiling googletest/src/gtest.cc; 2s processwrapper-sandbox ... (2 actions running)
+host	UNKNOWN STEP	2026-12-02T16:45:03.4048637Z [29 / 50] Compiling googletest/src/gtest.cc; 3s processwrapper-sandbox ... (3 actions, 2 running)
+host	UNKNOWN STEP	2026-12-02T16:45:04.4056563Z [32 / 50] Compiling googletest/src/gtest.cc; 4s processwrapper-sandbox ... (2 actions running)
+host	UNKNOWN STEP	2026-12-02T16:45:05.4073544Z [35 / 50] Compiling googlemock/src/gmock-matchers.cc; 0s processwrapper-sandbox ... (3 actions, 2 running)
+host	UNKNOWN STEP	2026-12-02T16:45:06.4172757Z [38 / 50] [Prepa] Compiling googlemock/src/gmock.cc ... (2 actions, 1 running)
+host	UNKNOWN STEP	2026-12-02T16:45:07.5344324Z [41 / 50] Compiling googletest/src/gtest-printers.cc; 0s processwrapper-sandbox ... (2 actions, 1 running)
+host	UNKNOWN STEP	2026-12-02T16:45:08.9699810Z [44 / 50] [Prepa] Compiling googletest/src/gtest-matchers.cc ... (2 actions, 1 running)
+host	UNKNOWN STEP	2026-12-02T16:45:09.7582899Z INFO: Found 5 targets...
+host	UNKNOWN STEP	2026-12-02T16:45:09.7653645Z INFO: Elapsed time: 10.411s, Critical Path: 4.77s
+host	UNKNOWN STEP	2026-12-02T16:45:09.7663777Z INFO: 50 processes: 21 internal, 29 processwrapper-sandbox.
+host	UNKNOWN STEP	2026-12-02T16:45:09.7664388Z INFO: Build completed successfully, 50 total actions
+host	UNKNOWN STEP	2026-12-02T16:45:09.8241705Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:45:09.8305314Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:45:09.8306546Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:45:09.8653150Z Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:09.8686588Z Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:09.8688274Z 
+host	UNKNOWN STEP	2026-12-02T16:45:09.8731854Z INFO: Analyzed 5 targets (0 packages loaded, 0 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:45:09.9034181Z INFO: From Testing //tests:vehicle_status_test:
+host	UNKNOWN STEP	2026-12-02T16:45:09.9051888Z ==================== Test output for //tests:vehicle_status_test:
+host	UNKNOWN STEP	2026-12-02T16:45:09.9053081Z Running main() from gmock_main.cc
+host	UNKNOWN STEP	2026-12-02T16:45:09.9053407Z [==========] Running 8 tests from 1 test suite.
+host	UNKNOWN STEP	2026-12-02T16:45:09.9053762Z [----------] Global test environment set-up.
+host	UNKNOWN STEP	2026-12-02T16:45:09.9054104Z [----------] 8 tests from Status
+host	UNKNOWN STEP	2026-12-02T16:45:09.9054346Z [ RUN      ] Status.Parked
+host	UNKNOWN STEP	2026-12-02T16:45:09.9054632Z [       OK ] Status.Parked (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9054878Z [ RUN      ] Status.Moving
+host	UNKNOWN STEP	2026-12-02T16:45:09.9055112Z [       OK ] Status.Moving (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9055437Z [ RUN      ] Status.LowBatteryBoundary
+host	UNKNOWN STEP	2026-12-02T16:45:09.9055713Z [       OK ] Status.LowBatteryBoundary (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9056004Z [ RUN      ] Status.AboveLowBoundary
+host	UNKNOWN STEP	2026-12-02T16:45:09.9056282Z [       OK ] Status.AboveLowBoundary (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9056578Z [ RUN      ] Status.UpperBoundaries
+host	UNKNOWN STEP	2026-12-02T16:45:09.9056975Z [       OK ] Status.UpperBoundaries (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9057247Z [ RUN      ] Status.LowerBoundaries
+host	UNKNOWN STEP	2026-12-02T16:45:09.9057522Z [       OK ] Status.LowerBoundaries (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9057775Z [ RUN      ] Status.InvalidSpeed
+host	UNKNOWN STEP	2026-12-02T16:45:09.9058022Z [       OK ] Status.InvalidSpeed (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9058327Z [ RUN      ] Status.InvalidBattery
+host	UNKNOWN STEP	2026-12-02T16:45:09.9058592Z [       OK ] Status.InvalidBattery (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9058872Z [----------] 8 tests from Status (0 ms total)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9059078Z 
+host	UNKNOWN STEP	2026-12-02T16:45:09.9059211Z [----------] Global test environment tear-down
+host	UNKNOWN STEP	2026-12-02T16:45:09.9059495Z [==========] 8 tests from 1 test suite ran. (0 ms total)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9059812Z [  PASSED  ] 8 tests.
+host	UNKNOWN STEP	2026-12-02T16:45:09.9060055Z ================================================================================
+host	UNKNOWN STEP	2026-12-02T16:45:09.9060886Z INFO: From Testing //tests:vehicle_status_mock_test:
+host	UNKNOWN STEP	2026-12-02T16:45:09.9061273Z ==================== Test output for //tests:vehicle_status_mock_test:
+host	UNKNOWN STEP	2026-12-02T16:45:09.9061599Z Running main() from gmock_main.cc
+host	UNKNOWN STEP	2026-12-02T16:45:09.9061883Z [==========] Running 5 tests from 1 test suite.
+host	UNKNOWN STEP	2026-12-02T16:45:09.9062149Z [----------] Global test environment set-up.
+host	UNKNOWN STEP	2026-12-02T16:45:09.9062420Z [----------] 5 tests from Provider
+host	UNKNOWN STEP	2026-12-02T16:45:09.9062674Z [ RUN      ] Provider.ReturnsValidatedData
+host	UNKNOWN STEP	2026-12-02T16:45:09.9062944Z [       OK ] Provider.ReturnsValidatedData (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9063258Z [ RUN      ] Provider.RejectsInvalidData
+host	UNKNOWN STEP	2026-12-02T16:45:09.9063528Z [       OK ] Provider.RejectsInvalidData (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9063803Z [ RUN      ] Provider.PropagatesTimeout
+host	UNKNOWN STEP	2026-12-02T16:45:09.9064101Z [       OK ] Provider.PropagatesTimeout (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9064356Z [ RUN      ] Provider.PropagatesIoError
+host	UNKNOWN STEP	2026-12-02T16:45:09.9064663Z [       OK ] Provider.PropagatesIoError (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9064965Z [ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+host	UNKNOWN STEP	2026-12-02T16:45:09.9065306Z [       OK ] Provider.InvalidTimeoutDoesNotCallProvider (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9065622Z [----------] 5 tests from Provider (0 ms total)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9065880Z 
+host	UNKNOWN STEP	2026-12-02T16:45:09.9066000Z [----------] Global test environment tear-down
+host	UNKNOWN STEP	2026-12-02T16:45:09.9066292Z [==========] 5 tests from 1 test suite ran. (0 ms total)
+host	UNKNOWN STEP	2026-12-02T16:45:09.9066583Z [  PASSED  ] 5 tests.
+host	UNKNOWN STEP	2026-12-02T16:45:09.9066825Z ================================================================================
+host	UNKNOWN STEP	2026-12-02T16:45:09.9123115Z INFO: Found 3 targets and 2 test targets...
+host	UNKNOWN STEP	2026-12-02T16:45:09.9318146Z INFO: Elapsed time: 0.133s, Critical Path: 0.03s
+host	UNKNOWN STEP	2026-12-02T16:45:09.9321354Z INFO: 3 processes: 1 internal, 2 processwrapper-sandbox.
+host	UNKNOWN STEP	2026-12-02T16:45:09.9345400Z INFO: Build completed successfully, 3 total actions
+host	UNKNOWN STEP	2026-12-02T16:45:09.9346346Z //tests:vehicle_status_mock_test                                         PASSED in 0.0s
+host	UNKNOWN STEP	2026-12-02T16:45:09.9347199Z //tests:vehicle_status_test                                              PASSED in 0.0s
+host	UNKNOWN STEP	2026-12-02T16:45:09.9347661Z 
+host	UNKNOWN STEP	2026-12-02T16:45:09.9347953Z Executed 2 out of 2 tests: 2 tests pass.
+host	UNKNOWN STEP	2026-12-02T16:45:09.9348875Z There were tests whose specified size is too big. Use the --test_verbose_timeout_warnings command line option to see which ones these are.
+host	UNKNOWN STEP	2026-12-02T16:45:10.0682197Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:45:10.0749430Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:45:10.0759864Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:45:10.0849892Z WARNING: Build option --compilation_mode has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+host	UNKNOWN STEP	2026-12-02T16:45:10.1138264Z Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:10.1165344Z Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:10.1183580Z 
+host	UNKNOWN STEP	2026-12-02T16:45:10.2768288Z INFO: Analyzed target //service:vehicle_status_service (0 packages loaded, 489 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:45:10.2841867Z INFO: Found 1 target...
+host	UNKNOWN STEP	2026-12-02T16:45:10.2861546Z Target //service:vehicle_status_service up-to-date:
+host	UNKNOWN STEP	2026-12-02T16:45:10.2881506Z   bazel-bin/service/vehicle_status_service
+host	UNKNOWN STEP	2026-12-02T16:45:10.2911319Z INFO: Elapsed time: 0.271s, Critical Path: 0.01s
+host	UNKNOWN STEP	2026-12-02T16:45:10.2976130Z INFO: 1 process: 1 internal.
+host	UNKNOWN STEP	2026-12-02T16:45:10.2982534Z INFO: Build completed successfully, 1 total action
+host	UNKNOWN STEP	2026-12-02T16:45:14.7614182Z 12611 warnings generated.
+host	UNKNOWN STEP	2026-12-02T16:45:14.7635813Z Suppressed 12611 warnings (12611 in non-user code).
+host	UNKNOWN STEP	2026-12-02T16:45:14.7636612Z Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+host	UNKNOWN STEP	2026-12-02T16:45:15.7743204Z 13395 warnings generated.
+host	UNKNOWN STEP	2026-12-02T16:45:15.7750414Z Suppressed 13395 warnings (13395 in non-user code).
+host	UNKNOWN STEP	2026-12-02T16:45:15.7751695Z Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+host	UNKNOWN STEP	2026-12-02T16:45:15.8241983Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:45:15.8290829Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:45:15.8293065Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:45:15.8402564Z Analyzing: 3 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:15.8419903Z Analyzing: 3 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:15.8422131Z 
+host	UNKNOWN STEP	2026-12-02T16:45:15.9121014Z INFO: Analyzed 3 targets (0 packages loaded, 92 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:45:15.9172104Z INFO: Found 3 targets...
+host	UNKNOWN STEP	2026-12-02T16:45:15.9191485Z INFO: Elapsed time: 0.130s, Critical Path: 0.01s
+host	UNKNOWN STEP	2026-12-02T16:45:15.9191925Z INFO: 1 process: 1 internal.
+host	UNKNOWN STEP	2026-12-02T16:45:15.9192228Z INFO: Build completed successfully, 1 total action
+host	UNKNOWN STEP	2026-12-02T16:45:15.9921740Z ==6023== Memcheck, a memory error detector
+host	UNKNOWN STEP	2026-12-02T16:45:15.9922423Z ==6023== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+host	UNKNOWN STEP	2026-12-02T16:45:15.9922875Z ==6023== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+host	UNKNOWN STEP	2026-12-02T16:45:15.9923494Z ==6023== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/tests/vehicle_status_test
+host	UNKNOWN STEP	2026-12-02T16:45:15.9924174Z ==6023== 
+host	UNKNOWN STEP	2026-12-02T16:45:16.5450415Z Running main() from gmock_main.cc
+host	UNKNOWN STEP	2026-12-02T16:45:16.5451150Z [==========] Running 8 tests from 1 test suite.
+host	UNKNOWN STEP	2026-12-02T16:45:16.5469810Z [----------] Global test environment set-up.
+host	UNKNOWN STEP	2026-12-02T16:45:16.5601836Z [----------] 8 tests from Status
+host	UNKNOWN STEP	2026-12-02T16:45:16.5629837Z [ RUN      ] Status.Parked
+host	UNKNOWN STEP	2026-12-02T16:45:16.5743786Z [       OK ] Status.Parked (9 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:16.5748646Z [ RUN      ] Status.Moving
+host	UNKNOWN STEP	2026-12-02T16:45:16.5757283Z [       OK ] Status.Moving (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:16.5757951Z [ RUN      ] Status.LowBatteryBoundary
+host	UNKNOWN STEP	2026-12-02T16:45:16.5770589Z [       OK ] Status.LowBatteryBoundary (1 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:16.5771061Z [ RUN      ] Status.AboveLowBoundary
+host	UNKNOWN STEP	2026-12-02T16:45:16.5780629Z [       OK ] Status.AboveLowBoundary (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:16.5781005Z [ RUN      ] Status.UpperBoundaries
+host	UNKNOWN STEP	2026-12-02T16:45:16.5790888Z [       OK ] Status.UpperBoundaries (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:16.5791272Z [ RUN      ] Status.LowerBoundaries
+host	UNKNOWN STEP	2026-12-02T16:45:16.5800240Z [       OK ] Status.LowerBoundaries (0 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:16.5800698Z [ RUN      ] Status.InvalidSpeed
+host	UNKNOWN STEP	2026-12-02T16:45:16.6028530Z [       OK ] Status.InvalidSpeed (22 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:16.6028994Z [ RUN      ] Status.InvalidBattery
+host	UNKNOWN STEP	2026-12-02T16:45:16.6047026Z [       OK ] Status.InvalidBattery (1 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:16.6061311Z [----------] 8 tests from Status (43 ms total)
+host	UNKNOWN STEP	2026-12-02T16:45:16.6061553Z 
+host	UNKNOWN STEP	2026-12-02T16:45:16.6069808Z [----------] Global test environment tear-down
+host	UNKNOWN STEP	2026-12-02T16:45:16.6127485Z [==========] 8 tests from 1 test suite ran. (77 ms total)
+host	UNKNOWN STEP	2026-12-02T16:45:16.6127904Z [  PASSED  ] 8 tests.
+host	UNKNOWN STEP	2026-12-02T16:45:16.6518203Z ==6023== 
+host	UNKNOWN STEP	2026-12-02T16:45:16.6518712Z ==6023== HEAP SUMMARY:
+host	UNKNOWN STEP	2026-12-02T16:45:16.6519015Z ==6023==     in use at exit: 0 bytes in 0 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:16.6519364Z ==6023==   total heap usage: 257 allocs, 257 frees, 126,450 bytes allocated
+host	UNKNOWN STEP	2026-12-02T16:45:16.6519763Z ==6023== 
+host	UNKNOWN STEP	2026-12-02T16:45:16.6520068Z ==6023== All heap blocks were freed -- no leaks are possible
+host	UNKNOWN STEP	2026-12-02T16:45:16.6520371Z ==6023== 
+host	UNKNOWN STEP	2026-12-02T16:45:16.6520954Z ==6023== For lists of detected and suppressed errors, rerun with: -s
+host	UNKNOWN STEP	2026-12-02T16:45:16.6521332Z ==6023== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+host	UNKNOWN STEP	2026-12-02T16:45:16.6650182Z ==6024== Memcheck, a memory error detector
+host	UNKNOWN STEP	2026-12-02T16:45:16.6650761Z ==6024== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+host	UNKNOWN STEP	2026-12-02T16:45:16.6651295Z ==6024== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+host	UNKNOWN STEP	2026-12-02T16:45:16.6652106Z ==6024== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/tests/vehicle_status_mock_test
+host	UNKNOWN STEP	2026-12-02T16:45:16.6652608Z ==6024== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.2199556Z Running main() from gmock_main.cc
+host	UNKNOWN STEP	2026-12-02T16:45:17.2200070Z [==========] Running 5 tests from 1 test suite.
+host	UNKNOWN STEP	2026-12-02T16:45:17.2221034Z [----------] Global test environment set-up.
+host	UNKNOWN STEP	2026-12-02T16:45:17.2354130Z [----------] 5 tests from Provider
+host	UNKNOWN STEP	2026-12-02T16:45:17.2384253Z [ RUN      ] Provider.ReturnsValidatedData
+host	UNKNOWN STEP	2026-12-02T16:45:17.3536497Z [       OK ] Provider.ReturnsValidatedData (113 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:17.3537375Z [ RUN      ] Provider.RejectsInvalidData
+host	UNKNOWN STEP	2026-12-02T16:45:17.3793297Z [       OK ] Provider.RejectsInvalidData (25 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:17.3895497Z [ RUN      ] Provider.PropagatesTimeout
+host	UNKNOWN STEP	2026-12-02T16:45:17.3896301Z [       OK ] Provider.PropagatesTimeout (10 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:17.3896785Z [ RUN      ] Provider.PropagatesIoError
+host	UNKNOWN STEP	2026-12-02T16:45:17.3963608Z [       OK ] Provider.PropagatesIoError (6 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:17.3964321Z [ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+host	UNKNOWN STEP	2026-12-02T16:45:17.3978503Z [       OK ] Provider.InvalidTimeoutDoesNotCallProvider (1 ms)
+host	UNKNOWN STEP	2026-12-02T16:45:17.3994344Z [----------] 5 tests from Provider (161 ms total)
+host	UNKNOWN STEP	2026-12-02T16:45:17.3994687Z 
+host	UNKNOWN STEP	2026-12-02T16:45:17.4003485Z [----------] Global test environment tear-down
+host	UNKNOWN STEP	2026-12-02T16:45:17.4063715Z [==========] 5 tests from 1 test suite ran. (195 ms total)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4064413Z [  PASSED  ] 5 tests.
+host	UNKNOWN STEP	2026-12-02T16:45:17.4439516Z ==6024== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.4440434Z ==6024== HEAP SUMMARY:
+host	UNKNOWN STEP	2026-12-02T16:45:17.4441120Z ==6024==     in use at exit: 160 bytes in 2 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:17.4441650Z ==6024==   total heap usage: 375 allocs, 373 frees, 135,467 bytes allocated
+host	UNKNOWN STEP	2026-12-02T16:45:17.4442167Z ==6024== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.4442548Z ==6024== 56 bytes in 1 blocks are still reachable in loss record 1 of 2
+host	UNKNOWN STEP	2026-12-02T16:45:17.4443235Z ==6024==    at 0x4846FA3: operator new(unsigned long) (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4450397Z ==6024==    by 0x4939F1D: testing::(anonymous namespace)::UninterestingCallReactionMap() (gmock-spec-builders.cc:553)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4451674Z ==6024==    by 0x4939FA4: testing::(anonymous namespace)::SetReactionOnUninterestingCalls(unsigned long, testing::internal::CallReaction) (gmock-spec-builders.cc:563)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4452535Z ==6024==    by 0x493A054: testing::Mock::FailUninterestingCalls(unsigned long) (gmock-spec-builders.cc:586)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4453263Z ==6024==    by 0x11C95D: testing::internal::StrictMockImpl<MockProvider>::StrictMockImpl() (gmock-nice-strict.h:138)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4454097Z ==6024==    by 0x11AC5E: testing::StrictMock<MockProvider>::StrictMock() (gmock-nice-strict.h:242)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4454885Z ==6024==    by 0x115FD2: Provider_ReturnsValidatedData_Test::TestBody() (vehicle_status_mock_test.cpp:12)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4455770Z ==6024==    by 0x498D288: void testing::internal::HandleSehExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2638)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4456818Z ==6024==    by 0x4986E7C: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2674)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4457764Z ==6024==    by 0x49657D1: testing::Test::Run() (gtest.cc:2713)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4458239Z ==6024==    by 0x4966294: testing::TestInfo::Run() (gtest.cc:2859)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4458735Z ==6024==    by 0x4966C0D: testing::TestSuite::Run() (gtest.cc:3037)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4459158Z ==6024== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.4459471Z ==6024== 104 bytes in 1 blocks are still reachable in loss record 2 of 2
+host	UNKNOWN STEP	2026-12-02T16:45:17.4460086Z ==6024==    at 0x4846FA3: operator new(unsigned long) (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4461070Z ==6024==    by 0x4944AE5: std::__new_allocator<std::__detail::_Hash_node_base*>::allocate(unsigned long, void const*) (new_allocator.h:151)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4462058Z ==6024==    by 0x4944642: allocate (alloc_traits.h:482)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4462956Z ==6024==    by 0x4944642: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<unsigned long const, testing::internal::CallReaction>, false> > >::_M_allocate_buckets(unsigned long) (hashtable_policy.h:2044)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4465067Z ==6024==    by 0x49442AC: std::_Hashtable<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_allocate_buckets(unsigned long) (hashtable.h:442)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4467887Z ==6024==    by 0x4943A74: std::_Hashtable<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash_aux(unsigned long, std::integral_constant<bool, true>) (hashtable.h:2586)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4471201Z ==6024==    by 0x49426D9: std::_Hashtable<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4474378Z ==6024==    by 0x4940ECA: std::_Hashtable<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<std::pair<unsigned long const, testing::internal::CallReaction>, false>*, unsigned long) (hashtable.h:2179)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4477465Z ==6024==    by 0x493F873: std::__detail::_Map_base<unsigned long, std::pair<unsigned long const, testing::internal::CallReaction>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned long const&) (hashtable_policy.h:825)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4479664Z ==6024==    by 0x493E1C6: std::unordered_map<unsigned long, testing::internal::CallReaction, std::hash<unsigned long>, std::equal_to<unsigned long>, std::allocator<std::pair<unsigned long const, testing::internal::CallReaction> > >::operator[](unsigned long const&) (unordered_map.h:987)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4481258Z ==6024==    by 0x4939FB6: testing::(anonymous namespace)::SetReactionOnUninterestingCalls(unsigned long, testing::internal::CallReaction) (gmock-spec-builders.cc:563)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4482136Z ==6024==    by 0x493A054: testing::Mock::FailUninterestingCalls(unsigned long) (gmock-spec-builders.cc:586)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4482916Z ==6024==    by 0x11C95D: testing::internal::StrictMockImpl<MockProvider>::StrictMockImpl() (gmock-nice-strict.h:138)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4483423Z ==6024== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.4483675Z ==6024== LEAK SUMMARY:
+host	UNKNOWN STEP	2026-12-02T16:45:17.4484139Z ==6024==    definitely lost: 0 bytes in 0 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:17.4484495Z ==6024==    indirectly lost: 0 bytes in 0 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:17.4484876Z ==6024==      possibly lost: 0 bytes in 0 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:17.4485242Z ==6024==    still reachable: 160 bytes in 2 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:17.4485606Z ==6024==         suppressed: 0 bytes in 0 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:17.4485954Z ==6024== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.4486287Z ==6024== For lists of detected and suppressed errors, rerun with: -s
+host	UNKNOWN STEP	2026-12-02T16:45:17.4486770Z ==6024== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+host	UNKNOWN STEP	2026-12-02T16:45:17.4597669Z ==6029== Memcheck, a memory error detector
+host	UNKNOWN STEP	2026-12-02T16:45:17.4598217Z ==6029== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+host	UNKNOWN STEP	2026-12-02T16:45:17.4599028Z ==6029== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+host	UNKNOWN STEP	2026-12-02T16:45:17.4599904Z ==6029== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/service/vehicle_status_service --self-test
+host	UNKNOWN STEP	2026-12-02T16:45:17.4600943Z ==6029== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.8439376Z Smoke test: PASS
+host	UNKNOWN STEP	2026-12-02T16:45:17.8571516Z ==6029== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.8571896Z ==6029== HEAP SUMMARY:
+host	UNKNOWN STEP	2026-12-02T16:45:17.8573152Z ==6029==     in use at exit: 0 bytes in 0 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:17.8573677Z ==6029==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+host	UNKNOWN STEP	2026-12-02T16:45:17.8574063Z ==6029== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.8574366Z ==6029== All heap blocks were freed -- no leaks are possible
+host	UNKNOWN STEP	2026-12-02T16:45:17.8574737Z ==6029== 
+host	UNKNOWN STEP	2026-12-02T16:45:17.8575054Z ==6029== For lists of detected and suppressed errors, rerun with: -s
+host	UNKNOWN STEP	2026-12-02T16:45:17.8575587Z ==6029== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+host	UNKNOWN STEP	2026-12-02T16:45:17.8703554Z ==6030== Memcheck, a memory error detector
+host	UNKNOWN STEP	2026-12-02T16:45:17.8704140Z ==6030== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+host	UNKNOWN STEP	2026-12-02T16:45:17.8704916Z ==6030== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+host	UNKNOWN STEP	2026-12-02T16:45:17.8705851Z ==6030== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/service/vehicle_status_service 50 80
+host	UNKNOWN STEP	2026-12-02T16:45:17.8706689Z ==6030== 
+host	UNKNOWN STEP	2026-12-02T16:45:18.2585546Z MOVING
+host	UNKNOWN STEP	2026-12-02T16:45:18.2717489Z ==6030== 
+host	UNKNOWN STEP	2026-12-02T16:45:18.2717825Z ==6030== HEAP SUMMARY:
+host	UNKNOWN STEP	2026-12-02T16:45:18.2718273Z ==6030==     in use at exit: 0 bytes in 0 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:18.2718650Z ==6030==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+host	UNKNOWN STEP	2026-12-02T16:45:18.2718956Z ==6030== 
+host	UNKNOWN STEP	2026-12-02T16:45:18.2719250Z ==6030== All heap blocks were freed -- no leaks are possible
+host	UNKNOWN STEP	2026-12-02T16:45:18.2719535Z ==6030== 
+host	UNKNOWN STEP	2026-12-02T16:45:18.2719799Z ==6030== For lists of detected and suppressed errors, rerun with: -s
+host	UNKNOWN STEP	2026-12-02T16:45:18.2720237Z ==6030== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+host	UNKNOWN STEP	2026-12-02T16:45:18.2854280Z ==6031== Memcheck, a memory error detector
+host	UNKNOWN STEP	2026-12-02T16:45:18.2854996Z ==6031== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+host	UNKNOWN STEP	2026-12-02T16:45:18.2855425Z ==6031== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+host	UNKNOWN STEP	2026-12-02T16:45:18.2856087Z ==6031== Command: /home/runner/.cache/bazel/_bazel_runner/d6bb293167955a0ebe8db3b35d2acc9a/execroot/_main/bazel-out/k8-dbg/bin/service/vehicle_status_service --version
+host	UNKNOWN STEP	2026-12-02T16:45:18.2856663Z ==6031== 
+host	UNKNOWN STEP	2026-12-02T16:45:18.6668176Z Application version: 0.1.0
+host	UNKNOWN STEP	2026-12-02T16:45:18.6668884Z Commit: dc9de09e2bbf7a695b78fb3c6b80a69493a2fba0
+host	UNKNOWN STEP	2026-12-02T16:45:18.6799957Z ==6031== 
+host	UNKNOWN STEP	2026-12-02T16:45:18.6800887Z ==6031== HEAP SUMMARY:
+host	UNKNOWN STEP	2026-12-02T16:45:18.6801702Z ==6031==     in use at exit: 0 bytes in 0 blocks
+host	UNKNOWN STEP	2026-12-02T16:45:18.6802292Z ==6031==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+host	UNKNOWN STEP	2026-12-02T16:45:18.6802822Z ==6031== 
+host	UNKNOWN STEP	2026-12-02T16:45:18.6803231Z ==6031== All heap blocks were freed -- no leaks are possible
+host	UNKNOWN STEP	2026-12-02T16:45:18.6803696Z ==6031== 
+host	UNKNOWN STEP	2026-12-02T16:45:18.6804794Z ==6031== For lists of detected and suppressed errors, rerun with: -s
+host	UNKNOWN STEP	2026-12-02T16:45:18.6805238Z ==6031== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+host	UNKNOWN STEP	2026-12-02T16:45:18.7305732Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:45:18.8093232Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:45:18.8141361Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:45:18.8151655Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:45:18.8233846Z WARNING: Build option --compilation_mode has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+host	UNKNOWN STEP	2026-12-02T16:45:18.8447889Z Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:18.8475339Z Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:18.8496151Z 
+host	UNKNOWN STEP	2026-12-02T16:45:19.0078883Z INFO: Analyzed target //service:vehicle_status_service (0 packages loaded, 489 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:45:19.2807950Z INFO: Found 1 target...
+host	UNKNOWN STEP	2026-12-02T16:45:19.2822675Z Target //service:vehicle_status_service up-to-date:
+host	UNKNOWN STEP	2026-12-02T16:45:19.2823240Z   bazel-bin/service/vehicle_status_service
+host	UNKNOWN STEP	2026-12-02T16:45:19.2854496Z INFO: Elapsed time: 0.524s, Critical Path: 0.27s
+host	UNKNOWN STEP	2026-12-02T16:45:19.2856217Z INFO: 9 processes: 5 internal, 4 processwrapper-sandbox.
+host	UNKNOWN STEP	2026-12-02T16:45:19.2857026Z INFO: Build completed successfully, 9 total actions
+host	UNKNOWN STEP	2026-12-02T16:45:19.2872637Z INFO: Running command line: bazel-bin/service/vehicle_status_service --version
+host	UNKNOWN STEP	2026-12-02T16:45:19.2944959Z Application version: 0.1.0
+host	UNKNOWN STEP	2026-12-02T16:45:19.2945336Z Commit: dc9de09e2bbf7a695b78fb3c6b80a69493a2fba0
+host	UNKNOWN STEP	2026-12-02T16:45:19.3351970Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:45:19.3416344Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:45:19.3421878Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:45:19.3561817Z Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:19.3581703Z Analyzing: target //service:vehicle_status_service (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:19.3582437Z 
+host	UNKNOWN STEP	2026-12-02T16:45:19.3613553Z INFO: Analyzed target //service:vehicle_status_service (0 packages loaded, 0 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:45:19.3678810Z INFO: Found 1 target...
+host	UNKNOWN STEP	2026-12-02T16:45:19.3715956Z Target //service:vehicle_status_service up-to-date:
+host	UNKNOWN STEP	2026-12-02T16:45:19.3716594Z   bazel-bin/service/vehicle_status_service
+host	UNKNOWN STEP	2026-12-02T16:45:19.3717205Z INFO: Elapsed time: 0.071s, Critical Path: 0.01s
+host	UNKNOWN STEP	2026-12-02T16:45:19.3721401Z INFO: 1 process: 1 internal.
+host	UNKNOWN STEP	2026-12-02T16:45:19.3721861Z INFO: Build completed successfully, 1 total action
+host	UNKNOWN STEP	2026-12-02T16:45:19.3800393Z INFO: Running command line: bazel-bin/service/vehicle_status_service --self-test
+host	UNKNOWN STEP	2026-12-02T16:45:19.3845352Z Smoke test: PASS
+host	UNKNOWN STEP	2026-12-02T16:45:19.3881995Z ##[group]Run python3 tools/smoke-host.py
+host	UNKNOWN STEP	2026-12-02T16:45:19.3882334Z ^[[36;1mpython3 tools/smoke-host.py^[[0m
+host	UNKNOWN STEP	2026-12-02T16:45:19.3911565Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+host	UNKNOWN STEP	2026-12-02T16:45:19.3911899Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:45:19.4936086Z CLI fixture and input rejection: 7 PASS
+host	UNKNOWN STEP	2026-12-02T16:45:19.5049306Z ##[group]Run python3 tools/negative-controls.py
+host	UNKNOWN STEP	2026-12-02T16:45:19.5049853Z ^[[36;1mpython3 tools/negative-controls.py^[[0m
+host	UNKNOWN STEP	2026-12-02T16:45:19.5091198Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+host	UNKNOWN STEP	2026-12-02T16:45:19.5091686Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:45:26.5761545Z Computing main repo mapping: 
+host	UNKNOWN STEP	2026-12-02T16:45:26.5838746Z Loading: 
+host	UNKNOWN STEP	2026-12-02T16:45:26.5853754Z Loading: 0 packages loaded
+host	UNKNOWN STEP	2026-12-02T16:45:26.5956713Z WARNING: Build option --compilation_mode has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+host	UNKNOWN STEP	2026-12-02T16:45:26.6170248Z Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:26.6198828Z Analyzing: 5 targets (0 packages loaded, 0 targets configured)
+host	UNKNOWN STEP	2026-12-02T16:45:26.6199190Z 
+host	UNKNOWN STEP	2026-12-02T16:45:26.7915080Z INFO: Analyzed 5 targets (0 packages loaded, 581 targets configured).
+host	UNKNOWN STEP	2026-12-02T16:45:26.8192494Z INFO: Found 3 targets and 2 test targets...
+host	UNKNOWN STEP	2026-12-02T16:45:26.8245085Z INFO: Elapsed time: 0.300s, Critical Path: 0.03s
+host	UNKNOWN STEP	2026-12-02T16:45:26.8249815Z INFO: 3 processes: 1 internal, 2 processwrapper-sandbox.
+host	UNKNOWN STEP	2026-12-02T16:45:26.8250408Z //tests:vehicle_status_mock_test                                         PASSED in 0.0s
+host	UNKNOWN STEP	2026-12-02T16:45:26.8251377Z //tests:vehicle_status_test                                              PASSED in 0.0s
+host	UNKNOWN STEP	2026-12-02T16:45:26.8251866Z INFO: Build completed successfully, 3 total actions
+host	UNKNOWN STEP	2026-12-02T16:45:26.8254089Z 
+host	UNKNOWN STEP	2026-12-02T16:45:26.8254426Z Executed 2 out of 2 tests: 2 tests pass.
+host	UNKNOWN STEP	2026-12-02T16:45:26.8255193Z There were tests whose specified size is too big. Use the --test_verbose_timeout_warnings command line option to see which ones these are.
+host	UNKNOWN STEP	2026-12-02T16:45:26.8285523Z Negative controls detected and original tests restored: 6 PASS
+host	UNKNOWN STEP	2026-12-02T16:45:26.8405197Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+host	UNKNOWN STEP	2026-12-02T16:45:26.8405557Z with:
+host	UNKNOWN STEP	2026-12-02T16:45:26.8405775Z   name: host-evidence
+host	UNKNOWN STEP	2026-12-02T16:45:26.8406087Z   path: host-quality.log
+host	UNKNOWN STEP	out/evidence/
+host	UNKNOWN STEP	bazel-testlogs/**/test.xml
+host	UNKNOWN STEP	
+host	UNKNOWN STEP	2026-12-02T16:45:26.8406415Z   if-no-files-found: error
+host	UNKNOWN STEP	2026-12-02T16:45:26.8406781Z   compression-level: 6
+host	UNKNOWN STEP	2026-12-02T16:45:26.8407038Z   overwrite: false
+host	UNKNOWN STEP	2026-12-02T16:45:26.8407268Z   include-hidden-files: false
+host	UNKNOWN STEP	2026-12-02T16:45:26.8407543Z ##[endgroup]
+host	UNKNOWN STEP	2026-12-02T16:45:26.9701498Z (node:7828) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+host	UNKNOWN STEP	2026-12-02T16:45:26.9702532Z (Use `node --trace-deprecation ...` to show where the warning was created)
+host	UNKNOWN STEP	2026-12-02T16:45:26.9797076Z Multiple search paths detected. Calculating the least common ancestor of all paths
+host	UNKNOWN STEP	2026-12-02T16:45:26.9798787Z The least common ancestor is /home/runner/work/automotive-build-release-lab/automotive-build-release-lab. This will be the root directory of the artifact
+host	UNKNOWN STEP	2026-12-02T16:45:26.9799491Z With the provided path, there will be 17 files uploaded
+host	UNKNOWN STEP	2026-12-02T16:45:26.9803135Z Artifact name is valid!
+host	UNKNOWN STEP	2026-12-02T16:45:26.9803464Z Root directory input is valid!
+host	UNKNOWN STEP	2026-12-02T16:45:27.2616711Z Beginning upload of artifact content to blob storage
+host	UNKNOWN STEP	2026-12-02T16:45:27.3721543Z (node:7828) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+host	UNKNOWN STEP	2026-12-02T16:45:27.4226873Z Uploaded bytes 14681
+host	UNKNOWN STEP	2026-12-02T16:45:27.4409933Z Finished uploading artifact content to blob storage!
+host	UNKNOWN STEP	2026-12-02T16:45:27.4411123Z SHA256 digest of uploaded artifact zip is 94e6373f1fc54b4474494efe70154f514eeb320980960797b84fcf626a9de171
+host	UNKNOWN STEP	2026-12-02T16:45:27.4411709Z Finalizing artifact upload
+host	UNKNOWN STEP	2026-12-02T16:45:28.0064718Z Artifact host-evidence.zip successfully finalized. Artifact ID 15632386402
+host	UNKNOWN STEP	2026-12-02T16:45:28.0065286Z Artifact host-evidence has been successfully uploaded! Final size is 14681 bytes. Artifact ID is 15632386402
+host	UNKNOWN STEP	2026-12-02T16:45:28.0068016Z Artifact download URL: https://github.com/vonbraunpark/automotive-build-release-lab/actions/runs/46928146140/artifacts/15632386402
+host	UNKNOWN STEP	2026-12-02T16:45:28.0243873Z Post job cleanup.
+host	UNKNOWN STEP	2026-12-02T16:45:28.0865261Z [command]/usr/bin/git version
+host	UNKNOWN STEP	2026-12-02T16:45:28.0896162Z git version 2.56.1
+host	UNKNOWN STEP	2026-12-02T16:45:28.0920065Z Temporarily overriding HOME='/home/runner/work/_temp/947f35f2-cbff-4441-aa37-27b1b5dd6f4d' before making global git config changes
+host	UNKNOWN STEP	2026-12-02T16:45:28.0922358Z Adding repository directory to the temporary git global config as a safe directory
+host	UNKNOWN STEP	2026-12-02T16:45:28.0923879Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/automotive-build-release-lab/automotive-build-release-lab
+host	UNKNOWN STEP	2026-12-02T16:45:28.0953577Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+host	UNKNOWN STEP	2026-12-02T16:45:28.0977347Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+host	UNKNOWN STEP	2026-12-02T16:45:28.1146959Z Entering 'third_party/googletest'
+host	UNKNOWN STEP	2026-12-02T16:45:28.1185132Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+host	UNKNOWN STEP	2026-12-02T16:45:28.1207516Z http.https://github.com/.extraheader
+host	UNKNOWN STEP	2026-12-02T16:45:28.1214605Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+host	UNKNOWN STEP	2026-12-02T16:45:28.1242047Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+host	UNKNOWN STEP	2026-12-02T16:45:28.1399803Z Entering 'third_party/googletest'
+host	UNKNOWN STEP	2026-12-02T16:45:28.1416395Z http.https://github.com/.extraheader
+host	UNKNOWN STEP	2026-12-02T16:45:28.1555867Z Cleaning up orphan processes
+host	UNKNOWN STEP	2026-12-02T16:45:28.1820124Z Terminate orphan process: pid (3033) (java.lang=ALL-UNNAMED)
+host	UNKNOWN STEP	2026-12-02T16:45:28.1882180Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

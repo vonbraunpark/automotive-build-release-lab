@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="0." timestamp="2026-12-02T16:45:09.891" name="AllTests">
+  <testsuite name="Provider" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-02T16:45:09.891">
+    <testcase name="ReturnsValidatedData" file="tests/vehicle_status_mock_test.cpp" line="11" status="run" result="completed" time="0." timestamp="2026-12-02T16:45:09.891" classname="Provider" />
+    <testcase name="RejectsInvalidData" file="tests/vehicle_status_mock_test.cpp" line="18" status="run" result="completed" time="0." timestamp="2026-12-02T16:45:09.891" classname="Provider" />
+    <testcase name="PropagatesTimeout" file="tests/vehicle_status_mock_test.cpp" line="25" status="run" result="completed" time="0." timestamp="2026-12-02T16:45:09.891" classname="Provider" />
+    <testcase name="PropagatesIoError" file="tests/vehicle_status_mock_test.cpp" line="32" status="run" result="completed" time="0." timestamp="2026-12-02T16:45:09.891" classname="Provider" />
+    <testcase name="InvalidTimeoutDoesNotCallProvider" file="tests/vehicle_status_mock_test.cpp" line="39" status="run" result="completed" time="0." timestamp="2026-12-02T16:45:09.891" classname="Provider" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,10 @@
+digraph mygraph {
+  node [shape=box];
+  "//service:vehicle_status_service"
+  "//service:vehicle_status_service" -> "//:build_info"
+  "//service:vehicle_status_service" -> "//lib:vehicle_status"
+  "//:build_info"
+  "//tests:vehicle_status_mock_test\n//tests:vehicle_status_test"
+  "//tests:vehicle_status_mock_test\n//tests:vehicle_status_test" -> "//lib:vehicle_status"
+  "//lib:vehicle_status"
+}
