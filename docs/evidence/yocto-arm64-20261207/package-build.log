@@ -1,0 +1,77 @@
+Loading cache...done.
+Loaded 1880 entries from dependency cache.
+NOTE: Resolving any missing task queue dependencies
+
+Build Configuration:
+BB_VERSION           = "2.8.1"
+BUILD_SYS            = "x86_64-linux"
+NATIVELSBSTRING      = "universal"
+TARGET_SYS           = "aarch64-poky-linux"
+MACHINE              = "qemuarm64"
+DISTRO               = "poky"
+DISTRO_VERSION       = "5.0.13"
+TUNE_FEATURES        = "aarch64 crc cortexa57"
+TARGET_FPU           = ""
+meta                 
+meta-poky            
+meta-yocto-bsp       = "HEAD:f16cffd030d21d12dd57bb95cfc310bda41f8a1f"
+meta-build-release-lab = "feat/yocto-arm64-validation-20261206:f625da6578f7d358a39efbb8f3626c908b092daf"
+
+Initialising tasks...Sstate summary: Wanted 10 Local 0 Mirrors 0 Missed 10 Current 266 (0% match, 96% complete)
+Removing 1 stale sstate objects for arch qemuarm64...done.
+Removing 9 stale sstate objects for arch cortexa57...done.
+NOTE: Executing Tasks
+NOTE: Running task 772 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_recipe_qa)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_recipe_qa: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_recipe_qa: Succeeded
+NOTE: Running task 824 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_fetch)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_fetch: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_fetch: Succeeded
+NOTE: Running task 825 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_unpack)
+NOTE: Running task 826 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_prepare_recipe_sysroot)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_unpack: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_prepare_recipe_sysroot: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_unpack: Succeeded
+NOTE: Running task 827 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_patch)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_prepare_recipe_sysroot: Succeeded
+NOTE: Running task 828 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_collect_spdx_deps)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_patch: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_collect_spdx_deps: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_patch: Succeeded
+NOTE: Running task 829 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_deploy_source_date_epoch)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_collect_spdx_deps: Succeeded
+NOTE: Running task 830 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_populate_lic)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_deploy_source_date_epoch: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_populate_lic: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_deploy_source_date_epoch: Succeeded
+NOTE: Running noexec task 831 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_configure)
+NOTE: Running task 832 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_compile)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_populate_lic: Succeeded
+NOTE: recipe vehicle-status-0.1.0-r0: task do_compile: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_compile: Succeeded
+NOTE: Running task 833 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_install)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_install: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_install: Succeeded
+NOTE: Running task 834 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_package)
+NOTE: Running task 835 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_populate_sysroot)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_populate_sysroot: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_package: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_populate_sysroot: Succeeded
+NOTE: recipe vehicle-status-0.1.0-r0: task do_package: Succeeded
+NOTE: Running task 836 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_packagedata)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_packagedata: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_packagedata: Succeeded
+NOTE: Running task 837 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_create_spdx)
+NOTE: Running task 838 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_package_write_ipk)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_create_spdx: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_package_write_ipk: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_create_spdx: Succeeded
+NOTE: Running task 839 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_package_qa)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_package_qa: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_package_qa: Succeeded
+NOTE: Running task 840 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_create_runtime_spdx)
+NOTE: recipe vehicle-status-0.1.0-r0: task do_create_runtime_spdx: Started
+NOTE: recipe vehicle-status-0.1.0-r0: task do_package_write_ipk: Succeeded
+NOTE: recipe vehicle-status-0.1.0-r0: task do_create_runtime_spdx: Succeeded
+NOTE: Running noexec task 841 of 841 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status_0.1.0.bb:do_build)
+NOTE: Tasks Summary: Attempted 841 tasks of which 822 didn't need to be rerun and all succeeded.

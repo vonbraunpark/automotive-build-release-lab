@@ -1,0 +1,25 @@
+
+대상: Image
+실제 원본 경로: /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/Image--6.6.96+git0+533e805705_d72e5d8e6d-r0-qemuarm64-20261124101141.bin
+d9e959f7e9cfb5c6fc3a9fa9aa5aa96ce083995a001f3c7b356399dc7ae0d1ee  /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/Image
+원본과 보관 복사본: 일치
+
+대상: automotive-lab-image-qemuarm64.rootfs.ext4
+실제 원본 경로: /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs-20261206144337.ext4
+7174dc3aea7b05f90cf3c7e3f98588899b31c12161bb3292be8f2bafe4d58dc3  /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.ext4
+원본과 보관 복사본: 일치
+
+대상: automotive-lab-image-qemuarm64.rootfs.manifest
+실제 원본 경로: /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs-20261206144337.manifest
+faa1e08090e8c2116d30a6883af7b7461e74186045da8d3c80621e5a34bf28f2  /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.manifest
+원본과 보관 복사본: 일치
+
+대상: automotive-lab-image-qemuarm64.rootfs.qemuboot.conf
+실제 원본 경로: /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs-20261206144337.qemuboot.conf
+e20a45a65ff44f4ca5dff82e4853e15461e2baa1301918a4ebaefccc0826757e  /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.qemuboot.conf
+원본과 보관 복사본: 일치
+
+대상: automotive-lab-image-qemuarm64.rootfs.spdx.tar.zst
+실제 원본 경로: /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs-20261206144337.spdx.tar.zst
+b5c5484eb35a53108feb7343540acb211f8b94ece23198309dd0344a94f0bbce  /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.spdx.tar.zst
+원본과 보관 복사본: 일치

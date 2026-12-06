@@ -1,0 +1,54 @@
+Loading cache...done.
+Loaded 1880 entries from dependency cache.
+NOTE: Resolving any missing task queue dependencies
+
+Build Configuration:
+BB_VERSION           = "2.8.1"
+BUILD_SYS            = "x86_64-linux"
+NATIVELSBSTRING      = "universal"
+TARGET_SYS           = "aarch64-poky-linux"
+MACHINE              = "qemuarm64"
+DISTRO               = "poky"
+DISTRO_VERSION       = "5.0.13"
+TUNE_FEATURES        = "aarch64 crc cortexa57"
+TARGET_FPU           = ""
+meta                 
+meta-poky            
+meta-yocto-bsp       = "HEAD:f16cffd030d21d12dd57bb95cfc310bda41f8a1f"
+meta-build-release-lab = "feat/yocto-arm64-validation-20261206:f625da6578f7d358a39efbb8f3626c908b092daf"
+
+Initialising tasks...Sstate summary: Wanted 3 Local 0 Mirrors 0 Missed 3 Current 1808 (0% match, 99% complete)
+Removing 3 stale sstate objects for arch qemuarm64...done.
+NOTE: Executing Tasks
+NOTE: Running task 3259 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_create_runtime_spdx)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_create_runtime_spdx: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_create_runtime_spdx: Succeeded
+NOTE: Running task 3935 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_rootfs)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_rootfs: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_rootfs: Succeeded
+NOTE: Running task 3936 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_flush_pseudodb)
+NOTE: Running task 3937 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_write_qemuboot_conf)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_flush_pseudodb: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_flush_pseudodb: Succeeded
+NOTE: Running task 3938 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_image_qa)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_write_qemuboot_conf: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_write_qemuboot_conf: Succeeded
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image_qa: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image_qa: Succeeded
+NOTE: Running task 3939 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_image)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image: Succeeded
+NOTE: Running task 3940 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_image_ext4)
+NOTE: Running task 3941 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_image_tar)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image_ext4: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image_tar: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image_tar: Succeeded
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image_ext4: Succeeded
+NOTE: Running task 3942 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_image_complete)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image_complete: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_image_complete: Succeeded
+NOTE: Running task 3943 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_populate_lic_deploy)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_populate_lic_deploy: Started
+NOTE: recipe automotive-lab-image-1.0-r0: task do_populate_lic_deploy: Succeeded
+NOTE: Running noexec task 3944 of 3944 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_build)
+NOTE: Tasks Summary: Attempted 3944 tasks of which 3933 didn't need to be rerun and all succeeded.

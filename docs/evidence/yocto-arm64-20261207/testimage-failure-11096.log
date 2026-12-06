@@ -1,0 +1,92 @@
+DEBUG: Executing python function extend_recipe_sysroot
+NOTE: Direct dependencies are ['/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/qemu/qemu-helper-native_1.0.bb:do_populate_sysroot', '/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/qemu/qemu-native_8.2.7.bb:do_populate_sysroot', '/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/qemu/qemu-system-native_8.2.7.bb:do_populate_sysroot', 'virtual:native:/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/opkg-utils/opkg-utils_0.6.3.bb:do_populate_sysroot', 'virtual:native:/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/opkg/opkg_0.6.3.bb:do_populate_sysroot', 'virtual:native:/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/pseudo/pseudo_git.bb:do_populate_sysroot', 'virtual:native:/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/unfs3/unfs3_git.bb:do_populate_sysroot']
+NOTE: Installed into sysroot: []
+NOTE: Skipping as already exists in sysroot: ['gettext-minimal-native', 'cmake-native', 'libtool-native', 'm4-native', 'qemu-helper-native', 'qemu-native', 'qemu-system-native', 'texinfo-dummy-native', 'openssl-native', 'libslirp-native', 'expat-native', 'gettext-native', 'glib-2.0-native', 'libxml2-native', 'ncurses-native', 'util-linux-libuuid-native', 'util-linux-native', 'zlib-native', 'chrpath-native', 'elfutils-native', 'flex-native', 'gnu-config-native', 'libedit-native', 'llvm-native', 'make-native', 'opkg-utils-native', 'opkg-native', 'perl-native', 'pseudo-native', 'python3-build-native', 'python3-calver-native', 'python3-editables-native', 'python3-flit-core-native', 'python3-hatchling-native', 'python3-importlib-metadata-native', 'python3-installer-native', 'python3-mako-native', 'python3-markupsafe-native', 'python3-more-itertools-native', 'python3-packaging-native', 'python3-pathlib2-native', 'python3-pathspec-native', 'python3-pip-native', 'python3-pluggy-native', 'python3-pygments-native', 'python3-pyparsing-native', 'python3-pyproject-hooks-native', 'python3-setuptools-scm-native', 'python3-setuptools-native', 'python3-six-native', 'python3-toml-native', 'python3-tomli-native', 'python3-trove-classifiers-native', 'python3-typing-extensions-native', 'python3-wheel-native', 'python3-zipp-native', 'python3-native', 'unfs3-native', 'bzip2-native', 'libarchive-native', 'libidn2-native', 'libnsl2-native', 'libsolv-native', 'libtirpc-native', 'unzip-native', 'xz-native', 'zstd-native', 'libdrm-native', 'libepoxy-native', 'libsdl2-native', 'mesa-native', 'virglrenderer-native', 'wayland-protocols-native', 'wayland-native', 'xrandr-native', 'libpciaccess-native', 'libpthread-stubs-native', 'libx11-native', 'libxau-native', 'libxcb-native', 'libxdamage-native', 'libxdmcp-native', 'libxext-native', 'libxfixes-native', 'libxrandr-native', 'libxrender-native', 'libxshmfence-native', 'libxxf86vm-native', 'pixman-native', 'xtrans-native', 'xcb-proto-native', 'xorgproto-native', 'makedepend-native', 'util-macros-native', 'dtc-native', 'alsa-lib-native', 'libpng-native', 'acl-native', 'attr-native', 'curl-native', 'gdbm-native', 'gmp-native', 'gnutls-native', 'libtasn1-native', 'libcap-ng-native', 'libcap-native', 'libffi-native', 'libgcrypt-native', 'libgpg-error-native', 'libmicrohttpd-native', 'libpcre2-native', 'libunistring-native', 'nettle-native', 'sqlite3-native']
+DEBUG: Python function extend_recipe_sysroot finished
+DEBUG: Executing python function do_testimage
+DEBUG: test suites:
+	test_ping (ping.PingTest.test_ping)
+	test_ssh (ssh.SSHTest.test_ssh)
+	test_vehicle_status (automotive_vehicle_status.AutomotiveVehicleStatus.test_vehicle_status)
+DEBUG: Not using kvm for runqemu
+QMP Available for connection at /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/.59ztxns5
+DEBUG: Created listening socket for qemu serial console on: 127.0.0.1:38853
+DEBUG: Created listening socket for qemu serial console on: 127.0.0.1:46983
+DEBUG: launchcmd=runqemu snapshot  qemuarm64 /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.ext4 tcpserial=38853:46983 bootparams=" printk.time=1" qemuparams="-pidfile /home/user/build-release-infra-restore/work/yocto-c1/build/pidfile_11096  -S -qmp unix:./.3b07sa4g,server,wait -qmp unix:./.59ztxns5,server,nowait"
+DEBUG: runqemu started, pid is 11100
+DEBUG: waiting at most 300 seconds for qemu pid (12/06/26 14:48:20)
+ERROR: runqemu exited with code 1
+ERROR: Output from runqemu:
+runqemu - INFO - Continuing with the following parameters:
+KERNEL: [/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/Image]
+MACHINE: [qemuarm64]
+FSTYPE: [ext4]
+ROOTFS: [/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.ext4]
+CONFFILE: [/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.qemuboot.conf]
+
+runqemu - ERROR - Error: There are no available tap devices to use for networking,
+runqemu - ERROR - and I see /etc/runqemu-nosudo exists, so I am not going to try creating
+runqemu - ERROR - a new one with sudo.
+runqemu - INFO - Cleaning up
+runqemu - INFO - Host uptime: 3501.64
+
+tput: No value for $TERM and no -T specified
+
+DEBUG: Sending SIGTERM to runqemu
+WARNING: runqemu during is_alive() test
+DEBUG: Sending SIGTERM to runqemu
+DEBUG: Sending SIGTERM to runqemu
+ERROR: Error executing a python function in exec_func_python() autogenerated:
+
+The stack trace of python calls that resulted in this exception/failure was:
+File: 'exec_func_python() autogenerated', lineno: 2, function: <module>
+     0001:
+ *** 0002:do_testimage(d)
+     0003:
+File: '/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/classes-recipe/testimage.bbclass', lineno: 124, function: do_testimage
+     0120:    dump-guest-memory {"paging":false,"protocol":"file:%s.img"}
+     0121:}
+     0122:
+     0123:python do_testimage() {
+ *** 0124:    testimage_main(d)
+     0125:}
+     0126:
+     0127:addtask testimage
+     0128:do_testimage[nostamp] = "1"
+File: '/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/classes-recipe/testimage.bbclass', lineno: 364, function: testimage_main
+     0360:    orig_sigterm_handler = signal.signal(signal.SIGTERM, sigterm_exception)
+     0361:    try:
+     0362:        # We need to check if runqemu ends unexpectedly
+     0363:        # or if the worker send us a SIGTERM
+ *** 0364:        tc.target.start(params=d.getVar("TEST_QEMUPARAMS"), runqemuparams=d.getVar("TEST_RUNQEMUPARAMS"))
+     0365:        import threading
+     0366:        try:
+     0367:            threading.Timer(int(d.getVar("TEST_OVERALL_TIMEOUT")), handle_test_timeout, (int(d.getVar("TEST_OVERALL_TIMEOUT")),)).start()
+     0368:        except ValueError:
+File: '/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/lib/oeqa/core/target/qemu.py', lineno: 91, function: start
+     0087:            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, FileNotFoundError) as err:
+     0088:                msg += "Error running command: %s\n%s\n" % (blcmd, err)
+     0089:            msg += "\n\n===== end: snippet =====\n"
+     0090:
+ *** 0091:            raise RuntimeError("FAILED to start qemu - check the task log and the boot log %s" % (msg))
+     0092:
+     0093:    def stop(self):
+     0094:        self.runner.stop()
+Exception: RuntimeError: FAILED to start qemu - check the task log and the boot log 
+
+===== start: snippet =====
+
+
+
+===== end: snippet =====
+
+===== start: snippet =====
+
+Error running command: ['tail', '-20', '/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/work/qemuarm64-poky-linux/automotive-lab-image/1.0/testimage/qemu_boot_log.20261206144813']
+Command '['tail', '-20', '/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/work/qemuarm64-poky-linux/automotive-lab-image/1.0/testimage/qemu_boot_log.20261206144813']' returned non-zero exit status 1.
+
+
+===== end: snippet =====
+
+
+DEBUG: Python function do_testimage finished

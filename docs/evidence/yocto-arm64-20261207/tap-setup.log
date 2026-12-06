@@ -1,0 +1,8 @@
+Creating 1 tap devices for GID: 1000...
+Creating tap0
+Note: For systems running NetworkManager, it's recommended
+Note: that the tap devices be set as unmanaged in the
+Note: NetworkManager.conf file. Add the following lines to
+Note: /etc/NetworkManager/NetworkManager.conf
+[keyfile]
+unmanaged-devices=interface-name:tap*

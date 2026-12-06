@@ -1,0 +1,13 @@
+생성된 바이너리 형식:
+/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/work/cortexa57-poky-linux/vehicle-status/0.1.0/build/vehicle-status-service: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=a06f7d659e1650d64122a3dc504458d0c47691bb, for GNU/Linux 5.15.0, with debug_info, not stripped
+
+대상 소스 커밋:
+f625da6578f7d358a39efbb8f3626c908b092daf
+
+빌드 식별 헤더:
+#pragma once
+#define LAB_VERSION "0.1.0"
+#define LAB_COMMIT "f625da6578f7d358a39efbb8f3626c908b092daf"
+
+설치된 소스 식별 파일:
+f625da6578f7d358a39efbb8f3626c908b092daf

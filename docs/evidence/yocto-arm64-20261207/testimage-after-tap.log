@@ -1,0 +1,46 @@
+Loading cache...done.
+Loaded 1880 entries from dependency cache.
+NOTE: Resolving any missing task queue dependencies
+
+Build Configuration:
+BB_VERSION           = "2.8.1"
+BUILD_SYS            = "x86_64-linux"
+NATIVELSBSTRING      = "universal"
+TARGET_SYS           = "aarch64-poky-linux"
+MACHINE              = "qemuarm64"
+DISTRO               = "poky"
+DISTRO_VERSION       = "5.0.13"
+TUNE_FEATURES        = "aarch64 crc cortexa57"
+TARGET_FPU           = ""
+meta                 
+meta-poky            
+meta-yocto-bsp       = "HEAD:f16cffd030d21d12dd57bb95cfc310bda41f8a1f"
+meta-build-release-lab = "feat/yocto-arm64-validation-20261206:f625da6578f7d358a39efbb8f3626c908b092daf"
+
+Initialising tasks...Sstate summary: Wanted 0 Local 0 Mirrors 0 Missed 0 Current 381 (0% match, 100% complete)
+done.
+NOTE: Executing Tasks
+NOTE: Running task 1287 of 1289 (/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-core/meta/package-index.bb:do_package_index)
+NOTE: recipe package-index-1.0-r0: task do_package_index: Started
+NOTE: recipe package-index-1.0-r0: task do_package_index: Succeeded
+NOTE: Running task 1289 of 1289 (/home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab/recipes-core/images/automotive-lab-image.bb:do_testimage)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_testimage: Started
+QMP Available for connection at /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/.yhzyi5y0
+QMP connected to QEMU at 12/06/26 18:15:00 and took 0.73 seconds
+QMP released QEMU at 12/06/26 18:15:00 and took 0.12 seconds from connect
+Output from runqemu:
+runqemu - INFO - Received signal: 15
+runqemu - INFO - Cleaning up
+runqemu - INFO - Host uptime: 16173.86
+
+tput: No value for $TERM and no -T specified
+
+RESULTS:
+RESULTS - ping.PingTest.test_ping: PASSED (0.02s)
+RESULTS - ssh.SSHTest.test_ssh: PASSED (0.58s)
+RESULTS - automotive_vehicle_status.AutomotiveVehicleStatus.test_vehicle_status: PASSED (3.61s)
+SUMMARY:
+automotive-lab-image () - Ran 3 tests in 4.220s
+automotive-lab-image - OK - All required tests passed (successes=3, skipped=0, failures=0, errors=0)
+NOTE: recipe automotive-lab-image-1.0-r0: task do_testimage: Succeeded
+NOTE: Tasks Summary: Attempted 1289 tasks of which 1287 didn't need to be rerun and all succeeded.
