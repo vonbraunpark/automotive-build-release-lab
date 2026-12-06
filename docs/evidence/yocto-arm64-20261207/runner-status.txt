@@ -1,0 +1,3 @@
+## feat/yocto-arm64-validation-20261206
+ M meta-build-release-lab/recipes-apps/vehicle-status/files/vehicle-status-source.tar.gz
+ M meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status-source.inc

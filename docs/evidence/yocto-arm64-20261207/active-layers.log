@@ -1,0 +1,7 @@
+NOTE: Starting bitbake server...
+layer                 path                                                                    priority
+========================================================================================================
+core                  /home/user/build-release-infra-restore/work/yocto-c1/poky/meta          5
+yocto                 /home/user/build-release-infra-restore/work/yocto-c1/poky/meta-poky     5
+yoctobsp              /home/user/build-release-infra-restore/work/yocto-c1/poky/meta-yocto-bsp  5
+buildreleaselab       /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/meta-build-release-lab  6

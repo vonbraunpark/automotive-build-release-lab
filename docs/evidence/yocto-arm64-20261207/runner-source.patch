@@ -1,0 +1,100 @@
+diff --git a/meta-build-release-lab/recipes-apps/vehicle-status/files/vehicle-status-source.tar.gz b/meta-build-release-lab/recipes-apps/vehicle-status/files/vehicle-status-source.tar.gz
+index bc359d9d84acaa2a6b8d553c94b6e28160b43849..a295a3ac57642574b87360cea83194a13d0c129c 100644
+GIT binary patch
+literal 2142
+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
+UK|w)5;k(Cw0Tuop_5e@-009$0Pyhe`
+
+literal 2140
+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
+Sf`Y=U$A1ASW%Eq{PyhfI(mo9U
+
+diff --git a/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status-source.inc b/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status-source.inc
+index e72e511..9422a81 100644
+--- a/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status-source.inc
++++ b/meta-build-release-lab/recipes-apps/vehicle-status/vehicle-status-source.inc
+@@ -1,2 +1,2 @@
+-LAB_SOURCE_REV = "a29ead4a506baf4a535479a7f210408ec93c4e9d"
+-SRC_URI[sha256sum] = "ec8b7a5e4faeec84dea762dd1ae7836303eef231788a69a6ed0c831b841012d6"
++LAB_SOURCE_REV = "f625da6578f7d358a39efbb8f3626c908b092daf"
++SRC_URI[sha256sum] = "3accf245ed95aad9f769e4e467d2359f7dc85af7c6f0028cbf460955573fa246"

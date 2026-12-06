@@ -1,0 +1,514 @@
+DEBUG: Executing python function extend_recipe_sysroot
+NOTE: Direct dependencies are ['/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/qemu/qemu-helper-native_1.0.bb:do_populate_sysroot', '/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/qemu/qemu-native_8.2.7.bb:do_populate_sysroot', '/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/qemu/qemu-system-native_8.2.7.bb:do_populate_sysroot', 'virtual:native:/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/opkg-utils/opkg-utils_0.6.3.bb:do_populate_sysroot', 'virtual:native:/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/opkg/opkg_0.6.3.bb:do_populate_sysroot', 'virtual:native:/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/pseudo/pseudo_git.bb:do_populate_sysroot', 'virtual:native:/home/user/build-release-infra-restore/work/yocto-c1/poky/meta/recipes-devtools/unfs3/unfs3_git.bb:do_populate_sysroot']
+NOTE: Installed into sysroot: []
+NOTE: Skipping as already exists in sysroot: ['gettext-minimal-native', 'cmake-native', 'libtool-native', 'm4-native', 'qemu-helper-native', 'qemu-native', 'qemu-system-native', 'texinfo-dummy-native', 'openssl-native', 'libslirp-native', 'expat-native', 'gettext-native', 'glib-2.0-native', 'libxml2-native', 'ncurses-native', 'util-linux-libuuid-native', 'util-linux-native', 'zlib-native', 'chrpath-native', 'elfutils-native', 'flex-native', 'gnu-config-native', 'libedit-native', 'llvm-native', 'make-native', 'opkg-utils-native', 'opkg-native', 'perl-native', 'pseudo-native', 'python3-build-native', 'python3-calver-native', 'python3-editables-native', 'python3-flit-core-native', 'python3-hatchling-native', 'python3-importlib-metadata-native', 'python3-installer-native', 'python3-mako-native', 'python3-markupsafe-native', 'python3-more-itertools-native', 'python3-packaging-native', 'python3-pathlib2-native', 'python3-pathspec-native', 'python3-pip-native', 'python3-pluggy-native', 'python3-pygments-native', 'python3-pyparsing-native', 'python3-pyproject-hooks-native', 'python3-setuptools-scm-native', 'python3-setuptools-native', 'python3-six-native', 'python3-toml-native', 'python3-tomli-native', 'python3-trove-classifiers-native', 'python3-typing-extensions-native', 'python3-wheel-native', 'python3-zipp-native', 'python3-native', 'unfs3-native', 'bzip2-native', 'libarchive-native', 'libidn2-native', 'libnsl2-native', 'libsolv-native', 'libtirpc-native', 'unzip-native', 'xz-native', 'zstd-native', 'libdrm-native', 'libepoxy-native', 'libsdl2-native', 'mesa-native', 'virglrenderer-native', 'wayland-protocols-native', 'wayland-native', 'xrandr-native', 'libpciaccess-native', 'libpthread-stubs-native', 'libx11-native', 'libxau-native', 'libxcb-native', 'libxdamage-native', 'libxdmcp-native', 'libxext-native', 'libxfixes-native', 'libxrandr-native', 'libxrender-native', 'libxshmfence-native', 'libxxf86vm-native', 'pixman-native', 'xtrans-native', 'xcb-proto-native', 'xorgproto-native', 'makedepend-native', 'util-macros-native', 'dtc-native', 'alsa-lib-native', 'libpng-native', 'acl-native', 'attr-native', 'curl-native', 'gdbm-native', 'gmp-native', 'gnutls-native', 'libtasn1-native', 'libcap-ng-native', 'libcap-native', 'libffi-native', 'libgcrypt-native', 'libgpg-error-native', 'libmicrohttpd-native', 'libpcre2-native', 'libunistring-native', 'nettle-native', 'sqlite3-native']
+DEBUG: Python function extend_recipe_sysroot finished
+DEBUG: Executing python function do_testimage
+DEBUG: test suites:
+	test_ping (ping.PingTest.test_ping)
+	test_ssh (ssh.SSHTest.test_ssh)
+	test_vehicle_status (automotive_vehicle_status.AutomotiveVehicleStatus.test_vehicle_status)
+DEBUG: Not using kvm for runqemu
+QMP Available for connection at /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/.yhzyi5y0
+DEBUG: Created listening socket for qemu serial console on: 127.0.0.1:49001
+DEBUG: Created listening socket for qemu serial console on: 127.0.0.1:37357
+DEBUG: launchcmd=runqemu snapshot  qemuarm64 /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.ext4 tcpserial=49001:37357 bootparams=" printk.time=1" qemuparams="-pidfile /home/user/build-release-infra-restore/work/yocto-c1/build/pidfile_12236  -S -qmp unix:./.3r_6w0zp,server,wait -qmp unix:./.yhzyi5y0,server,nowait"
+DEBUG: runqemu started, pid is 12240
+DEBUG: waiting at most 300 seconds for qemu pid (12/06/26 18:14:59)
+DEBUG: QMP Initializing to /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/.3r_6w0zp
+/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/work/qemuarm64-poky-linux/automotive-lab-image/1.0/recipe-sysroot-native/usr/lib/qemu-python/qmp/legacy.py:89: DeprecationWarning: There is no current event loop
+  self._aloop = asyncio.get_event_loop()
+DEBUG: QMP Connecting to /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/.3r_6w0zp
+QMP connected to QEMU at 12/06/26 18:15:00 and took 0.73 seconds
+QMP released QEMU at 12/06/26 18:15:00 and took 0.12 seconds from connect
+DEBUG: qemu started in 0.85 seconds - qemu procces pid is 12246 (12/06/26 18:15:00)
+DEBUG: qemu cmdline used:
+/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/work/x86_64-linux/qemu-helper-native/1.0/recipe-sysroot-native/usr/bin/qemu-system-aarch64 -device virtio-net-pci,netdev=net0,mac=52:54:00:12:34:02 -netdev tap,id=net0,ifname=tap0,script=no,downscript=no -object rng-random,filename=/dev/urandom,id=rng0 -device virtio-rng-pci,rng=rng0 -drive id=disk0,file=/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.ext4,if=none,format=raw -device virtio-blk-pci,drive=disk0 -device qemu-xhci -device usb-tablet -device usb-kbd -machine virt -cpu cortex-a57 -smp 4 -m 256 -device virtio-serial-pci -chardev socket,id=virtcon,port=49001,host=127.0.0.1,nodelay=on -device virtconsole,chardev=virtcon -serial tcp:127.0.0.1:37357,nodelay=on -pidfile /home/user/build-release-infra-restore/work/yocto-c1/build/pidfile_12236 -S -qmp unix:./.3r_6w0zp,server,wait -qmp unix:./.yhzyi5y0,server,nowait -snapshot -serial null -serial mon:vc -display sdl,show-cursor=on -device virtio-gpu-pci -kernel /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/Image -append root=/dev/vda rw  mem=256M ip=192.168.7.2::192.168.7.1:255.255.255.0::eth0:off:8.8.8.8 net.ifnames=0 console=ttyAMA0 console=hvc0 swiotlb=0  printk.time=1 
+DEBUG: Target IP: 192.168.7.2
+DEBUG: Server IP: 192.168.7.1
+DEBUG: Starting logging thread
+DEBUG: Starting thread event loop
+DEBUG: Connection request received
+DEBUG: Setting connection established event
+DEBUG: Output from runqemu:
+runqemu - INFO - Continuing with the following parameters:
+KERNEL: [/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/Image]
+MACHINE: [qemuarm64]
+FSTYPE: [ext4]
+ROOTFS: [/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.ext4]
+CONFFILE: [/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.qemuboot.conf]
+
+runqemu - INFO - Using preconfigured tap device tap0
+runqemu - INFO - If this is not intended, touch /tmp/qemu-tap-locks/tap0.skip to make runqemu skip tap0.
+runqemu - INFO - Network configuration: ip=192.168.7.2::192.168.7.1:255.255.255.0::eth0:off:8.8.8.8 net.ifnames=0
+runqemu - INFO - Running /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/work/x86_64-linux/qemu-helper-native/1.0/recipe-sysroot-native/usr/bin/qemu-system-aarch64 -device virtio-net-pci,netdev=net0,mac=52:54:00:12:34:02 -netdev tap,id=net0,ifname=tap0,script=no,downscript=no -object rng-random,filename=/dev/urandom,id=rng0 -device virtio-rng-pci,rng=rng0 -drive id=disk0,file=/home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/automotive-lab-image-qemuarm64.rootfs.ext4,if=none,format=raw -device virtio-blk-pci,drive=disk0 -device qemu-xhci -device usb-tablet -device usb-kbd  -machine virt -cpu cortex-a57 -smp 4 -m 256 -device virtio-serial-pci -chardev socket,id=virtcon,port=49001,host=127.0.0.1,nodelay=on -device virtconsole,chardev=virtcon -serial tcp:127.0.0.1:37357,nodelay=on  -pidfile /home/user/build-release-infra-restore/work/yocto-c1/build/pidfile_12236  -S -qmp unix:./.3r_6w0zp,server,wait -qmp unix:./.yhzyi5y0,server,nowait -snapshot -serial null -serial mon:vc -display sdl,show-cursor=on -device virtio-gpu-pci -kernel /home/user/build-release-infra-restore/work/yocto-c1/build/tmp/deploy/images/qemuarm64/Image -append 'root=/dev/vda rw  mem=256M ip=192.168.7.2::192.168.7.1:255.255.255.0::eth0:off:8.8.8.8 net.ifnames=0 console=ttyAMA0 console=hvc0 swiotlb=0  printk.time=1'
+
+runqemu - INFO - Host uptime: 16153.26
+
+
+DEBUG: Waiting at most 1000 seconds for login banner (12/06/26 18:15:00)
+DEBUG: Connection from 127.0.0.1:46118
+DEBUG: Partial boot log:
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000] Linux version 6.6.96-yocto-standard (oe-user@oe-host) (aarch64-poky-linux-gcc (GCC) 13.4.0, GNU ld (GNU Binutils) 2.42.0.20240723) #1 SMP PREEMPT Tue Jul  8 12:58:04 UTC 2025
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] Memory limited to 256MB
+[    0.000000] efi: UEFI not found.
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x000000004fffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000004fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x000000004fffffff]
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] ps
+DEBUG: Partial boot log:
+ci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 28 pages/cpu s74152 r8192 d32344 u114688
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Spectre-v2
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: detected: ARM erratum 1742098
+[    0.000000] CPU features: detected: ARM erratum 832075
+[    0.000000] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: root=/dev/vda rw  mem=256M ip=192.168.7.2::192.168.7.1:255.255.255.0::eth0:off:8.8.8.8 net.ifnames=0 console=ttyAMA0 console=hvc0 swiotlb=0  printk.time=1
+[    0.000000] Dentry cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.000000] Built 1 zonelists, mobi
+DEBUG: Partial boot log:
+lity grouping on.  Total pages: 64512
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] software IO TLB: area num 4.
+[    0.000000] software IO TLB: SWIOTLB bounce buffer size roundup to 1MB
+[    0.000000] software IO TLB: mapped [mem 0x000000004f700000-0x000000004f800000] (1MB)
+[    0.000000] Memory: 228372K/262144K available (13376K kernel code, 2002K rwdata, 3156K rodata, 4608K init, 555K bss, 33772K reserved, 0K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] ftrace: allocating 41293 entries in 162 pages
+[    0.000000] ftrace: allocated 162 pages with 3 groups
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU event tracing is enabled.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=256 to nr_cpu_ids=4.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks R
+DEBUG: Partial boot log:
+CU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000057] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.004694] kfence: initialized - using 2097152 bytes for 255 objects at 0x(____ptrval____)-0x(____ptrval____)
+[    0.009670] Console: colour dummy device 80x25
+[    0.010448] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.01056
+DEBUG: Partial boot log:
+8] pid_max: default: 32768 minimum: 301
+[    0.011480] LSM: initializing lsm=capability,landlock,integrity
+[    0.011732] landlock: Up and running.
+[    0.013401] Mount-cache hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    0.013424] Mountpoint-cache hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    0.034019] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.043744] RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.044034] RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.044145] RCU Tasks Trace: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.045375] rcu: Hierarchical SRCU implementation.
+[    0.045404] rcu: 	Max phase no-delay instances is 1000.
+[    0.048395] EFI services will not be available.
+[    0.049571] smp: Bringing up secondary CPUs ...
+[    0.053347] Detected PIPT I-cache on CPU1
+[    0.054488] CPU1: Booted secondary processor 0x000000
+DEBUG: Partial boot log:
+0001 [0x411fd070]
+[    0.058431] Detected PIPT I-cache on CPU2
+[    0.058662] CPU2: Booted secondary processor 0x0000000002 [0x411fd070]
+[    0.060492] Detected PIPT I-cache on CPU3
+[    0.060662] CPU3: Booted secondary processor 0x0000000003 [0x411fd070]
+[    0.060991] smp: Brought up 1 node, 4 CPUs
+[    0.061021] SMP: Total of 4 processors activated.
+[    0.061156] CPU features: detected: 32-bit EL0 Support
+[    0.061209] CPU features: detected: CRC32 instructions
+[    0.064387] CPU: All CPU(s) started at EL1
+[    0.064413] alternatives: applying system-wide alternatives
+[    0.096097] devtmpfs: initialized
+[    0.102829] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.102980] futex hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    0.107874] DMI not present or invalid.
+[    0.115696] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.119486] DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+[    0.1196
+DEBUG: Partial boot log:
+80] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.119742] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.123444] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.124342] ASID allocator initialised with 65536 entries
+[    0.124689] Serial: AMBA PL011 UART driver
+[    0.144623] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.145519] printk: console [ttyAMA0] enabled
+[    0.158080] Modules: 26800 pages in range for non-PLT usage
+[    0.158117] Modules: 518320 pages in range for PLT usage
+[    0.244086] raid6: neonx8   gen()  5029 MB/s
+[    0.315986] raid6: neonx4   gen()  3981 MB/s
+[    0.386171] raid6: neonx2   gen()  2383 MB/s
+[    0.456496] raid6: neonx1   gen()  1286 MB/s
+[    0.527573] raid6: int64x8  gen()  2868 MB/s
+[    0.604590] raid6: int64x4  gen()  4228 MB/s
+[    0.674363] raid6: int64x2  gen()  3633 MB/s
+[    0.745467] raid6: int64x1  gen()  2979 MB/s
+[ 
+DEBUG: Partial boot log:
+   0.745930] raid6: using algorithm neonx8 gen() 5029 MB/s
+[    0.817623] raid6: .... xor() 2420 MB/s, rmw enabled
+[    0.818192] raid6: using neon recovery algorithm
+[    0.820361] iommu: Default domain type: Translated
+[    0.820746] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.822318] SCSI subsystem initialized
+[    0.823209] usbcore: registered new interface driver usbfs
+[    0.823441] usbcore: registered new interface driver hub
+[    0.823615] usbcore: registered new device driver usb
+[    0.823890] pps_core: LinuxPPS API ver. 1 registered
+[    0.823940] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.824046] PTP clock support registered
+[    0.832738] vgaarb: loaded
+[    0.833765] clocksource: Switched to clocksource arch_sys_counter
+[    0.861452] NET: Registered PF_INET protocol family
+[    0.862807] IP idents hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.868212] tcp_listen_portaddr_hash hash table entri
+DEBUG: Partial boot log:
+es: 256 (order: 0, 4096 bytes, linear)
+[    0.868507] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.868835] TCP established hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.869979] TCP bind hash table entries: 2048 (order: 4, 65536 bytes, linear)
+[    0.870595] TCP: Hash tables configured (established 2048 bind 2048)
+[    0.871433] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    0.871666] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    0.872834] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.876016] RPC: Registered named UNIX socket transport module.
+[    0.876115] RPC: Registered udp transport module.
+[    0.876160] RPC: Registered tcp transport module.
+[    0.876202] RPC: Registered tcp-with-tls transport module.
+[    0.876248] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.876404] PCI: CLS 0 bytes, default 64
+[    0.882038] workingset: timestamp_bits=46 max_order=16 bucket_order=0
+DEBUG: Partial boot log:
+
+[    0.884814] NFS: Registering the id_resolver key type
+[    0.886101] Key type id_resolver registered
+[    0.886185] Key type id_legacy registered
+[    0.888890] Key type cifs.idmap registered
+[    0.923471] xor: measuring software checksum speed
+[    0.924590]    8regs           :  6360 MB/sec
+[    0.925700]    32regs          :  4396 MB/sec
+[    0.927035]    arm64_neon      :  3955 MB/sec
+[    0.927379] xor: using function: 8regs (6360 MB/sec)
+[    0.928033] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 250)
+[    0.928569] io scheduler mq-deadline registered
+[    0.928896] io scheduler kyber registered
+[    0.931776] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    0.933138] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    0.934553] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    0.935250] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x
+DEBUG: Partial boot log:
+8000000000
+[    0.936259] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[    0.937127] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    0.939116] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    0.939758] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.940136] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    0.940541] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    0.941009] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    0.942749] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[    0.945940] pci 0000:00:01.0: [1af4:1000] type 00 class 0x020000
+[    0.946710] pci 0000:00:01.0: reg 0x10: [io  0x0000-0x001f]
+[    0.947152] pci 0000:00:01.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    0.947754] pci 0000:00:01.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    0.948465] pci 0000:00:01.0: reg 0x30: [mem 0x00000000-0x0003ffff pref]
+
+DEBUG: Partial boot log:
+[    0.949350] pci 0000:00:02.0: [1af4:1005] type 00 class 0x00ff00
+[    0.950332] pci 0000:00:02.0: reg 0x10: [io  0x0000-0x001f]
+[    0.950775] pci 0000:00:02.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    0.951183] pci 0000:00:02.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    0.951956] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000
+[    0.952347] pci 0000:00:03.0: reg 0x10: [io  0x0000-0x007f]
+[    0.952692] pci 0000:00:03.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    0.953052] pci 0000:00:03.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    0.954979] pci 0000:00:04.0: [1b36:000d] type 00 class 0x0c0330
+[    0.955507] pci 0000:00:04.0: reg 0x10: [mem 0x00000000-0x00003fff 64bit]
+[    0.956534] pci 0000:00:05.0: [1af4:1003] type 00 class 0x078000
+[    0.957047] pci 0000:00:05.0: reg 0x10: [io  0x0000-0x003f]
+[    0.957799] pci 0000:00:05.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    0.958418] pci 0000:00:05.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    0.959108
+DEBUG: Partial boot log:
+] pci 0000:00:06.0: [1af4:1050] type 00 class 0x038000
+[    0.959187] pci 0000:00:06.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    0.959258] pci 0000:00:06.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    0.960898] pci 0000:00:01.0: BAR 6: assigned [mem 0x10000000-0x1003ffff pref]
+[    0.961178] pci 0000:00:01.0: BAR 4: assigned [mem 0x8000000000-0x8000003fff 64bit pref]
+[    0.961380] pci 0000:00:02.0: BAR 4: assigned [mem 0x8000004000-0x8000007fff 64bit pref]
+[    0.961493] pci 0000:00:03.0: BAR 4: assigned [mem 0x8000008000-0x800000bfff 64bit pref]
+[    0.961879] pci 0000:00:04.0: BAR 0: assigned [mem 0x800000c000-0x800000ffff 64bit]
+[    0.961971] pci 0000:00:05.0: BAR 4: assigned [mem 0x8000010000-0x8000013fff 64bit pref]
+[    0.962063] pci 0000:00:06.0: BAR 4: assigned [mem 0x8000014000-0x8000017fff 64bit pref]
+[    0.962201] pci 0000:00:01.0: BAR 1: assigned [mem 0x10040000-0x10040fff]
+[    0.962302] pci 0000:00:02.0: BAR 1: assigned [mem 0x10041000-0x10041fff]
+[    0.962368] pci 00
+DEBUG: Partial boot log:
+00:00:03.0: BAR 1: assigned [mem 0x10042000-0x10042fff]
+[    0.962426] pci 0000:00:05.0: BAR 1: assigned [mem 0x10043000-0x10043fff]
+[    0.962484] pci 0000:00:06.0: BAR 1: assigned [mem 0x10044000-0x10044fff]
+[    0.962548] pci 0000:00:03.0: BAR 0: assigned [io  0x1000-0x107f]
+[    0.962618] pci 0000:00:05.0: BAR 0: assigned [io  0x1080-0x10bf]
+[    0.962671] pci 0000:00:01.0: BAR 0: assigned [io  0x10c0-0x10df]
+[    0.962722] pci 0000:00:02.0: BAR 0: assigned [io  0x10e0-0x10ff]
+[    0.963568] pci 0000:00:04.0: enabling device (0000 -> 0002)
+[    0.968236] virtio-pci 0000:00:01.0: enabling device (0000 -> 0003)
+[    0.972770] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    0.974987] virtio-pci 0000:00:03.0: enabling device (0000 -> 0003)
+[    0.976310] virtio-pci 0000:00:05.0: enabling device (0000 -> 0003)
+[    0.978127] virtio-pci 0000:00:06.0: enabling device (0000 -> 0002)
+[    1.006967] [drm] pci: virtio-gpu-pci detected at 0000:00:06.0
+[    1.006970] printk: console [hvc0] e
+DEBUG: Partial boot log:
+nabled
+[    1.008029] [drm] features: -virgl +edid -resource_blob -host_visible
+[    1.008048] [drm] features: -context_init
+[    1.052869] [drm] number of scanouts: 1
+[    1.053373] [drm] number of cap sets: 0
+[    1.062905] [drm] Initialized virtio_gpu 0.1.0 0 for 0000:00:06.0 on minor 0
+[    1.141430] Console: switching to colour frame buffer device 160x50
+[    1.156541] virtio-pci 0000:00:06.0: [drm] fb0: virtio_gpudrmfb frame buffer device
+[    1.187405] brd: module loaded
+[    1.188561] virtio_blk virtio2: 4/0/0 default/read/poll queues
+[    1.196685] virtio_blk virtio2: [vda] 52292 512-byte logical blocks (26.8 MB/25.5 MiB)
+[    1.211331] xhci_hcd 0000:00:04.0: xHCI Host Controller
+[    1.212446] xhci_hcd 0000:00:04.0: new USB bus registered, assigned bus number 1
+[    1.217368] xhci_hcd 0000:00:04.0: hcc params 0x00087001 hci version 0x100 quirks 0x0000000000000010
+[    1.221205] xhci_hcd 0000:00:04.0: xHCI Host Controller
+[    1.222220] xhci_hcd 0000:00:04.0: new USB bus registered, as
+DEBUG: Partial boot log:
+signed bus number 2
+[    1.223225] xhci_hcd 0000:00:04.0: Host supports USB 3.0 SuperSpeed
+[    1.230170] hub 1-0:1.0: USB hub found
+[    1.231454] hub 1-0:1.0: 4 ports detected
+[    1.234848] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[    1.236889] hub 2-0:1.0: USB hub found
+[    1.237382] hub 2-0:1.0: 4 ports detected
+[    1.242918] rtc-pl031 9010000.pl031: registered as rtc0
+[    1.243753] rtc-pl031 9010000.pl031: setting system clock to 2026-12-06T18:15:02 UTC (1796580902)
+[    1.247226] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+[    1.250296] usbcore: registered new interface driver usbhid
+[    1.250804] usbhid: USB HID core driver
+[    1.254365] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    1.255443] u32 classifier
+[    1.255654]     input device check on
+[    1.255923]     Actions configured
+[    1.260518] NET: Registered PF_INET6 protocol family
+[    1.267706] Segment Routing with
+DEBUG: Partial boot log:
+ IPv6
+[    1.268129] In-situ OAM (IOAM) with IPv6
+[    1.269941] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    1.272219] NET: Registered PF_PACKET protocol family
+[    1.273128] Bridge firewalling registered
+[    1.274376] Key type dns_resolver registered
+[    1.275176] NET: Registered PF_VSOCK protocol family
+[    1.284857] registered taskstats version 1
+[    1.308603] Key type .fscrypt registered
+[    1.309138] Key type fscrypt-provisioning registered
+[    1.315642] Btrfs loaded, zoned=no, fsverity=no
+[    1.331876] Key type encrypted registered
+[    1.334458] printk: console [netcon0] enabled
+[    1.334836] netconsole: network logging started
+[    1.374357] IP-Config: Complete:
+[    1.374984]      device=eth0, hwaddr=52:54:00:12:34:02, ipaddr=192.168.7.2, mask=255.255.255.0, gw=192.168.7.1
+[    1.375710]      host=192.168.7.2, domain=, nis-domain=(none)
+[    1.376126]      bootserver=255.255.255.255, rootserver=255.255.255.255, rootpath=
+[    1.376157]      nameserver0=8.8.8.8
+DEBUG: Partial boot log:
+
+[    1.378952] clk: Disabling unused clocks
+[    1.382798] md: Waiting for all devices to be available before autodetect
+[    1.383456] md: If you don't use raid, use raid=noautodetect
+[    1.383857] md: Autodetecting RAID arrays.
+[    1.384226] md: autorun ...
+[    1.384459] md: ... autorun DONE.
+[    1.426388] EXT4-fs (vda): mounted filesystem 87dfcd4e-83b0-4586-933f-91c42af28bac r/w with ordered data mode. Quota mode: disabled.
+[    1.428098] VFS: Mounted root (ext4 filesystem) on device 253:0.
+[    1.430804] devtmpfs: mounted
+[    1.493534] Freeing unused kernel memory: 4608K
+[    1.495049] Run /sbin/init as init process
+[    1.506158] usb 1-1: new high-speed USB device number 2 using xhci_hcd
+[    1.674748] input: QEMU QEMU USB Tablet as /devices/platform/4010000000.pcie/pci0000:00/0000:00:04.0/usb1/1-1/1-1:1.0/0003:0627:0001.0001/input/input0
+[    1.676600] hid-generic 0003:0627:0001.0001: input: USB HID v0.01 Mouse [QEMU QEMU USB Tablet] on usb-0000:00:04.0-1/input0
+[    1.813884] usb 1-
+DEBUG: Partial boot log:
+2: new high-speed USB device number 3 using xhci_hcd
+[    1.979831] input: QEMU QEMU USB Keyboard as /devices/platform/4010000000.pcie/pci0000:00/0000:00:04.0/usb1/1-2/1-2:1.0/0003:0627:0001.0002/input/input1
+[    2.042391] hid-generic 0003:0627:0001.0002: input: USB HID v1.11 Keyboard [QEMU QEMU USB Keyboard] on usb-0000:00:04.0-2/input0
+
+DEBUG: Partial boot log:
+[    2.349155] udevd[115]: starting version 3.2.14
+[    2.410006] udevd[116]: starting eudev-3.2.14
+
+DEBUG: Partial boot log:
+[    2.950246] EXT4-fs (vda): re-mounted 87dfcd4e-83b0-4586-933f-91c42af28bac.
+
+DEBUG: Partial boot log:
+INIT: Entering runlevel: 5
+Configuring network i
+DEBUG: Partial boot log:
+nterfaces... 
+DEBUG: Partial boot log:
+ip: RTNETLINK answers: File exists
+Starting Dropbear SSH server: 
+DEBUG: Partial boot log:
+Generating 2048 bit rsa key, this may take a while...
+
+DEBUG: Partial boot log:
+Public key portion is:
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCXoaZDaxlxqSDETM+fmRWR0OIsxVZ8qINvbeRiWnoTaT0+AqZKgQi62lUKDhN7V6ZpMl4eevpgu2w081PhtgyzINWmGTWuOydAJHb9q3OWrZLqeZPV+c10H902FfGGrnWa8VNfoBM/RwGHTaFQEBkrqxhiDJ0FXc4uyp7HC/PIP421OJm5tYEKeHmqG0pShwX0IMYA9vRZvHD+t+CmkdMHA6YhuFFfNNGZ+GbUO0bykJ63Gh3unGNbqWBL/Z5N9oofccnVg8sNvYyUhr6K6BewkR/6k6TbauEIBgF/PNb2W2UgCtoYu9LVuxKz2OD+utZ5A7XRG5eW9sTQFv+fpNPT root@qemuarm64
+Fingerprint: SHA256:kMXdhhcPGMVgVNsuGzuLyCEWoGsK3n+AmJBt8idEkGY
+dropbear.
+
+DEBUG: Partial boot log:
+Starting syslogd/klogd: done
+
+DEBUG: Partial boot log:
+
+Poky (Yocto Project Reference Distro) 5.0.13 qemuarm64 /dev/ttyAMA0
+
+qemuarm64 login: 
+DEBUG: Reached login banner in 7.46 seconds (12/06/26 18:15:07)
+DEBUG: Logged in as root in serial console
+NOTE: test_ping (ping.PingTest.test_ping)
+DEBUG: Setting up a 30 second(s) timeout
+DEBUG: Removed SIGALRM handler
+NOTE:  ... ok
+NOTE: test_ssh (ssh.SSHTest.test_ssh)
+DEBUG: Checking if at least one of dropbear, openssh-sshd is installed
+DEBUG: [Running]$ ssh -l root -o ServerAliveCountMax=2 -o ServerAliveInterval=30 -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o LogLevel=ERROR 192.168.7.2 export PATH=/usr/sbin:/sbin:/usr/bin:/bin; uname -a
+DEBUG: Waiting for process output: time: 1796580910.411286, endtime: 1796580940.4093575
+DEBUG: Partial data from SSH call:
+Linux qemuarm64 6.6.96-yocto-standard #1 SMP PREEMPT Tue Jul  8 12:58:04 UTC 2025 aarch64 GNU/Linux
+
+DEBUG: Waiting for process output: time: 1796580910.788737, endtime: 1796580940.7887027
+DEBUG: Data from SSH call:
+Linux qemuarm64 6.6.96-yocto-standard #1 SMP PREEMPT Tue Jul  8 12:58:04 UTC 2025 aarch64 GNU/Linux
+DEBUG: [Command returned '0' after 0.58 seconds]
+DEBUG: Command: uname -a
+Status: 0 Output:  Linux qemuarm64 6.6.96-yocto-standard #1 SMP PREEMPT Tue Jul  8 12:58:04 UTC 2025 aarch64 GNU/Linux
+
+NOTE:  ... ok
+NOTE: test_vehicle_status (automotive_vehicle_status.AutomotiveVehicleStatus.test_vehicle_status)
+DEBUG: [Running]$ ssh -l root -o ServerAliveCountMax=2 -o ServerAliveInterval=30 -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o LogLevel=ERROR 192.168.7.2 export PATH=/usr/sbin:/sbin:/usr/bin:/bin; uname -m
+DEBUG: Waiting for process output: time: 1796580910.9917204, endtime: 1796581210.9913466
+DEBUG: Partial data from SSH call:
+aarch64
+
+DEBUG: Waiting for process output: time: 1796580911.3854418, endtime: 1796581211.3854406
+DEBUG: Data from SSH call:
+aarch64
+DEBUG: [Command returned '0' after 0.60 seconds]
+DEBUG: Command: uname -m
+Status: 0 Output:  aarch64
+
+DEBUG: [Running]$ ssh -l root -o ServerAliveCountMax=2 -o ServerAliveInterval=30 -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o LogLevel=ERROR 192.168.7.2 export PATH=/usr/sbin:/sbin:/usr/bin:/bin; vehicle-status-service --version
+DEBUG: Waiting for process output: time: 1796580911.590642, endtime: 1796581211.5902362
+DEBUG: Partial data from SSH call:
+Application version: 0.1.0
+Commit: f625da6578f7d358a39efbb8f3626c908b092daf
+
+DEBUG: Waiting for process output: time: 1796580911.9972932, endtime: 1796581211.997292
+DEBUG: Data from SSH call:
+Application version: 0.1.0
+Commit: f625da6578f7d358a39efbb8f3626c908b092daf
+DEBUG: [Command returned '0' after 0.61 seconds]
+DEBUG: Command: vehicle-status-service --version
+Status: 0 Output:  Application version: 0.1.0
+Commit: f625da6578f7d358a39efbb8f3626c908b092daf
+
+DEBUG: [Running]$ ssh -l root -o ServerAliveCountMax=2 -o ServerAliveInterval=30 -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o LogLevel=ERROR 192.168.7.2 export PATH=/usr/sbin:/sbin:/usr/bin:/bin; cat /usr/share/vehicle-status/SOURCE_REVISION
+DEBUG: Waiting for process output: time: 1796580912.2021558, endtime: 1796581212.2016432
+DEBUG: Partial data from SSH call:
+f625da6578f7d358a39efbb8f3626c908b092daf
+
+DEBUG: Waiting for process output: time: 1796580912.5908673, endtime: 1796581212.5908659
+DEBUG: Data from SSH call:
+f625da6578f7d358a39efbb8f3626c908b092daf
+DEBUG: [Command returned '0' after 0.59 seconds]
+DEBUG: Command: cat /usr/share/vehicle-status/SOURCE_REVISION
+Status: 0 Output:  f625da6578f7d358a39efbb8f3626c908b092daf
+
+DEBUG: [Running]$ ssh -l root -o ServerAliveCountMax=2 -o ServerAliveInterval=30 -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o LogLevel=ERROR 192.168.7.2 export PATH=/usr/sbin:/sbin:/usr/bin:/bin; vehicle-status-service --self-test
+DEBUG: Waiting for process output: time: 1796580912.7922401, endtime: 1796581212.7918265
+DEBUG: Partial data from SSH call:
+Smoke test: PASS
+
+DEBUG: Waiting for process output: time: 1796580913.186135, endtime: 1796581213.1861339
+DEBUG: Data from SSH call:
+Smoke test: PASS
+DEBUG: [Command returned '0' after 0.60 seconds]
+DEBUG: Command: vehicle-status-service --self-test
+Status: 0 Output:  Smoke test: PASS
+
+DEBUG: [Running]$ ssh -l root -o ServerAliveCountMax=2 -o ServerAliveInterval=30 -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o LogLevel=ERROR 192.168.7.2 export PATH=/usr/sbin:/sbin:/usr/bin:/bin; vehicle-status-service 42 75
+DEBUG: Waiting for process output: time: 1796580913.388341, endtime: 1796581213.3876975
+DEBUG: Partial data from SSH call:
+MOVING
+
+DEBUG: Waiting for process output: time: 1796580913.789492, endtime: 1796581213.7894905
+DEBUG: Data from SSH call:
+MOVING
+DEBUG: [Command returned '0' after 0.60 seconds]
+DEBUG: Command: vehicle-status-service 42 75
+Status: 0 Output:  MOVING
+
+DEBUG: [Running]$ ssh -l root -o ServerAliveCountMax=2 -o ServerAliveInterval=30 -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -o LogLevel=ERROR 192.168.7.2 export PATH=/usr/sbin:/sbin:/usr/bin:/bin; vehicle-status-service -1 75
+DEBUG: Waiting for process output: time: 1796580913.9906595, endtime: 1796581213.9901986
+DEBUG: Partial data from SSH call:
+ERROR: speed must be finite and in [0,300]
+
+DEBUG: Waiting for process output: time: 1796580914.4018834, endtime: 1796581214.4018824
+DEBUG: Data from SSH call:
+ERROR: speed must be finite and in [0,300]
+DEBUG: [Command returned '2' after 0.61 seconds]
+DEBUG: Command: vehicle-status-service -1 75
+Status: 2 Output:  ERROR: speed must be finite and in [0,300]
+
+NOTE:  ... ok
+NOTE: ----------------------------------------------------------------------
+NOTE: Ran 3 tests in 4.219s
+NOTE: OK
+DEBUG: Stopping logging thread
+DEBUG: Stop event received
+DEBUG: Tearing down logging thread
+DEBUG: Sending SIGTERM to runqemu
+Output from runqemu:
+runqemu - INFO - Received signal: 15
+runqemu - INFO - Cleaning up
+runqemu - INFO - Host uptime: 16173.86
+
+tput: No value for $TERM and no -T specified
+
+RESULTS:
+RESULTS - ping.PingTest.test_ping: PASSED (0.02s)
+RESULTS - ssh.SSHTest.test_ssh: PASSED (0.58s)
+RESULTS - automotive_vehicle_status.AutomotiveVehicleStatus.test_vehicle_status: PASSED (3.61s)
+SUMMARY:
+automotive-lab-image () - Ran 3 tests in 4.220s
+automotive-lab-image - OK - All required tests passed (successes=3, skipped=0, failures=0, errors=0)
+DEBUG: Python function do_testimage finished
