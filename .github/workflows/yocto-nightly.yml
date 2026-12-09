@@ -22,7 +22,10 @@ jobs:
           submodules: recursive
           lfs: true
           fetch-depth: 0
-      - run: bash tools/yocto-build.sh
+      - name: Build and test Yocto ARM64 image
+        env:
+          YOCTO_WORK_DIR: /home/user/build-release-infra-restore/work/yocto-ci
+        run: bash tools/yocto-build.sh
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
