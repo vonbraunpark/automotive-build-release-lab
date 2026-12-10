@@ -36,9 +36,17 @@ jobs:
           command -v tar
           tar --version
           bash tools/yocto-build.sh
+      - name: Archive Yocto evidence
+        if: always()
+        run: |
+          test -d out/yocto
+          tar -czf out/yocto-evidence.tar.gz -C out yocto
+          (cd out && sha256sum yocto-evidence.tar.gz > yocto-evidence.tar.gz.sha256)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
           name: yocto-evidence-and-images
-          path: out/yocto/
+          path: |
+            out/yocto-evidence.tar.gz
+            out/yocto-evidence.tar.gz.sha256
           if-no-files-found: error
