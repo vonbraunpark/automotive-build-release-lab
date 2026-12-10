@@ -25,7 +25,17 @@ jobs:
       - name: Build and test Yocto ARM64 image
         env:
           YOCTO_WORK_DIR: /home/user/build-release-infra-restore/work/yocto-ci
-        run: bash tools/yocto-build.sh
+        run: |
+          set +e
+          set +u
+          source /home/user/build-release-infra-restore/work/yocto-c1/poky/buildtools/environment-setup-x86_64-pokysdk-linux
+          setup_result=$?
+          set -e
+          set -u
+          test "$setup_result" -eq 0
+          command -v tar
+          tar --version
+          bash tools/yocto-build.sh
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
