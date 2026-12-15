@@ -1,0 +1,16 @@
+docker_network.lab: Creating...
+docker_image.lab: Creating...
+
+Error: failed to create Docker client: Error pinging Docker server, please make sure that unix:///var/run/docker.sock is reachable and has a  '_ping' endpoint. Error: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+
+  with docker_network.lab,
+  on main.tf line 22, in resource "docker_network" "lab":
+  22: resource "docker_network" "lab" {
+
+
+Error: failed to create Docker client: Error pinging Docker server, please make sure that unix:///var/run/docker.sock is reachable and has a  '_ping' endpoint. Error: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+
+  with docker_image.lab,
+  on main.tf line 26, in resource "docker_image" "lab":
+  26: resource "docker_image" "lab" {
+
