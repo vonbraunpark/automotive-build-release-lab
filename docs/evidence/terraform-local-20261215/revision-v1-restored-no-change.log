@@ -1,0 +1,8 @@
+docker_image.lab: Refreshing state... [id=sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdcenginx@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce]
+docker_network.lab: Refreshing state... [id=900da14448674375907a7180ca966e4bb7297e54ac3e747ed7dbb25aa9678489]
+docker_container.lab: Refreshing state... [id=40e3c5eec8333568232a7998aacd4dac38a46d9d8d28a2484514034d92483bfe]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

@@ -1,0 +1,12 @@
+docker_container.lab: Destroying... [id=6aa0652e705838157f4cc7d7b628620e883e59120549f81edf7acb9d55a3aee4]
+docker_container.lab: Destruction complete after 0s
+docker_container.lab: Creating...
+docker_container.lab: Creation complete after 1s [id=40e3c5eec8333568232a7998aacd4dac38a46d9d8d28a2484514034d92483bfe]
+
+Apply complete! Resources: 1 added, 0 changed, 1 destroyed.
+
+Outputs:
+
+container_id = "40e3c5eec8333568232a7998aacd4dac38a46d9d8d28a2484514034d92483bfe"
+image_id = "sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce"
+lab_url = "http://127.0.0.1:18080"

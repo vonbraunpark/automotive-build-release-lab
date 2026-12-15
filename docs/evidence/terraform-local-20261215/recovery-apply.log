@@ -1,0 +1,14 @@
+docker_network.lab: Creating...
+docker_image.lab: Creating...
+docker_network.lab: Creation complete after 2s [id=900da14448674375907a7180ca966e4bb7297e54ac3e747ed7dbb25aa9678489]
+docker_image.lab: Creation complete after 5s [id=sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdcenginx:stable-alpine]
+docker_container.lab: Creating...
+docker_container.lab: Creation complete after 1s [id=a1108cedf494cda5cd255e5b48ed7c246a53b7d8dbc48196d344dafc67c68e1c]
+
+Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+container_id = "a1108cedf494cda5cd255e5b48ed7c246a53b7d8dbc48196d344dafc67c68e1c"
+image_id = "sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce"
+lab_url = "http://127.0.0.1:18080"
