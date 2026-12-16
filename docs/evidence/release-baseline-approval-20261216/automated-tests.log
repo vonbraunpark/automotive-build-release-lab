@@ -1,0 +1,15 @@
+test_changed_baseline_is_blocked (test_release_baseline.ReleaseBaselineTests.test_changed_baseline_is_blocked) ... ok
+test_commit_mismatch_is_blocked (test_release_baseline.ReleaseBaselineTests.test_commit_mismatch_is_blocked) ... ok
+test_extra_artifact_is_blocked (test_release_baseline.ReleaseBaselineTests.test_extra_artifact_is_blocked) ... ok
+test_matching_approval_passes (test_release_baseline.ReleaseBaselineTests.test_matching_approval_passes) ... ok
+test_missing_approval_is_blocked (test_release_baseline.ReleaseBaselineTests.test_missing_approval_is_blocked) ... ok
+test_missing_artifact_is_blocked (test_release_baseline.ReleaseBaselineTests.test_missing_artifact_is_blocked) ... ok
+test_modified_artifact_is_blocked (test_release_baseline.ReleaseBaselineTests.test_modified_artifact_is_blocked) ... ok
+test_rejected_approval_is_blocked (test_release_baseline.ReleaseBaselineTests.test_rejected_approval_is_blocked) ... ok
+test_symlink_is_blocked (test_release_baseline.ReleaseBaselineTests.test_symlink_is_blocked) ... ok
+test_version_mismatch_is_blocked (test_release_baseline.ReleaseBaselineTests.test_version_mismatch_is_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK

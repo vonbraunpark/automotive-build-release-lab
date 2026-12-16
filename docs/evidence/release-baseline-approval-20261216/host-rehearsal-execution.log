@@ -1,0 +1,270 @@
+$ git rev-parse HEAD
+f1232f02ddc075ae476bbebf27cae2bad727db19
+EXIT=0
+$ git diff --exit-code HEAD -- lib service tests VERSION LICENSE
+EXIT=0
+$ g++ -std=c++17 -Wall -Wextra -Werror -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto -I /tmp/release-build-ukqzp9my/build-a -O2 -DNDEBUG /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/lib/vehicle_status.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/service/main.cpp -o /tmp/release-build-ukqzp9my/build-a/vehicle-status-service
+EXIT=0
+$ g++ -std=c++17 -Wall -Wextra -Werror -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto -I /tmp/release-build-ukqzp9my/build-a -O0 -g -pthread -isystem /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/include -isystem /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock/include -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/lib/vehicle_status.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/tests/vehicle_status_test.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/tests/vehicle_status_mock_test.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest-all.cc /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest_main.cc /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock/src/gmock-all.cc -o /tmp/release-build-ukqzp9my/build-a/tests-debug
+EXIT=0
+$ /tmp/release-build-ukqzp9my/build-a/tests-debug --gtest_output=xml:/tmp/release-build-ukqzp9my/build-a/debug.xml
+Running main() from /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 13 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 8 tests from Status
+[ RUN      ] Status.Parked
+[       OK ] Status.Parked (0 ms)
+[ RUN      ] Status.Moving
+[       OK ] Status.Moving (0 ms)
+[ RUN      ] Status.LowBatteryBoundary
+[       OK ] Status.LowBatteryBoundary (0 ms)
+[ RUN      ] Status.AboveLowBoundary
+[       OK ] Status.AboveLowBoundary (0 ms)
+[ RUN      ] Status.UpperBoundaries
+[       OK ] Status.UpperBoundaries (0 ms)
+[ RUN      ] Status.LowerBoundaries
+[       OK ] Status.LowerBoundaries (0 ms)
+[ RUN      ] Status.InvalidSpeed
+[       OK ] Status.InvalidSpeed (0 ms)
+[ RUN      ] Status.InvalidBattery
+[       OK ] Status.InvalidBattery (0 ms)
+[----------] 8 tests from Status (0 ms total)
+
+[----------] 5 tests from Provider
+[ RUN      ] Provider.ReturnsValidatedData
+[       OK ] Provider.ReturnsValidatedData (0 ms)
+[ RUN      ] Provider.RejectsInvalidData
+[       OK ] Provider.RejectsInvalidData (0 ms)
+[ RUN      ] Provider.PropagatesTimeout
+[       OK ] Provider.PropagatesTimeout (0 ms)
+[ RUN      ] Provider.PropagatesIoError
+[       OK ] Provider.PropagatesIoError (0 ms)
+[ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+[       OK ] Provider.InvalidTimeoutDoesNotCallProvider (0 ms)
+[----------] 5 tests from Provider (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 2 test suites ran. (0 ms total)
+[  PASSED  ] 13 tests.
+EXIT=0
+$ g++ -std=c++17 -Wall -Wextra -Werror -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto -I /tmp/release-build-ukqzp9my/build-a -O2 -DNDEBUG -pthread -isystem /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/include -isystem /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock/include -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/lib/vehicle_status.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/tests/vehicle_status_test.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/tests/vehicle_status_mock_test.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest-all.cc /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest_main.cc /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock/src/gmock-all.cc -o /tmp/release-build-ukqzp9my/build-a/tests-release
+EXIT=0
+$ /tmp/release-build-ukqzp9my/build-a/tests-release --gtest_output=xml:/tmp/release-build-ukqzp9my/build-a/release.xml
+Running main() from /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 13 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 8 tests from Status
+[ RUN      ] Status.Parked
+[       OK ] Status.Parked (0 ms)
+[ RUN      ] Status.Moving
+[       OK ] Status.Moving (0 ms)
+[ RUN      ] Status.LowBatteryBoundary
+[       OK ] Status.LowBatteryBoundary (0 ms)
+[ RUN      ] Status.AboveLowBoundary
+[       OK ] Status.AboveLowBoundary (0 ms)
+[ RUN      ] Status.UpperBoundaries
+[       OK ] Status.UpperBoundaries (0 ms)
+[ RUN      ] Status.LowerBoundaries
+[       OK ] Status.LowerBoundaries (0 ms)
+[ RUN      ] Status.InvalidSpeed
+[       OK ] Status.InvalidSpeed (0 ms)
+[ RUN      ] Status.InvalidBattery
+[       OK ] Status.InvalidBattery (0 ms)
+[----------] 8 tests from Status (0 ms total)
+
+[----------] 5 tests from Provider
+[ RUN      ] Provider.ReturnsValidatedData
+[       OK ] Provider.ReturnsValidatedData (0 ms)
+[ RUN      ] Provider.RejectsInvalidData
+[       OK ] Provider.RejectsInvalidData (0 ms)
+[ RUN      ] Provider.PropagatesTimeout
+[       OK ] Provider.PropagatesTimeout (0 ms)
+[ RUN      ] Provider.PropagatesIoError
+[       OK ] Provider.PropagatesIoError (0 ms)
+[ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+[       OK ] Provider.InvalidTimeoutDoesNotCallProvider (0 ms)
+[----------] 5 tests from Provider (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 2 test suites ran. (0 ms total)
+[  PASSED  ] 13 tests.
+EXIT=0
+$ g++ --version
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+EXIT=0
+$ /tmp/lab-install-omblv3_p/vehicle-status-service --version
+Application version: 0.1.0
+Commit: f1232f02ddc075ae476bbebf27cae2bad727db19
+EXIT=0
+$ /tmp/lab-install-omblv3_p/vehicle-status-service --self-test
+Smoke test: PASS
+EXIT=0
+$ /tmp/lab-install-omblv3_p/vehicle-status-service 42.5 75
+MOVING
+EXIT=0
+$ /tmp/lab-install-omblv3_p/vehicle-status-service 0 80
+PARKED
+EXIT=0
+$ /tmp/lab-install-omblv3_p/vehicle-status-service 50 10
+LOW_BATTERY
+EXIT=0
+$ /tmp/lab-install-omblv3_p/vehicle-status-service nan 80
+ERROR: speed must be finite and in [0,300]
+EXIT=2
+$ /tmp/lab-install-omblv3_p/vehicle-status-service 301 80
+ERROR: speed must be finite and in [0,300]
+EXIT=2
+$ /tmp/lab-install-omblv3_p/vehicle-status-service 1 101
+ERROR: battery must be in [0,100]
+EXIT=2
+$ /tmp/lab-install-omblv3_p/vehicle-status-service junk 80
+ERROR: stod
+EXIT=2
+$ g++ -std=c++17 -Wall -Wextra -Werror -O2 -DNDEBUG -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto -I /tmp/release-build-ukqzp9my/build-b /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/lib/vehicle_status.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/service/main.cpp -o /tmp/release-build-ukqzp9my/build-b/vehicle-status-service
+EXIT=0
+$ g++ --version
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+EXIT=0
+$ git rev-parse HEAD
+f1232f02ddc075ae476bbebf27cae2bad727db19
+EXIT=0
+$ git diff --exit-code HEAD -- lib service tests VERSION LICENSE
+EXIT=0
+$ g++ -std=c++17 -Wall -Wextra -Werror -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto -I /tmp/release-build-3s012gsq/build-a -O2 -DNDEBUG /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/lib/vehicle_status.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/service/main.cpp -o /tmp/release-build-3s012gsq/build-a/vehicle-status-service
+EXIT=0
+$ g++ -std=c++17 -Wall -Wextra -Werror -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto -I /tmp/release-build-3s012gsq/build-a -O0 -g -pthread -isystem /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/include -isystem /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock/include -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/lib/vehicle_status.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/tests/vehicle_status_test.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/tests/vehicle_status_mock_test.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest-all.cc /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest_main.cc /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock/src/gmock-all.cc -o /tmp/release-build-3s012gsq/build-a/tests-debug
+EXIT=0
+$ /tmp/release-build-3s012gsq/build-a/tests-debug --gtest_output=xml:/tmp/release-build-3s012gsq/build-a/debug.xml
+Running main() from /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 13 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 8 tests from Status
+[ RUN      ] Status.Parked
+[       OK ] Status.Parked (0 ms)
+[ RUN      ] Status.Moving
+[       OK ] Status.Moving (0 ms)
+[ RUN      ] Status.LowBatteryBoundary
+[       OK ] Status.LowBatteryBoundary (0 ms)
+[ RUN      ] Status.AboveLowBoundary
+[       OK ] Status.AboveLowBoundary (0 ms)
+[ RUN      ] Status.UpperBoundaries
+[       OK ] Status.UpperBoundaries (0 ms)
+[ RUN      ] Status.LowerBoundaries
+[       OK ] Status.LowerBoundaries (0 ms)
+[ RUN      ] Status.InvalidSpeed
+[       OK ] Status.InvalidSpeed (1 ms)
+[ RUN      ] Status.InvalidBattery
+[       OK ] Status.InvalidBattery (0 ms)
+[----------] 8 tests from Status (1 ms total)
+
+[----------] 5 tests from Provider
+[ RUN      ] Provider.ReturnsValidatedData
+[       OK ] Provider.ReturnsValidatedData (0 ms)
+[ RUN      ] Provider.RejectsInvalidData
+[       OK ] Provider.RejectsInvalidData (0 ms)
+[ RUN      ] Provider.PropagatesTimeout
+[       OK ] Provider.PropagatesTimeout (0 ms)
+[ RUN      ] Provider.PropagatesIoError
+[       OK ] Provider.PropagatesIoError (0 ms)
+[ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+[       OK ] Provider.InvalidTimeoutDoesNotCallProvider (0 ms)
+[----------] 5 tests from Provider (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 2 test suites ran. (1 ms total)
+[  PASSED  ] 13 tests.
+EXIT=0
+$ g++ -std=c++17 -Wall -Wextra -Werror -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto -I /tmp/release-build-3s012gsq/build-a -O2 -DNDEBUG -pthread -isystem /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/include -isystem /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock/include -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/lib/vehicle_status.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/tests/vehicle_status_test.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/tests/vehicle_status_mock_test.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest-all.cc /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest_main.cc /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googlemock/src/gmock-all.cc -o /tmp/release-build-3s012gsq/build-a/tests-release
+EXIT=0
+$ /tmp/release-build-3s012gsq/build-a/tests-release --gtest_output=xml:/tmp/release-build-3s012gsq/build-a/release.xml
+Running main() from /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 13 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 8 tests from Status
+[ RUN      ] Status.Parked
+[       OK ] Status.Parked (0 ms)
+[ RUN      ] Status.Moving
+[       OK ] Status.Moving (0 ms)
+[ RUN      ] Status.LowBatteryBoundary
+[       OK ] Status.LowBatteryBoundary (0 ms)
+[ RUN      ] Status.AboveLowBoundary
+[       OK ] Status.AboveLowBoundary (0 ms)
+[ RUN      ] Status.UpperBoundaries
+[       OK ] Status.UpperBoundaries (0 ms)
+[ RUN      ] Status.LowerBoundaries
+[       OK ] Status.LowerBoundaries (0 ms)
+[ RUN      ] Status.InvalidSpeed
+[       OK ] Status.InvalidSpeed (0 ms)
+[ RUN      ] Status.InvalidBattery
+[       OK ] Status.InvalidBattery (0 ms)
+[----------] 8 tests from Status (0 ms total)
+
+[----------] 5 tests from Provider
+[ RUN      ] Provider.ReturnsValidatedData
+[       OK ] Provider.ReturnsValidatedData (0 ms)
+[ RUN      ] Provider.RejectsInvalidData
+[       OK ] Provider.RejectsInvalidData (0 ms)
+[ RUN      ] Provider.PropagatesTimeout
+[       OK ] Provider.PropagatesTimeout (0 ms)
+[ RUN      ] Provider.PropagatesIoError
+[       OK ] Provider.PropagatesIoError (0 ms)
+[ RUN      ] Provider.InvalidTimeoutDoesNotCallProvider
+[       OK ] Provider.InvalidTimeoutDoesNotCallProvider (0 ms)
+[----------] 5 tests from Provider (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 2 test suites ran. (0 ms total)
+[  PASSED  ] 13 tests.
+EXIT=0
+$ g++ --version
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+EXIT=0
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service --version
+Application version: 0.1.0
+Commit: f1232f02ddc075ae476bbebf27cae2bad727db19
+EXIT=0
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service --self-test
+Smoke test: PASS
+EXIT=0
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service 42.5 75
+MOVING
+EXIT=0
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service 0 80
+PARKED
+EXIT=0
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service 50 10
+LOW_BATTERY
+EXIT=0
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service nan 80
+ERROR: speed must be finite and in [0,300]
+EXIT=2
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service 301 80
+ERROR: speed must be finite and in [0,300]
+EXIT=2
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service 1 101
+ERROR: battery must be in [0,100]
+EXIT=2
+$ /tmp/lab-install-i12vkcdd/vehicle-status-service junk 80
+ERROR: stod
+EXIT=2
+$ g++ -std=c++17 -Wall -Wextra -Werror -O2 -DNDEBUG -I /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto -I /tmp/release-build-3s012gsq/build-b /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/lib/vehicle_status.cpp /home/user/build-release-infra-restore/work/project/automotive-build-release-lab-c1-yocto/service/main.cpp -o /tmp/release-build-3s012gsq/build-b/vehicle-status-service
+EXIT=0
+$ g++ --version
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+EXIT=0
