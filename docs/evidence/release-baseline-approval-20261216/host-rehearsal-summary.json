@@ -1,0 +1,74 @@
+{
+  "project": "automotive-build-release-infra-lab",
+  "source_commit": "f1232f02ddc075ae476bbebf27cae2bad727db19",
+  "version": "0.1.0",
+  "host_rehearsal": "PASS",
+  "final_release": "BLOCKED",
+  "remote_ci": "NOT_RUN",
+  "bazel_this_session": "NOT_RUN",
+  "yocto_arm64_qemu": "NOT_RUN",
+  "checks": [
+    {
+      "check": "GTest/GMock Debug + Release",
+      "result": "PASS",
+      "cases_per_mode": 13
+    },
+    {
+      "check": "candidate inventory and SHA256",
+      "result": "PASS"
+    },
+    {
+      "check": "fresh-directory installed CLI: 8 scenarios",
+      "result": "PASS"
+    },
+    {
+      "check": "same-toolchain two-path binary and package reproducibility",
+      "result": "PASS"
+    },
+    {
+      "check": "tag mismatch",
+      "result": "PASS",
+      "expected_rejection": "tag/version mismatch"
+    },
+    {
+      "check": "malformed tag",
+      "result": "PASS",
+      "expected_rejection": "invalid stable SemVer tag"
+    },
+    {
+      "check": "tamper",
+      "result": "PASS",
+      "expected_rejection": "checksum mismatch: vehicle-status-0.1.0-linux-x86_64.tar.gz"
+    },
+    {
+      "check": "missing",
+      "result": "PASS",
+      "expected_rejection": "missing or extra candidate asset"
+    },
+    {
+      "check": "extra",
+      "result": "PASS",
+      "expected_rejection": "missing or extra candidate asset"
+    },
+    {
+      "check": "traversal",
+      "result": "PASS",
+      "expected_rejection": "invalid checksum inventory"
+    },
+    {
+      "check": "duplicate",
+      "result": "PASS",
+      "expected_rejection": "invalid checksum inventory"
+    },
+    {
+      "check": "binary-manifest",
+      "result": "PASS",
+      "expected_rejection": "binary/manifest mismatch"
+    },
+    {
+      "check": "ARM64 final-release gate",
+      "result": "PASS",
+      "expected_rejection": "ARM64 evidence missing: validated-commit"
+    }
+  ]
+}

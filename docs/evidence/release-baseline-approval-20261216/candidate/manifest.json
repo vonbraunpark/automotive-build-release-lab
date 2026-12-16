@@ -1,0 +1,9 @@
+{
+  "architecture": "x86_64",
+  "archive": "vehicle-status-0.1.0-linux-x86_64.tar.gz",
+  "binary_sha256": "8c2e010cb7aaa29e40e53baf2d83e62de0b4e21012f1f8a7f5d6cbcbe944d524",
+  "commit": "f1232f02ddc075ae476bbebf27cae2bad727db19",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "scope": "native-host-rehearsal; not Bazel/Yocto/ARM64",
+  "version": "0.1.0"
+}

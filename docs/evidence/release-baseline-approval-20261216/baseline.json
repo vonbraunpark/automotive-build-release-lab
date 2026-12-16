@@ -1,0 +1,10 @@
+{
+  "commit": "f1232f02ddc075ae476bbebf27cae2bad727db19",
+  "files": {
+    "SHA256SUMS": "1c47f0f013d15be175861b03f98f66da67402a788726eab0ebd5d47d10a3d793",
+    "manifest.json": "c30a6d466b5fb04ade824f791a6101a0e111e270e747048de1c8a88c1319e54b",
+    "vehicle-status-0.1.0-linux-x86_64.tar.gz": "de9c8578470860d0d087efeb03a48724cf7e96d4d5f274c5b9c522303b862e76"
+  },
+  "schema": 1,
+  "version": "0.1.0"
+}
