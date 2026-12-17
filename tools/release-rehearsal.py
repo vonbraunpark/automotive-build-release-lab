@@ -183,7 +183,7 @@ def main():
                 path.write_text(json.dumps(data))
                 (bad/'SHA256SUMS').write_text(''.join(f'{digest(p)}  {p.name}\n' for p in sorted(bad.iterdir()) if p.name!='SHA256SUMS'))
             reject(kind,lambda:verify(bad,tag),diagnostic)
-        reject('ARM64 final-release gate',lambda:arm64_gate(commit),'ARM64 evidence missing')
+        reject('ARM64 final-release gate',lambda:arm64_gate(commit),'ARM64 evidence')
         for mode in ['debug','release']:
             shutil.copyfile(Path(tmp)/'build-a'/f'{mode}.xml',OUT/f'{mode}.xml')
     summary = {'project':'automotive-build-release-infra-lab','source_commit':commit,'version':version,'host_rehearsal':'PASS','final_release':'BLOCKED','remote_ci':'NOT_RUN','bazel_this_session':'NOT_RUN','yocto_arm64_qemu':'NOT_RUN','checks':results}
