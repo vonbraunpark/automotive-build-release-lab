@@ -14,6 +14,15 @@ Ansible 확장: [Ubuntu Runner 실행 방법](infra/ansible/README.md) · [2026-
 Bazel 호스트 검증과 Yocto/QEMU ARM64 검증을 별도 상태로 기록합니다.
 Yocto recipe, workflow 또는 runtime test 파일의 존재는 이미지 빌드/부팅 성공을 뜻하지 않습니다.
 
+Milestone 10 재현 절차와 증거 인덱스:
+
+- [Milestone 10 재현 절차](docs/milestone-10-reproduction.md)
+- [검증 증거 인덱스](docs/evidence-index.md)
+
+로컬 통합 릴리스 리허설 결과: `host_rehearsal: PASS` (13/13 검사 통과), `final_release: BLOCKED`.
+차단 원인은 기존 `out/yocto/validated-commit` (`a29ead4…`)과 리허설 기준 커밋 (`a879281…`)의 불일치다.
+기존 Yocto 증거는 수정하거나 덮어쓰지 않았다. 이번 리허설에는 Bazel 빌드, 원격 CI, 신규 Yocto 빌드, 실기기 검증이 포함되지 않는다.
+
 ## 구조
 
 ```mermaid
@@ -99,6 +108,11 @@ OEQA는 QEMU 안에서 `uname -m`, 버전·revision 일치, fixture에 대응하
 잘못된 입력의 exit code와 self-test를 확인합니다. `testimage`가 실패하면 검증 marker가 생성되지 않습니다.
 
 ## 패키징과 릴리스
+
+마일스톤 10 재현 시작점은 `python3 tools/release-rehearsal.py`입니다.
+이 명령은 오프라인 네이티브 호스트 리허설을 수행하며 Bazel 또는 ARM64 인증을 수행하지 않습니다.
+재현 절차와 결과 해석은 [Milestone 10 재현 절차](docs/milestone-10-reproduction.md)를 참조합니다.
+현재 리허설 결과는 `host_rehearsal: PASS` (13/13), `final_release: BLOCKED`입니다.
 
 ```bash
 bazel build --config=release //service:vehicle_status_service
